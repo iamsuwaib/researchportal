@@ -81,6 +81,8 @@ def load_positions():
             days = (dl - TODAY).days
             p["_days"] = days
             p["_status"] = "closed" if days < 0 else ("soon" if days <= SOON_DAYS else "open")
+        if p.get("expires") and p["expires"] < TODAY.isoformat():  # feed listing with no deadline, now stale
+            p["_status"] = "closed"
         if p.get("link_ok") is False:  # official page has disappeared: treat as closed
             p["_status"] = "closed"
         p["_apply"] = p.get("official_url") or p.get("source_url")

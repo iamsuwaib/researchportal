@@ -1,0 +1,10 @@
+[
+  {"institution": "University of Nottingham", "city": "Nottingham", "country": "UK", "region": "Europe", "type": "PhD",
+   "url": "https://jobs.nottingham.ac.uk/RSS/rss.aspx?cat=213", "enabled": true},
+  {"institution": "Harper Adams University", "city": "Newport", "country": "UK", "region": "Europe", "type": "PhD",
+   "url": "https://jobs.harper-adams.ac.uk/RSS/rss.aspx?cat=473", "enabled": true},
+  {"institution": "Royal College of Art", "city": "London", "country": "UK", "region": "Europe", "type": "PhD",
+   "url": "https://jobs.rca.ac.uk/RSS/rss.aspx?cat=359", "enabled": true},
+  {"institution": "Inserm (ITNeuro network)", "city": "", "country": "France", "region": "Europe", "type": "Postdoc",
+   "field": "Life Sciences & Medicine", "url": "https://itneuro.inserm.fr/rss.php?flow=1741", "enabled": true}
+]

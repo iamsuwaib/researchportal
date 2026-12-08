@@ -28,6 +28,9 @@ jobs:
         with:
           python-version: "3.12"
 
+      - name: Import new positions from university RSS feeds (free, no AI)
+        run: python import_feeds.py
+
       - name: Merge new positions and check official links
         run: python update.py --check-links
 
