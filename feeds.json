@@ -1,10 +1,111 @@
 [
-  {"institution": "University of Nottingham", "city": "Nottingham", "country": "UK", "region": "Europe", "type": "PhD",
-   "url": "https://jobs.nottingham.ac.uk/RSS/rss.aspx?cat=213", "enabled": true},
-  {"institution": "Harper Adams University", "city": "Newport", "country": "UK", "region": "Europe", "type": "PhD",
-   "url": "https://jobs.harper-adams.ac.uk/RSS/rss.aspx?cat=473", "enabled": true},
-  {"institution": "Royal College of Art", "city": "London", "country": "UK", "region": "Europe", "type": "PhD",
-   "url": "https://jobs.rca.ac.uk/RSS/rss.aspx?cat=359", "enabled": true},
-  {"institution": "Inserm (ITNeuro network)", "city": "", "country": "France", "region": "Europe", "type": "Postdoc",
-   "field": "Life Sciences & Medicine", "url": "https://itneuro.inserm.fr/rss.php?flow=1741", "enabled": true}
+ {
+  "institution": "University of Nottingham",
+  "city": "Nottingham",
+  "country": "UK",
+  "region": "Europe",
+  "type": "PhD",
+  "url": "https://jobs.nottingham.ac.uk/RSS/rss.aspx?cat=213",
+  "enabled": true
+ },
+ {
+  "institution": "Harper Adams University",
+  "city": "Newport",
+  "country": "UK",
+  "region": "Europe",
+  "type": "PhD",
+  "url": "https://jobs.harper-adams.ac.uk/RSS/rss.aspx?cat=473",
+  "enabled": true
+ },
+ {
+  "institution": "Royal College of Art",
+  "city": "London",
+  "country": "UK",
+  "region": "Europe",
+  "type": "PhD",
+  "url": "https://jobs.rca.ac.uk/RSS/rss.aspx?cat=359",
+  "enabled": true
+ },
+ {
+  "institution": "Inserm (ITNeuro network)",
+  "city": "",
+  "country": "France",
+  "region": "Europe",
+  "type": "Postdoc",
+  "field": "Life Sciences & Medicine",
+  "url": "https://itneuro.inserm.fr/rss.php?flow=1741",
+  "enabled": true
+ },
+ {
+  "institution": "University of Nottingham",
+  "city": "Nottingham",
+  "country": "UK",
+  "region": "Europe",
+  "url": "https://jobs.nottingham.ac.uk/RSS/rss.aspx?cat=221",
+  "enabled": true
+ },
+ {
+  "institution": "University of Bath",
+  "city": "Bath",
+  "country": "UK",
+  "region": "Europe",
+  "url": "https://www.bath.ac.uk/jobs/rss/rss.aspx",
+  "enabled": true
+ },
+ {
+  "institution": "University of Southampton",
+  "city": "Southampton",
+  "country": "UK",
+  "region": "Europe",
+  "url": "https://jobs.soton.ac.uk/RSS/rss.aspx?cat=150",
+  "enabled": true
+ },
+ {
+  "institution": "University of Southampton",
+  "city": "Southampton",
+  "country": "UK",
+  "region": "Europe",
+  "url": "https://jobs.soton.ac.uk/RSS/rss.aspx?cat=282",
+  "enabled": true
+ },
+ {
+  "institution": "University of Leeds",
+  "city": "Leeds",
+  "country": "UK",
+  "region": "Europe",
+  "url": "https://jobs.leeds.ac.uk/RSS/rss.aspx",
+  "enabled": true
+ },
+ {
+  "institution": "University of Surrey",
+  "city": "Guildford",
+  "country": "UK",
+  "region": "Europe",
+  "url": "https://jobs.surrey.ac.uk/RSS/rss.aspx",
+  "enabled": true
+ },
+ {
+  "institution": "Lancaster University",
+  "city": "Lancaster",
+  "country": "UK",
+  "region": "Europe",
+  "url": "https://hr-jobs.lancs.ac.uk/RSS/rss.aspx?cat=232",
+  "enabled": true
+ },
+ {
+  "institution": "Royal Holloway, University of London",
+  "city": "Egham",
+  "country": "UK",
+  "region": "Europe",
+  "url": "https://jobs.royalholloway.ac.uk/RSS/rss.aspx",
+  "enabled": true
+ },
+ {
+  "institution": "University of Kent",
+  "city": "Canterbury",
+  "country": "UK",
+  "region": "Europe",
+  "url": "https://jobs.kent.ac.uk/RSS/rss.aspx?cat=201",
+  "enabled": true
+ }
 ]

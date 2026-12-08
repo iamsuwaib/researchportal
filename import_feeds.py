@@ -98,7 +98,7 @@ def parse_feed(xml_text, feed):
         text = f"{title} {desc}"
         if not title or not link.startswith("http") or SKIP.search(title):
             continue
-        kind = feed.get("type") or ("PhD" if PHD.search(text) else "Postdoc" if POSTDOC.search(text) else None)
+        kind = feed.get("type") or ("PhD" if PHD.search(title) else "Postdoc" if POSTDOC.search(title) else None)  # title only, to avoid admin jobs that mention postdocs
         if not kind:
             continue
         posted = ""
