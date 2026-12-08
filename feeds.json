@@ -107,5 +107,62 @@
   "region": "Europe",
   "url": "https://jobs.kent.ac.uk/RSS/rss.aspx?cat=201",
   "enabled": true
+ },
+ {
+  "institution": "Nature Careers",
+  "city": "",
+  "country": "",
+  "region": "Other",
+  "url": "https://www.nature.com/naturecareers/jobsrss/?JobType=25&countrycode=GB",
+  "enabled": true,
+  "found_by": "probe",
+  "aggregator": true
+ },
+ {
+  "institution": "Nature Careers",
+  "city": "",
+  "country": "",
+  "region": "Other",
+  "url": "https://www.nature.com/naturecareers/jobsrss/?Qualification=46&countrycode=GB",
+  "enabled": true,
+  "found_by": "probe",
+  "aggregator": true
+ },
+ {
+  "institution": "ki (Varbi)",
+  "city": "",
+  "country": "Sweden",
+  "region": "Europe",
+  "url": "https://ki.varbi.com/what:rssfeed/",
+  "enabled": true,
+  "found_by": "probe",
+  "aggregator": true
+ },
+ {
+  "institution": "Carson-Newman College",
+  "city": "",
+  "country": "United States",
+  "region": "North America",
+  "url": "https://cn.edu/jobs/feed",
+  "enabled": true,
+  "found_by": "probe"
+ },
+ {
+  "institution": "Pepperdine University",
+  "city": "",
+  "country": "United States",
+  "region": "North America",
+  "url": "https://jobs.pepperdine.edu/blogs/72a8300e-a9ee-4843-9c36-dc338facd517",
+  "enabled": true,
+  "found_by": "probe"
+ },
+ {
+  "institution": "University of Colorado at Boulder",
+  "city": "",
+  "country": "United States",
+  "region": "North America",
+  "url": "https://jobs.colorado.edu/jobs/SearchJobs/feed/",
+  "enabled": true,
+  "found_by": "probe"
  }
 ]
