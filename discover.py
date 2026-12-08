@@ -78,6 +78,8 @@ def main():
             cands = llm.parse_json(text)
         except Exception as exc:
             print(f"  search '{query[:50]}': {exc}")
+            if "gemini" in llm.exhausted:
+                break  # free daily quota used up; the remaining searches run next time
             continue
         for c in cands if isinstance(cands, list) else []:
             url = c.get("official_url", "")

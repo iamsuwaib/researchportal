@@ -20,7 +20,7 @@ OPENAI_STYLE = {  # name: (endpoint, key env, default models in order of prefere
     "cloudflare": ("https://api.cloudflare.com/client/v4/accounts/{acct}/ai/v1/chat/completions", "CLOUDFLARE_API_TOKEN",
                    M.get("cloudflare", ["@cf/meta/llama-3.3-70b-instruct-fp8-fast"])),
 }
-GEMINI_MODELS = M.get("gemini", CFG.get("gemini_models", ["gemini-flash-latest", "gemini-flash-lite-latest", "gemini-2.5-flash"]))
+GEMINI_MODELS = M.get("gemini", CFG.get("gemini_models", ["gemini-flash-latest", "gemini-flash-lite-latest"]))
 WRITE_ORDER = CFG.get("ai_write_order", ["groq", "cerebras", "mistral", "cloudflare", "gemini"])
 
 exhausted = set()   # providers out of quota for today
@@ -33,7 +33,8 @@ class Busy(Exception):
 
 def _post(url, body, headers, timeout=180):
     req = urllib.request.Request(url, data=json.dumps(body).encode(), method="POST",
-                                 headers={"Content-Type": "application/json", **headers})
+                                 headers={"Content-Type": "application/json", "User-Agent": "Mozilla/5.0 (compatible; ResearchScholarships/1.0)",
+                                          "Accept": "application/json", **headers})
     with urllib.request.urlopen(req, timeout=timeout) as r:
         return json.loads(r.read())
 
@@ -63,6 +64,8 @@ def _openai(name, prompt, max_tokens=4000):
 
 def gemini(prompt, tools=None, json_mode=False):
     key = os.environ.get("GEMINI_API_KEY")
+    if "gemini" in exhausted:
+        raise Busy("quota")
     if not key:
         raise Busy("no key")
     body = {"contents": [{"parts": [{"text": prompt}]}], "generationConfig": {"temperature": 0.4}}
@@ -91,6 +94,7 @@ def gemini(prompt, tools=None, json_mode=False):
             except (KeyError, IndexError):
                 break
     if quota:
+        exhausted.add("gemini")  # free daily quota used up: don't keep asking today
         raise Busy("quota")
     raise Busy("gemini failed")
 
