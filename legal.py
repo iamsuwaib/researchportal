@@ -144,21 +144,18 @@ def advertise(site, email, cur, n_positions):
   <div class="svc-grid">
     <article class="svc">
       <h2>Featured position</h2>
-      <p class="price"><strong>{cur}49</strong> <span>for 30 days</span></p>
       <p>Your vacancy pinned to the top of the relevant lists, highlighted, and written up in full by us from your announcement.</p>
       <ul><li>Top of the homepage and PhD, postdoc or China page</li><li>"Featured" highlight</li><li>Included in the weekly newsletter</li></ul>
       <a class="btn btn-teal" href="mailto:{email}?subject=Featured%20position">Feature a position</a>
     </article>
     <article class="svc">
       <h2>Newsletter sponsorship</h2>
-      <p class="price"><strong>{cur}39</strong> <span>per issue</span></p>
       <p>A short message and link at the top of our weekly email of new positions, sent to subscribed researchers.</p>
       <ul><li>One sponsor per issue</li><li>Text and link written with you</li><li>Ideal for programmes, scholarships and summer schools</li></ul>
       <a class="btn btn-teal" href="mailto:{email}?subject=Newsletter%20sponsorship">Sponsor an issue</a>
     </article>
     <article class="svc">
       <h2>Banner placement</h2>
-      <p class="price"><strong>{cur}99</strong> <span>per month</span></p>
       <p>Your banner on every position page, for graduate programmes, research institutes, language schools or academic services.</p>
       <ul><li>Shown across all listing pages</li><li>Your own image and link</li><li>Monthly visitor report</li></ul>
       <a class="btn btn-teal" href="mailto:{email}?subject=Banner%20advertising">Book a banner</a>
@@ -173,8 +170,8 @@ def advertise(site, email, cur, n_positions):
     </div>
     <div>
       <h2>Get in touch</h2>
-      <p>Email <a href="mailto:{email}?subject={subject}">{email}</a> with your organisation, what you want to promote and your preferred dates. We reply within one working day with availability and an invoice.</p>
-      <p class="muted small">Prices exclude VAT where applicable. Custom packages for doctoral schools and funding programmes are available.</p>
+      <p>Email <a href="mailto:{email}?subject={subject}">{email}</a> with your organisation, what you want to promote and your preferred dates. We reply within one working day with availability and a quote.</p>
+      <p class="muted small">Rates depend on the placement, duration and timing. We tailor packages for universities, doctoral schools and funding programmes.</p>
       <a class="btn btn-sun" href="mailto:{email}?subject={subject}">Email us about advertising</a>
     </div>
   </section>
