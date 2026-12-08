@@ -164,5 +164,601 @@
   "url": "https://jobs.colorado.edu/jobs/SearchJobs/feed/",
   "enabled": true,
   "found_by": "probe"
+ },
+ {
+  "institution": "Nature Careers",
+  "city": "",
+  "country": "",
+  "region": "Other",
+  "url": "https://www.nature.com/naturecareers/jobsrss/?JobType=25",
+  "enabled": true,
+  "found_by": "pattern",
+  "aggregator": true
+ },
+ {
+  "institution": "Nature Careers",
+  "city": "",
+  "country": "",
+  "region": "North America",
+  "url": "https://www.nature.com/naturecareers/jobsrss/?JobType=25&countrycode=US",
+  "enabled": true,
+  "found_by": "pattern",
+  "aggregator": true
+ },
+ {
+  "institution": "Nature Careers",
+  "city": "",
+  "country": "",
+  "region": "North America",
+  "url": "https://www.nature.com/naturecareers/jobsrss/?JobType=25&countrycode=CA",
+  "enabled": true,
+  "found_by": "pattern",
+  "aggregator": true
+ },
+ {
+  "institution": "Nature Careers",
+  "city": "",
+  "country": "",
+  "region": "Europe",
+  "url": "https://www.nature.com/naturecareers/jobsrss/?JobType=25&countrycode=DE",
+  "enabled": true,
+  "found_by": "pattern",
+  "aggregator": true
+ },
+ {
+  "institution": "Nature Careers",
+  "city": "",
+  "country": "",
+  "region": "Europe",
+  "url": "https://www.nature.com/naturecareers/jobsrss/?JobType=25&countrycode=CH",
+  "enabled": true,
+  "found_by": "pattern",
+  "aggregator": true
+ },
+ {
+  "institution": "Nature Careers",
+  "city": "",
+  "country": "",
+  "region": "Europe",
+  "url": "https://www.nature.com/naturecareers/jobsrss/?JobType=25&countrycode=NL",
+  "enabled": true,
+  "found_by": "pattern",
+  "aggregator": true
+ },
+ {
+  "institution": "Nature Careers",
+  "city": "",
+  "country": "",
+  "region": "Europe",
+  "url": "https://www.nature.com/naturecareers/jobsrss/?JobType=25&countrycode=FR",
+  "enabled": true,
+  "found_by": "pattern",
+  "aggregator": true
+ },
+ {
+  "institution": "Nature Careers",
+  "city": "",
+  "country": "",
+  "region": "Europe",
+  "url": "https://www.nature.com/naturecareers/jobsrss/?JobType=25&countrycode=SE",
+  "enabled": true,
+  "found_by": "pattern",
+  "aggregator": true
+ },
+ {
+  "institution": "Nature Careers",
+  "city": "",
+  "country": "",
+  "region": "Europe",
+  "url": "https://www.nature.com/naturecareers/jobsrss/?JobType=25&countrycode=DK",
+  "enabled": true,
+  "found_by": "pattern",
+  "aggregator": true
+ },
+ {
+  "institution": "Nature Careers",
+  "city": "",
+  "country": "",
+  "region": "Europe",
+  "url": "https://www.nature.com/naturecareers/jobsrss/?JobType=25&countrycode=AT",
+  "enabled": true,
+  "found_by": "pattern",
+  "aggregator": true
+ },
+ {
+  "institution": "Nature Careers",
+  "city": "",
+  "country": "",
+  "region": "Europe",
+  "url": "https://www.nature.com/naturecareers/jobsrss/?JobType=25&countrycode=BE",
+  "enabled": true,
+  "found_by": "pattern",
+  "aggregator": true
+ },
+ {
+  "institution": "Nature Careers",
+  "city": "",
+  "country": "",
+  "region": "Europe",
+  "url": "https://www.nature.com/naturecareers/jobsrss/?JobType=25&countrycode=IT",
+  "enabled": true,
+  "found_by": "pattern",
+  "aggregator": true
+ },
+ {
+  "institution": "Nature Careers",
+  "city": "",
+  "country": "",
+  "region": "Europe",
+  "url": "https://www.nature.com/naturecareers/jobsrss/?JobType=25&countrycode=ES",
+  "enabled": true,
+  "found_by": "pattern",
+  "aggregator": true
+ },
+ {
+  "institution": "Nature Careers",
+  "city": "",
+  "country": "",
+  "region": "China",
+  "url": "https://www.nature.com/naturecareers/jobsrss/?JobType=25&countrycode=CN",
+  "enabled": true,
+  "found_by": "pattern",
+  "aggregator": true
+ },
+ {
+  "institution": "Nature Careers",
+  "city": "",
+  "country": "",
+  "region": "Asia-Pacific",
+  "url": "https://www.nature.com/naturecareers/jobsrss/?JobType=25&countrycode=SG",
+  "enabled": true,
+  "found_by": "pattern",
+  "aggregator": true
+ },
+ {
+  "institution": "Nature Careers",
+  "city": "",
+  "country": "",
+  "region": "Asia-Pacific",
+  "url": "https://www.nature.com/naturecareers/jobsrss/?JobType=25&countrycode=HK",
+  "enabled": true,
+  "found_by": "pattern",
+  "aggregator": true
+ },
+ {
+  "institution": "Nature Careers",
+  "city": "",
+  "country": "",
+  "region": "Asia-Pacific",
+  "url": "https://www.nature.com/naturecareers/jobsrss/?JobType=25&countrycode=JP",
+  "enabled": true,
+  "found_by": "pattern",
+  "aggregator": true
+ },
+ {
+  "institution": "Nature Careers",
+  "city": "",
+  "country": "",
+  "region": "Asia-Pacific",
+  "url": "https://www.nature.com/naturecareers/jobsrss/?JobType=25&countrycode=AU",
+  "enabled": true,
+  "found_by": "pattern",
+  "aggregator": true
+ },
+ {
+  "institution": "Nature Careers",
+  "city": "",
+  "country": "",
+  "region": "Middle East",
+  "url": "https://www.nature.com/naturecareers/jobsrss/?JobType=25&countrycode=SA",
+  "enabled": true,
+  "found_by": "pattern",
+  "aggregator": true
+ },
+ {
+  "institution": "Nature Careers",
+  "city": "",
+  "country": "",
+  "region": "Other",
+  "url": "https://www.nature.com/naturecareers/jobsrss/?Qualification=46",
+  "enabled": true,
+  "found_by": "pattern",
+  "aggregator": true
+ },
+ {
+  "institution": "Nature Careers",
+  "city": "",
+  "country": "",
+  "region": "North America",
+  "url": "https://www.nature.com/naturecareers/jobsrss/?Qualification=46&countrycode=US",
+  "enabled": true,
+  "found_by": "pattern",
+  "aggregator": true
+ },
+ {
+  "institution": "Nature Careers",
+  "city": "",
+  "country": "",
+  "region": "North America",
+  "url": "https://www.nature.com/naturecareers/jobsrss/?Qualification=46&countrycode=CA",
+  "enabled": true,
+  "found_by": "pattern",
+  "aggregator": true
+ },
+ {
+  "institution": "Nature Careers",
+  "city": "",
+  "country": "",
+  "region": "Europe",
+  "url": "https://www.nature.com/naturecareers/jobsrss/?Qualification=46&countrycode=DE",
+  "enabled": true,
+  "found_by": "pattern",
+  "aggregator": true
+ },
+ {
+  "institution": "Nature Careers",
+  "city": "",
+  "country": "",
+  "region": "Europe",
+  "url": "https://www.nature.com/naturecareers/jobsrss/?Qualification=46&countrycode=CH",
+  "enabled": true,
+  "found_by": "pattern",
+  "aggregator": true
+ },
+ {
+  "institution": "Nature Careers",
+  "city": "",
+  "country": "",
+  "region": "Europe",
+  "url": "https://www.nature.com/naturecareers/jobsrss/?Qualification=46&countrycode=NL",
+  "enabled": true,
+  "found_by": "pattern",
+  "aggregator": true
+ },
+ {
+  "institution": "Nature Careers",
+  "city": "",
+  "country": "",
+  "region": "Europe",
+  "url": "https://www.nature.com/naturecareers/jobsrss/?Qualification=46&countrycode=FR",
+  "enabled": true,
+  "found_by": "pattern",
+  "aggregator": true
+ },
+ {
+  "institution": "Nature Careers",
+  "city": "",
+  "country": "",
+  "region": "Europe",
+  "url": "https://www.nature.com/naturecareers/jobsrss/?Qualification=46&countrycode=SE",
+  "enabled": true,
+  "found_by": "pattern",
+  "aggregator": true
+ },
+ {
+  "institution": "Nature Careers",
+  "city": "",
+  "country": "",
+  "region": "Europe",
+  "url": "https://www.nature.com/naturecareers/jobsrss/?Qualification=46&countrycode=DK",
+  "enabled": true,
+  "found_by": "pattern",
+  "aggregator": true
+ },
+ {
+  "institution": "Nature Careers",
+  "city": "",
+  "country": "",
+  "region": "Europe",
+  "url": "https://www.nature.com/naturecareers/jobsrss/?Qualification=46&countrycode=AT",
+  "enabled": true,
+  "found_by": "pattern",
+  "aggregator": true
+ },
+ {
+  "institution": "Nature Careers",
+  "city": "",
+  "country": "",
+  "region": "Europe",
+  "url": "https://www.nature.com/naturecareers/jobsrss/?Qualification=46&countrycode=BE",
+  "enabled": true,
+  "found_by": "pattern",
+  "aggregator": true
+ },
+ {
+  "institution": "Nature Careers",
+  "city": "",
+  "country": "",
+  "region": "Europe",
+  "url": "https://www.nature.com/naturecareers/jobsrss/?Qualification=46&countrycode=IT",
+  "enabled": true,
+  "found_by": "pattern",
+  "aggregator": true
+ },
+ {
+  "institution": "Nature Careers",
+  "city": "",
+  "country": "",
+  "region": "Europe",
+  "url": "https://www.nature.com/naturecareers/jobsrss/?Qualification=46&countrycode=ES",
+  "enabled": true,
+  "found_by": "pattern",
+  "aggregator": true
+ },
+ {
+  "institution": "Nature Careers",
+  "city": "",
+  "country": "",
+  "region": "China",
+  "url": "https://www.nature.com/naturecareers/jobsrss/?Qualification=46&countrycode=CN",
+  "enabled": true,
+  "found_by": "pattern",
+  "aggregator": true
+ },
+ {
+  "institution": "Nature Careers",
+  "city": "",
+  "country": "",
+  "region": "Asia-Pacific",
+  "url": "https://www.nature.com/naturecareers/jobsrss/?Qualification=46&countrycode=SG",
+  "enabled": true,
+  "found_by": "pattern",
+  "aggregator": true
+ },
+ {
+  "institution": "Nature Careers",
+  "city": "",
+  "country": "",
+  "region": "Asia-Pacific",
+  "url": "https://www.nature.com/naturecareers/jobsrss/?Qualification=46&countrycode=HK",
+  "enabled": true,
+  "found_by": "pattern",
+  "aggregator": true
+ },
+ {
+  "institution": "Nature Careers",
+  "city": "",
+  "country": "",
+  "region": "Asia-Pacific",
+  "url": "https://www.nature.com/naturecareers/jobsrss/?Qualification=46&countrycode=JP",
+  "enabled": true,
+  "found_by": "pattern",
+  "aggregator": true
+ },
+ {
+  "institution": "Nature Careers",
+  "city": "",
+  "country": "",
+  "region": "Asia-Pacific",
+  "url": "https://www.nature.com/naturecareers/jobsrss/?Qualification=46&countrycode=AU",
+  "enabled": true,
+  "found_by": "pattern",
+  "aggregator": true
+ },
+ {
+  "institution": "Nature Careers",
+  "city": "",
+  "country": "",
+  "region": "Middle East",
+  "url": "https://www.nature.com/naturecareers/jobsrss/?Qualification=46&countrycode=SA",
+  "enabled": true,
+  "found_by": "pattern",
+  "aggregator": true
+ },
+ {
+  "institution": "Lund University",
+  "city": "",
+  "country": "Sweden",
+  "region": "Europe",
+  "url": "https://lu.varbi.com/what:rssfeed/",
+  "enabled": true,
+  "found_by": "pattern"
+ },
+ {
+  "institution": "Uppsala University",
+  "city": "",
+  "country": "Sweden",
+  "region": "Europe",
+  "url": "https://uu.varbi.com/what:rssfeed/",
+  "enabled": true,
+  "found_by": "pattern"
+ },
+ {
+  "institution": "University of Gothenburg",
+  "city": "",
+  "country": "Sweden",
+  "region": "Europe",
+  "url": "https://gu.varbi.com/what:rssfeed/",
+  "enabled": true,
+  "found_by": "pattern"
+ },
+ {
+  "institution": "Umeå University",
+  "city": "",
+  "country": "Sweden",
+  "region": "Europe",
+  "url": "https://umu.varbi.com/what:rssfeed/",
+  "enabled": true,
+  "found_by": "pattern"
+ },
+ {
+  "institution": "Stockholm University",
+  "city": "",
+  "country": "Sweden",
+  "region": "Europe",
+  "url": "https://su.varbi.com/what:rssfeed/",
+  "enabled": true,
+  "found_by": "pattern"
+ },
+ {
+  "institution": "Linköping University",
+  "city": "",
+  "country": "Sweden",
+  "region": "Europe",
+  "url": "https://liu.varbi.com/what:rssfeed/",
+  "enabled": true,
+  "found_by": "pattern"
+ },
+ {
+  "institution": "Swedish University of Agricultural Sciences",
+  "city": "",
+  "country": "Sweden",
+  "region": "Europe",
+  "url": "https://slu.varbi.com/what:rssfeed/",
+  "enabled": true,
+  "found_by": "pattern"
+ },
+ {
+  "institution": "KTH Royal Institute of Technology",
+  "city": "",
+  "country": "Sweden",
+  "region": "Europe",
+  "url": "https://kth.varbi.com/what:rssfeed/",
+  "enabled": true,
+  "found_by": "pattern"
+ },
+ {
+  "institution": "Karlstad University",
+  "city": "",
+  "country": "Sweden",
+  "region": "Europe",
+  "url": "https://kau.varbi.com/what:rssfeed/",
+  "enabled": true,
+  "found_by": "pattern"
+ },
+ {
+  "institution": "Linnaeus University",
+  "city": "",
+  "country": "Sweden",
+  "region": "Europe",
+  "url": "https://lnu.varbi.com/what:rssfeed/",
+  "enabled": true,
+  "found_by": "pattern"
+ },
+ {
+  "institution": "Mid Sweden University",
+  "city": "",
+  "country": "Sweden",
+  "region": "Europe",
+  "url": "https://miun.varbi.com/what:rssfeed/",
+  "enabled": true,
+  "found_by": "pattern"
+ },
+ {
+  "institution": "Örebro University",
+  "city": "",
+  "country": "Sweden",
+  "region": "Europe",
+  "url": "https://oru.varbi.com/what:rssfeed/",
+  "enabled": true,
+  "found_by": "pattern"
+ },
+ {
+  "institution": "University of Gävle",
+  "city": "",
+  "country": "Sweden",
+  "region": "Europe",
+  "url": "https://hig.varbi.com/what:rssfeed/",
+  "enabled": true,
+  "found_by": "pattern"
+ },
+ {
+  "institution": "Mälardalen University",
+  "city": "",
+  "country": "Sweden",
+  "region": "Europe",
+  "url": "https://mdu.varbi.com/what:rssfeed/",
+  "enabled": true,
+  "found_by": "pattern"
+ },
+ {
+  "institution": "Chalmers University of Technology",
+  "city": "",
+  "country": "Sweden",
+  "region": "Europe",
+  "url": "https://chalmers.varbi.com/what:rssfeed/",
+  "enabled": true,
+  "found_by": "pattern"
+ },
+ {
+  "institution": "Luleå University of Technology",
+  "city": "",
+  "country": "Sweden",
+  "region": "Europe",
+  "url": "https://ltu.varbi.com/what:rssfeed/",
+  "enabled": true,
+  "found_by": "pattern"
+ },
+ {
+  "institution": "University of Skövde",
+  "city": "",
+  "country": "Sweden",
+  "region": "Europe",
+  "url": "https://his.varbi.com/what:rssfeed/",
+  "enabled": true,
+  "found_by": "pattern"
+ },
+ {
+  "institution": "University of Borås",
+  "city": "",
+  "country": "Sweden",
+  "region": "Europe",
+  "url": "https://hb.varbi.com/what:rssfeed/",
+  "enabled": true,
+  "found_by": "pattern"
+ },
+ {
+  "institution": "Halmstad University",
+  "city": "",
+  "country": "Sweden",
+  "region": "Europe",
+  "url": "https://hh.varbi.com/what:rssfeed/",
+  "enabled": true,
+  "found_by": "pattern"
+ },
+ {
+  "institution": "University West",
+  "city": "",
+  "country": "Sweden",
+  "region": "Europe",
+  "url": "https://hv.varbi.com/what:rssfeed/",
+  "enabled": true,
+  "found_by": "pattern"
+ },
+ {
+  "institution": "Malmö University",
+  "city": "",
+  "country": "Sweden",
+  "region": "Europe",
+  "url": "https://mau.varbi.com/what:rssfeed/",
+  "enabled": true,
+  "found_by": "pattern"
+ },
+ {
+  "institution": "Blekinge Institute of Technology",
+  "city": "",
+  "country": "Sweden",
+  "region": "Europe",
+  "url": "https://bth.varbi.com/what:rssfeed/",
+  "enabled": true,
+  "found_by": "pattern"
+ },
+ {
+  "institution": "Södertörn University",
+  "city": "",
+  "country": "Sweden",
+  "region": "Europe",
+  "url": "https://sh.varbi.com/what:rssfeed/",
+  "enabled": true,
+  "found_by": "pattern"
+ },
+ {
+  "institution": "Dalarna University",
+  "city": "",
+  "country": "Sweden",
+  "region": "Europe",
+  "url": "https://du.varbi.com/what:rssfeed/",
+  "enabled": true,
+  "found_by": "pattern"
  }
 ]

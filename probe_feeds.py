@@ -27,6 +27,8 @@ PATTERNS = [
     "https://jobs.{d}/RSS/rss.aspx", "https://www.{d}/jobs/rss/rss.aspx", "https://{d}/jobs/rss/rss.aspx",
     "https://jobs.{d}/rss", "https://jobs.{d}/feed", "https://{d}/jobs/feed", "https://www.{d}/jobs/feed",
     "https://careers.{d}/rss", "https://{d}/en/jobs/rss", "https://www.{d}/vacancies/rss",
+    "https://jobs.{d}/jobs/SearchJobs/feed/", "https://careers.{d}/jobs/SearchJobs/feed/",
+    "https://{s}.varbi.com/what:rssfeed/",
 ]
 # pages that may advertise a feed (<link rel="alternate" type="application/rss+xml">)
 PAGES = ["https://www.{d}/jobs", "https://www.{d}/careers", "https://www.{d}/vacancies", "https://jobs.{d}/",
@@ -110,7 +112,7 @@ def probe_university(u):
         return []
     found = []
     for pat in PATTERNS:
-        url = pat.format(d=domain)
+        url = pat.format(d=domain, s=domain.split(".")[0])
         n = check_feed(url)
         if n > 0:
             found.append(url)
