@@ -6221,7 +6221,8 @@
   "added_on": "2026-12-08",
   "link_ok": true,
   "needs_summary": true,
-  "id": "research-associate-ss14075-university-of-bath"
+  "id": "research-associate-ss14075-university-of-bath",
+  "gemini_failed": true
  },
  {
   "title": "Research Associate (ED14082)",
@@ -6893,7 +6894,8 @@
   "added_on": "2026-12-08",
   "link_ok": true,
   "needs_summary": true,
-  "id": "marie-sklodowska-curie-dual-doctoral-network-phd-fellow-in-pedestrian"
+  "id": "marie-sklodowska-curie-dual-doctoral-network-phd-fellow-in-pedestrian",
+  "gemini_failed": true
  },
  {
   "title": "Research Fellow in Quantum Criticality and Conformal Field Theory (EPSPA1140)",
@@ -7295,6 +7297,7 @@
   "added_on": "2026-12-08",
   "link_ok": true,
   "enriched": true,
-  "id": "senior-research-fellow-1126-386-royal-holloway-university-of-london"
+  "id": "senior-research-fellow-1126-386-royal-holloway-university-of-london",
+  "gemini_failed": true
  }
 ]
