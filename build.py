@@ -1,0 +1,512 @@
+#!/usr/bin/env python3
+"""ResearchPortal static site generator.
+
+Reads config.json and data/positions.json, writes the full website into ./site
+No third-party packages needed (Python 3.8+).
+
+    python build.py            # build into ./site
+    python build.py --today 2026-12-20   # pretend a different date (testing)
+"""
+import json, re, html, shutil, sys, datetime as dt
+from pathlib import Path
+from urllib.parse import urlparse
+
+ROOT = Path(__file__).resolve().parent
+OUT = ROOT / "site"
+CFG = json.loads((ROOT / "config.json").read_text(encoding="utf-8"))
+SITE = CFG["site_name"]
+BASE = CFG["base_url"].rstrip("/")
+CUR = CFG.get("currency_symbol", "€")
+
+TODAY = dt.date.today()
+if "--today" in sys.argv:
+    TODAY = dt.date.fromisoformat(sys.argv[sys.argv.index("--today") + 1])
+
+FIELDS = {
+    "Life Sciences & Medicine": "#0E7C7B",
+    "Computer Science & AI": "#3D5AFE",
+    "Engineering": "#B5651D",
+    "Physics & Mathematics": "#6A4C93",
+    "Chemistry & Materials": "#C2185B",
+    "Earth & Environment": "#2E7D32",
+    "Social Sciences & Economics": "#00838F",
+    "Humanities & Arts": "#8D6E63",
+    "Agriculture & Food": "#7CB342",
+    "Multiple disciplines": "#546E7A",
+}
+REGIONS = ["Europe", "North America", "China", "Asia-Pacific", "Middle East", "Other"]
+SOON_DAYS = 14
+
+e = lambda s: html.escape(str(s or ""), quote=True)
+
+
+def slugify(s):
+    s = re.sub(r"[^a-z0-9]+", "-", s.lower()).strip("-")
+    return s[:70].rstrip("-")
+
+
+def parse_deadline(p):
+    d = (p.get("deadline") or "").strip()
+    try:
+        return dt.date.fromisoformat(d[:10])
+    except ValueError:
+        return None
+
+
+def fmt_date(d):
+    return f"{d.day} {d.strftime('%b %Y')}" if d else ""
+
+
+def load_positions():
+    raw = json.loads((ROOT / "data" / "positions.json").read_text(encoding="utf-8"))
+    seen, out = set(), []
+    for p in raw:
+        if p.get("hidden"):
+            continue
+        p.setdefault("id", slugify(f"{p.get('title','')} {p.get('institution','')}"))
+        if p["id"] in seen:
+            p["id"] += "-" + str(len(seen))
+        seen.add(p["id"])
+        if p.get("field") not in FIELDS:
+            p["field"] = "Multiple disciplines"
+        if p.get("region") not in REGIONS:
+            p["region"] = "Other"
+        dl = parse_deadline(p)
+        p["_dl"] = dl
+        p["_rolling"] = dl is None
+        if dl is None:
+            p["_status"] = "open"
+            p["_days"] = None
+        else:
+            days = (dl - TODAY).days
+            p["_days"] = days
+            p["_status"] = "closed" if days < 0 else ("soon" if days <= SOON_DAYS else "open")
+        if p.get("link_ok") is False:  # official page has disappeared: treat as closed
+            p["_status"] = "closed"
+        p["_apply"] = p.get("official_url") or p.get("source_url")
+        out.append(p)
+    return out
+
+
+# ---------------------------------------------------------------- layout
+
+def head(title, desc, path, extra=""):
+    canon = f"{BASE}/{path}" if path else f"{BASE}/"
+    ads = ""
+    if CFG.get("adsense_client"):
+        ads = (f'<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client={e(CFG["adsense_client"])}" '
+               'crossorigin="anonymous"></script>')
+    ga = ""
+    if CFG.get("google_analytics_id"):
+        gid = e(CFG["google_analytics_id"])
+        ga = (f'<script async src="https://www.googletagmanager.com/gtag/js?id={gid}"></script>'
+              f"<script>window.dataLayer=window.dataLayer||[];function gtag(){{dataLayer.push(arguments)}}gtag('js',new Date());gtag('config','{gid}');</script>")
+    return f"""<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{e(title)}</title>
+<meta name="description" content="{e(desc)}">
+<link rel="canonical" href="{e(canon)}">
+<meta property="og:title" content="{e(title)}">
+<meta property="og:description" content="{e(desc)}">
+<meta property="og:type" content="website">
+<meta property="og:url" content="{e(canon)}">
+<link rel="alternate" type="application/rss+xml" title="{e(SITE)} new positions" href="{{R}}feed.xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400&family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="{{R}}assets/style.css">
+<link rel="icon" href="{{R}}assets/favicon.svg" type="image/svg+xml">
+{ads}{ga}{extra}
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top">
+  <div class="wrap top-in">
+    <a class="logo" href="{{R}}index.html" aria-label="{e(SITE)} home"><span class="logo-mark" aria-hidden="true"></span>{e(SITE)}</a>
+    <nav class="nav" aria-label="Main">
+      <a href="{{R}}phd.html">PhD</a>
+      <a href="{{R}}postdoc.html">Postdoc</a>
+      <a href="{{R}}china.html">China postdocs</a>
+      <a href="{{R}}services.html" class="nav-cta">Get application help</a>
+    </nav>
+  </div>
+</header>
+"""
+
+
+def foot():
+    yr = TODAY.year
+    news = CFG.get("newsletter_form_action")
+    form_action = e(news) if news else f"mailto:{e(CFG['contact_email'])}?subject=Subscribe%20to%20weekly%20positions"
+    method = "post" if news else "get"
+    return f"""
+<section class="news" aria-labelledby="news-h">
+  <div class="wrap news-in">
+    <div>
+      <h2 id="news-h">New positions every Monday</h2>
+      <p>One email a week with the best new openings and the ones closing soon. Unsubscribe any time.</p>
+    </div>
+    <form class="news-form" action="{form_action}" method="{method}">
+      <label class="sr" for="news-email">Email address</label>
+      <input id="news-email" type="email" name="email" placeholder="you@university.edu" required>
+      <button type="submit">Subscribe</button>
+    </form>
+  </div>
+</section>
+<footer class="foot">
+  <div class="wrap foot-in">
+    <div>
+      <a class="logo logo-sm" href="{{R}}index.html"><span class="logo-mark" aria-hidden="true"></span>{e(SITE)}</a>
+      <p class="muted">{e(CFG['tagline'])}.</p>
+    </div>
+    <nav aria-label="Footer">
+      <a href="{{R}}phd.html">PhD positions</a>
+      <a href="{{R}}postdoc.html">Postdoc positions</a>
+      <a href="{{R}}china.html">China postdocs</a>
+      <a href="{{R}}archive.html">Closed positions</a>
+      <a href="{{R}}services.html">Application help</a>
+      <a href="{{R}}about.html">About and disclaimer</a>
+      <a href="{{R}}feed.xml">RSS feed</a>
+    </nav>
+    <p class="muted small">Every listing is a summary written by us. Details can change, so always check the official announcement before applying. &copy; {yr} {e(SITE)}</p>
+  </div>
+</footer>
+<script src="{{R}}assets/app.js" defer></script>
+</body>
+</html>"""
+
+
+def page(path, title, desc, body, extra_head=""):
+    depth = path.count("/")
+    R = "../" * depth
+    doc = (head(title, desc, path, extra_head) + f'<main id="main">{body}</main>' + foot()).replace("{R}", R)
+    f = OUT / path
+    f.parent.mkdir(parents=True, exist_ok=True)
+    f.write_text(doc, encoding="utf-8")
+
+
+# ---------------------------------------------------------------- pieces
+
+def clock(p, big=False):
+    cls = "clock big" if big else "clock"
+    dl = p["_dl"]
+    if p["_rolling"]:
+        return (f'<div class="{cls} rolling" data-deadline=""><div class="days"><strong>Open</strong> until filled</div>'
+                f'<div class="bar"><i></i></div><div class="date">No fixed deadline</div></div>')
+    d = p["_days"]
+    width = max(0, min(100, round(d / 60 * 100))) if d is not None else 0
+    state = "closed" if d < 0 else ("soon" if d <= 7 else ("near" if d <= SOON_DAYS else ""))
+    if d < 0:
+        label = "<strong>Closed</strong>"
+    elif d == 0:
+        label = "<strong>Today</strong> last day"
+    else:
+        label = f"<strong>{d}</strong> {'day' if d == 1 else 'days'} left"
+    return (f'<div class="{cls} {state}" data-deadline="{dl.isoformat()}"><div class="days">{label}</div>'
+            f'<div class="bar"><i style="width:{width}%"></i></div><div class="date">Closes {fmt_date(dl)}</div></div>')
+
+
+def tags(p):
+    t = p.get("type", "")
+    c = FIELDS[p["field"]]
+    return (f'<div class="tags"><span class="kind kind-{e(t.lower())}">{e(t)}</span>'
+            f'<span class="field" style="--fc:{c}">{e(p["field"])}</span></div>')
+
+
+def where(p):
+    bits = [p.get("institution"), p.get("city"), p.get("country")]
+    return ", ".join(e(b) for b in bits if b and b != "Not stated")
+
+
+def row(p, R=""):
+    text = " ".join(str(p.get(k, "")) for k in ("title", "institution", "department", "city", "country", "field", "summary")).lower()
+    return f"""<article class="job" data-type="{e(p['type'])}" data-region="{e(p['region'])}" data-field="{e(p['field'])}" data-deadline="{p['_dl'].isoformat() if p['_dl'] else ''}" data-posted="{e(p.get('posted',''))}" data-text="{e(text)}">
+  <div class="job-main">
+    {tags(p)}
+    <h3><a href="{R}positions/{p['id']}.html">{e(p['title'])}</a></h3>
+    <p class="job-where">{where(p)}</p>
+    <p class="job-sum">{e(p.get('summary',''))}</p>
+  </div>
+  {clock(p)}
+</article>"""
+
+
+def filters(items, preset):
+    types = sorted({p["type"] for p in items})
+    regions = [r for r in REGIONS if any(p["region"] == r for p in items)]
+    fields = [f for f in FIELDS if any(p["field"] == f for p in items)]
+
+    def group(name, label, opts, lock=None):
+        if lock:
+            return ""
+        o = "".join(f'<label class="chk"><input type="checkbox" name="{name}" value="{e(v)}"><span>{e(v)}</span>'
+                    f'<em>{sum(1 for p in items if p[name] == v)}</em></label>' for v in opts)
+        return f'<fieldset><legend>{label}</legend>{o}</fieldset>'
+
+    return f"""<aside class="filters" aria-label="Filter positions">
+  <form id="filter-form">
+    <label class="sr" for="q">Search</label>
+    <input id="q" name="q" type="search" placeholder="Search a topic, university or country">
+    <label class="toggle"><input type="checkbox" name="soon" value="1"><span>Closing in the next {SOON_DAYS} days</span></label>
+    {group('type', 'Position', types, preset.get('type'))}
+    {group('region', 'Region', regions, preset.get('region'))}
+    {group('field', 'Field', fields)}
+    <label class="sort">Sort by
+      <select name="sort"><option value="deadline">Deadline, soonest first</option><option value="new">Newest added</option></select>
+    </label>
+    <button type="reset" class="reset">Clear filters</button>
+  </form>
+</aside>"""
+
+
+def ad_slot():
+    if not CFG.get("adsense_client"):
+        return ""
+    return (f'<div class="ad"><ins class="adsbygoogle" style="display:block" data-ad-client="{e(CFG["adsense_client"])}" '
+            'data-ad-format="auto" data-full-width-responsive="true"></ins><script>(adsbygoogle=window.adsbygoogle||[]).push({});</script></div>')
+
+
+def service_banner(R, pid=""):
+    q = f"?position={pid}" if pid else ""
+    return f"""<aside class="help">
+  <div>
+    <h2>Applying? Let a researcher check your documents first.</h2>
+    <p>We review CVs, cover letters and research proposals for PhD and postdoc applications, including the Chinese postdoc format. Most reviews come back within 48 hours.</p>
+  </div>
+  <a class="btn btn-sun" href="{R}services.html{q}">See services and prices</a>
+</aside>"""
+
+
+def listing(items, preset):
+    items = sorted(items, key=lambda p: (p["_dl"] or dt.date.max))
+    rows = "\n".join(row(p) for p in items)
+    lock = " ".join(f'data-lock-{k}="{e(v)}"' for k, v in preset.items())
+    return f"""<div class="board" {lock}>
+  {filters(items, preset)}
+  <section class="results" aria-live="polite">
+    <p class="count"><strong id="count">{len(items)}</strong> open positions</p>
+    <div id="jobs">{rows}</div>
+    <div class="empty" hidden><h3>No positions match these filters</h3><p>Try removing a filter or searching a broader word, like "biology" instead of "CRISPR screening".</p></div>
+  </section>
+</div>"""
+
+
+# ---------------------------------------------------------------- pages
+
+def build_lists(pos):
+    live = [p for p in pos if p["_status"] != "closed"]
+    soon = sorted([p for p in live if p["_dl"]], key=lambda p: p["_dl"])[:5]
+    n_inst = len({p.get("institution") for p in live})
+    n_ctry = len({p.get("country") for p in live})
+    soon_html = "".join(
+        f'<li><a href="positions/{p["id"]}.html"><span class="s-title">{e(p["title"])}</span>'
+        f'<span class="s-inst">{e(p.get("institution",""))}</span></a>{clock(p)}</li>' for p in soon)
+    hero = f"""<section class="hero">
+  <div class="wrap hero-in">
+    <div class="hero-copy">
+      <h1>Find your PhD or postdoc before the deadline finds you.</h1>
+      <p class="lead">We read university announcements from Europe, North America, Asia and China every day and rewrite them in plain English: what the project is, who can apply, how much it pays and when it closes. Then we send you straight to the official page to apply.</p>
+      <form class="hero-search" action="index.html#board" onsubmit="return window.rpHeroSearch && rpHeroSearch(this)">
+        <label class="sr" for="hq">Search positions</label>
+        <input id="hq" name="q" type="search" placeholder="Try &quot;cancer&quot;, &quot;machine learning&quot; or &quot;Germany&quot;">
+        <button type="submit">Search</button>
+      </form>
+      <p class="hero-facts"><strong>{len(live)}</strong> open positions at <strong>{n_inst}</strong> institutions in <strong>{n_ctry}</strong> countries. Last updated {fmt_date(TODAY)}.</p>
+    </div>
+    <div class="soon-board">
+      <h2>Closing soonest</h2>
+      <ol class="soon">{soon_html}</ol>
+    </div>
+  </div>
+</section>"""
+    steps = """<section class="steps wrap" aria-labelledby="steps-h">
+  <h2 id="steps-h">How to use this site</h2>
+  <ol>
+    <li><h3>Find</h3><p>Filter by field, country and deadline. Every listing shows exactly how many days are left.</p></li>
+    <li><h3>Prepare</h3><p>Read our summary of the project and requirements, then get your CV and cover letter ready. We can help with that.</p></li>
+    <li><h3>Apply at the source</h3><p>Every listing links to the official university announcement. You always apply directly to the institution, never through us.</p></li>
+  </ol>
+</section>"""
+    body = hero + f'<div class="wrap" id="board">{listing(live, {})}</div>' + ad_slot() + steps + f'<div class="wrap">{service_banner("")}</div>'
+    page("index.html", f"{SITE}: open PhD and postdoc positions worldwide",
+         f"{len(live)} open PhD and postdoc positions in Europe, North America, Asia and China, summarised in plain English with deadlines and official links.", body)
+
+    def sub(path, kind_title, intro, preset, filt, desc):
+        items = [p for p in live if filt(p)]
+        b = f"""<section class="subhero"><div class="wrap"><h1>{kind_title}</h1><p class="lead">{intro}</p></div></section>
+<div class="wrap" id="board">{listing(items, preset)}</div>{ad_slot()}<div class="wrap">{service_banner('')}</div>"""
+        page(path, f"{kind_title} | {SITE}", desc, b)
+
+    sub("phd.html", "Open PhD positions",
+        "Funded doctoral positions and PhD scholarships, sorted by deadline. Most come with a salary or stipend and cover tuition.",
+        {"type": "PhD"}, lambda p: p["type"] == "PhD", "Funded PhD positions worldwide with deadlines, funding and official links.")
+    sub("postdoc.html", "Open postdoc positions",
+        "Postdoctoral research positions at universities and institutes, with salary, contract length and deadline at a glance.",
+        {"type": "Postdoc"}, lambda p: p["type"] == "Postdoc", "Open postdoctoral positions worldwide with salary, duration and deadlines.")
+    sub("china.html", "Postdoc positions in China",
+        "Chinese universities are hiring postdocs in every field, often with high salaries and housing support. We translate the announcements into English so you can understand them without reading Chinese. Most ask for a PhD obtained within the last few years and an age limit of about 35, so check each listing.",
+        {"region": "China"}, lambda p: p["region"] == "China", "English summaries of postdoc recruitment announcements from Chinese universities and institutes.")
+
+    closed = sorted([p for p in pos if p["_status"] == "closed"], key=lambda p: p["_dl"] or dt.date.min, reverse=True)
+    rows = "\n".join(row(p) for p in closed) or '<p class="muted">No closed positions yet.</p>'
+    page("archive.html", f"Closed positions | {SITE}", "Positions whose deadlines have passed, kept for reference.",
+         f'<section class="subhero"><div class="wrap"><h1>Closed positions</h1><p class="lead">These deadlines have passed. They stay here because labs that hired once often hire again, so they are a good list of groups to contact.</p></div></section><div class="wrap"><div id="jobs" class="static-list">{rows}</div></div>')
+    return live
+
+
+def jsonld(p):
+    data = {
+        "@context": "https://schema.org/", "@type": "JobPosting",
+        "title": p["title"],
+        "description": "<p>" + html.escape(p.get("summary", "")) + "</p><ul>" + "".join(f"<li>{html.escape(r)}</li>" for r in p.get("requirements", [])) + "</ul>",
+        "datePosted": p.get("posted") or p.get("verified_on") or TODAY.isoformat(),
+        "employmentType": "FULL_TIME",
+        "hiringOrganization": {"@type": "Organization", "name": p.get("institution", ""), "sameAs": "https://" + urlparse(p["_apply"] or "").netloc},
+        "jobLocation": {"@type": "Place", "address": {"@type": "PostalAddress", "addressLocality": p.get("city", ""), "addressCountry": p.get("country", "")}},
+        "directApply": False,
+    }
+    if p["_dl"]:
+        data["validThrough"] = p["_dl"].isoformat() + "T23:59"
+    return '<script type="application/ld+json">' + json.dumps(data, ensure_ascii=False).replace("</", "<\\/") + "</script>"
+
+
+def build_details(pos, live):
+    for p in pos:
+        R = "../"
+        facts = [("Institution", p.get("institution")), ("Department", p.get("department")),
+                 ("Location", ", ".join(x for x in [p.get("city"), p.get("country")] if x and x != "Not stated")),
+                 ("Funding", p.get("funding")), ("Duration", p.get("duration")),
+                 ("Deadline", fmt_date(p["_dl"]) if p["_dl"] else "Open until filled"),
+                 ("Posted", p.get("posted") and fmt_date(dt.date.fromisoformat(p["posted"][:10]))),
+                 ("Last checked by us", p.get("verified_on") and fmt_date(dt.date.fromisoformat(p["verified_on"][:10])))]
+        facts_html = "".join(f"<div><dt>{k}</dt><dd>{e(v)}</dd></div>" for k, v in facts if v and v != "Not stated")
+        reqs = "".join(f"<li>{e(r)}</li>" for r in p.get("requirements", []))
+        similar = [q for q in live if q["field"] == p["field"] and q["id"] != p["id"]][:4]
+        sim_html = "".join(row(q, R) for q in similar)
+        src_host = urlparse(p.get("source_url") or "").netloc.replace("www.", "")
+        off_host = urlparse(p["_apply"] or "").netloc.replace("www.", "")
+        closed_note = ('<p class="closed-note">This position has closed. The listing stays up for reference.</p>' if p["_status"] == "closed" else "")
+        found = f'<p class="muted small">Found via {e(src_host)}. Official page: {e(off_host)}.</p>' if src_host and src_host != off_host else ""
+        body = f"""<div class="wrap detail">
+  <nav class="crumbs" aria-label="Breadcrumb"><a href="{R}index.html">All positions</a> / <a href="{R}{'china' if p['region']=='China' else p['type'].lower()}.html">{'China postdocs' if p['region']=='China' else p['type'] + ' positions'}</a></nav>
+  <div class="detail-head">
+    <div>
+      {tags(p)}
+      <h1>{e(p['title'])}</h1>
+      <p class="job-where">{where(p)}</p>
+      {closed_note}
+    </div>
+    <div class="detail-side">
+      {clock(p, True)}
+      <a class="btn btn-teal" href="{e(p['_apply'])}" target="_blank" rel="noopener nofollow">Apply on the official website</a>
+      {found}
+    </div>
+  </div>
+  <div class="detail-body">
+    <section>
+      <h2>What this position is about</h2>
+      <p class="prose">{e(p.get('summary',''))}</p>
+      {('<h2>Who should apply</h2><ul class="reqs">' + reqs + '</ul>') if reqs else ''}
+      <p class="check">Our summary is written in our own words to help you decide quickly. Read the full official announcement for every requirement and the exact documents to send.</p>
+    </section>
+    <dl class="facts">{facts_html}</dl>
+  </div>
+  {ad_slot()}
+  {service_banner(R, p['id'])}
+  {('<section class="similar"><h2>Similar open positions</h2>' + sim_html + '</section>') if sim_html else ''}
+</div>"""
+        desc = f"{p['type']} at {p.get('institution','')}: {p.get('summary','')}"[:155]
+        page(f"positions/{p['id']}.html", f"{p['title']} | {p.get('institution','')} | {SITE}", desc, body, jsonld(p))
+
+
+def build_services(pos):
+    svc = CFG["services"]
+    contact = CFG["contact_email"]
+    wa = CFG.get("whatsapp_number")
+    cards = ""
+    for s in svc:
+        inc = "".join(f"<li>{e(i)}</li>" for i in s["includes"])
+        pay = (f'<a class="btn btn-teal" href="{e(s["pay_link"])}" target="_blank" rel="noopener">Pay {CUR}{s["price"]} and start</a>'
+               if s.get("pay_link") else f'<a class="btn btn-teal" href="#order" data-service="{e(s["id"])}">Order this</a>')
+        cards += f"""<article class="svc" id="{e(s['id'])}">
+  <h2>{e(s['name'])}</h2>
+  <p class="price"><strong>{CUR}{s['price']}</strong> <span>delivered in {e(s['turnaround'])}</span></p>
+  <p>{e(s['blurb'])}</p>
+  <ul>{inc}</ul>
+  {pay}
+</article>"""
+    opts = "".join(f'<option value="{e(s["name"])}">{e(s["name"])} ({CUR}{s["price"]})</option>' for s in svc)
+    action = CFG.get("order_form_action")
+    form_attr = f'action="{e(action)}" method="post"' if action else f'action="mailto:{e(contact)}" method="post" enctype="text/plain"'
+    wa_html = f' or message us on <a href="https://wa.me/{e(re.sub(r"[^0-9]", "", wa))}">WhatsApp</a>' if wa else ""
+    body = f"""<section class="subhero"><div class="wrap"><h1>Application help from a working researcher</h1>
+<p class="lead">Your documents are reviewed by a postdoctoral researcher with a PhD (with honours) and peer-reviewed publications, who has applied for positions in Europe and China. You get specific comments for the position you are targeting, not a generic template.</p></div></section>
+<div class="wrap">
+  <div class="svc-grid">{cards}</div>
+  <section class="order" id="order">
+    <div>
+      <h2>Order a service</h2>
+      <p>Fill in this form and we reply within 24 hours with a payment link and the next steps. Send your CV as a shared link (Google Drive, Dropbox or OneDrive){wa_html}.</p>
+      <p class="muted small">Questions first? Email <a href="mailto:{e(contact)}">{e(contact)}</a>.</p>
+    </div>
+    <form class="order-form" {form_attr}>
+      <label>Your name<input name="name" required autocomplete="name"></label>
+      <label>Email<input name="email" type="email" required autocomplete="email"></label>
+      <label>Service<select name="service" id="svc-select">{opts}</select></label>
+      <label>Position you are applying for (link or name)<input name="position" id="pos-input"></label>
+      <label>Link to your CV or documents<input name="documents" type="url" placeholder="https://"></label>
+      <label>Anything we should know<textarea name="message" rows="4"></textarea></label>
+      <button class="btn btn-sun" type="submit">Send order request</button>
+    </form>
+  </section>
+</div>"""
+    page("services.html", f"CV review, cover letters and application help | {SITE}",
+         "CV review, cover letters, research proposal feedback and Chinese postdoc application packages, done by a researcher.", body)
+
+    about = f"""<section class="subhero"><div class="wrap"><h1>About {e(SITE)}</h1></div></section>
+<div class="wrap prose-page">
+<h2>What we do</h2>
+<p>Academic job ads are scattered across thousands of university websites, written in many languages and full of jargon. We collect open PhD and postdoc positions, check each announcement, and write a short summary in plain English: the topic, the requirements, the funding and the deadline.</p>
+<h2>How listings are written</h2>
+<p>Summaries are written in our own words. Facts such as the institution, salary and deadline are taken from the announcement. Every listing links to the official page, and that page is always the final word. We remove positions from the main list automatically when the deadline passes.</p>
+<h2>Positions in China</h2>
+<p>We follow Chinese university and institute announcements, including those listed on Chinese postdoc recruitment portals, and translate the key information into English. Where we can, we link to the university's own announcement rather than a third-party site.</p>
+<h2>Disclaimer</h2>
+<p>We are not the employer and we do not take part in any hiring decision. Details can change after we publish them, so check the official announcement before applying. If you see a mistake, or you are an institution and want a listing changed or removed, email <a href="mailto:{e(contact)}">{e(contact)}</a> and we will act within two working days.</p>
+</div>"""
+    page("about.html", f"About and disclaimer | {SITE}", "How ResearchPortal finds and writes PhD and postdoc listings.", about)
+    page("404.html", f"Page not found | {SITE}", "Page not found.",
+         '<section class="subhero"><div class="wrap"><h1>This page does not exist</h1><p class="lead">The position may have been removed. <a href="index.html">See all open positions</a>.</p></div></section>')
+
+
+def build_feeds(pos, live):
+    urls = ["", "phd.html", "postdoc.html", "china.html", "services.html", "about.html", "archive.html"]
+    urls += [f"positions/{p['id']}.html" for p in pos]
+    sm = "".join(f"<url><loc>{BASE}/{u}</loc><lastmod>{TODAY.isoformat()}</lastmod></url>" for u in urls)
+    (OUT / "sitemap.xml").write_text(f'<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">{sm}</urlset>', encoding="utf-8")
+    (OUT / "robots.txt").write_text(f"User-agent: *\nAllow: /\nSitemap: {BASE}/sitemap.xml\n", encoding="utf-8")
+    newest = sorted(live, key=lambda p: p.get("verified_on") or "", reverse=True)[:50]
+    items = "".join(
+        f"<item><title>{e(p['type'] + ': ' + p['title'] + ' (' + p.get('institution','') + ')')}</title><link>{BASE}/positions/{p['id']}.html</link>"
+        f"<guid>{BASE}/positions/{p['id']}.html</guid><description>{e(p.get('summary',''))}</description></item>" for p in newest)
+    (OUT / "feed.xml").write_text(f'<?xml version="1.0" encoding="UTF-8"?><rss version="2.0"><channel><title>{e(SITE)}</title><link>{BASE}/</link><description>{e(CFG["tagline"])}</description>{items}</channel></rss>', encoding="utf-8")
+
+
+def main():
+    if OUT.exists():
+        shutil.rmtree(OUT)
+    OUT.mkdir()
+    shutil.copytree(ROOT / "assets", OUT / "assets")
+    pos = load_positions()
+    live = build_lists(pos)
+    build_details(pos, live)
+    build_services(pos)
+    build_feeds(pos, live)
+    print(f"Built {len(pos)} positions ({len(live)} open, {len(pos)-len(live)} closed) into {OUT}")
+
+
+if __name__ == "__main__":
+    main()
