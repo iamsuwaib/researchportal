@@ -146,18 +146,28 @@ def main():
         f = feeds[0]
         found = parse_feed(Path(sys.argv[sys.argv.index("--file") + 1]).read_text(encoding="utf-8"), f)
     else:
-        for f in feeds:
-            if not f.get("enabled", True):
-                continue
+        from concurrent.futures import ThreadPoolExecutor
+
+        def fetch(f):
             try:
                 req = urllib.request.Request(f["url"], headers={"User-Agent": "Mozilla/5.0 ResearchScholarships feed reader"})
                 with urllib.request.urlopen(req, timeout=30) as r:
                     raw = r.read()  # bytes: let the XML parser use the feed's own encoding
-                items = parse_feed(raw, f)
-                print(f"{f['institution']}: {len(items)} usable items")
-                found += items
+                return f, parse_feed(raw, f), None
             except Exception as exc:
-                print(f"{f['institution']}: skipped ({exc.__class__.__name__}: {exc})")
+                return f, [], exc
+
+        with ThreadPoolExecutor(max_workers=24) as pool:
+            for f, items, exc in pool.map(fetch, [f for f in feeds if f.get("enabled", True)]):
+                if exc:
+                    f["fails"] = f.get("fails", 0) + 1
+                    if f["fails"] >= 7:
+                        f["enabled"] = False  # feed gone for a week: stop asking
+                    continue
+                f["fails"] = 0
+                found += items
+        print(f"Read {sum(1 for f in feeds if f.get('enabled', True))} feeds, {len(found)} research items")
+        (ROOT / "feeds.json").write_text(json.dumps(feeds, ensure_ascii=False, indent=1), encoding="utf-8")
     if found:
         out = ROOT / "raw" / f"feeds-{TODAY.isoformat()}.json"
         out.parent.mkdir(exist_ok=True)

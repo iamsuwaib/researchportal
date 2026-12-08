@@ -7,6 +7,7 @@ fetched here, else Gemini reads the link itself. Every result is checked before 
 import hashlib, html, json, os, re, time, urllib.request
 from pathlib import Path
 import llm
+from probe_feeds import REGION
 
 ROOT = Path(__file__).resolve().parent
 DB = ROOT / "data" / "positions.json"
@@ -28,6 +29,7 @@ Return ONLY a JSON object, no other text:
  "title":"clear descriptive English title, no reference codes",
  "type":"PhD or Postdoc", "department":"", "funding":"exact salary/stipend or 'Not stated'", "duration":"or 'Not stated'",
  "deadline":"YYYY-MM-DD or Rolling", "field":"one of: {fields}",
+ "institution":"employer's English name", "city":"", "country":"",
  "summary":"2-3 sentence plain-English overview",
  "requirements":["3-5 short key requirements"],
  "full":{{"about":"2-4 paragraphs separated by blank lines","duties":["..."],"team":"1-2 paragraphs","offer":["salary","contract","start","benefits"],
@@ -130,6 +132,11 @@ def main():
         for k in ("title", "type", "department", "funding", "duration", "summary", "requirements", "full"):
             if o.get(k):
                 p[k] = o[k]
+        if p.get("auto"):  # board/feed listings: take institution and place from the ad itself
+            for k in ("institution", "city", "country"):
+                if o.get(k):
+                    p[k] = o[k]
+            p["region"] = REGION.get(p.get("country", ""), p.get("region", "Other"))
         if o.get("field") in FIELDS:
             p["field"] = o["field"]
         if re.fullmatch(r"\d{4}-\d{2}-\d{2}|Rolling", str(o.get("deadline", ""))):
