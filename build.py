@@ -61,7 +61,7 @@ def load_positions():
     raw = json.loads((ROOT / "data" / "positions.json").read_text(encoding="utf-8"))
     seen, out = set(), []
     for p in raw:
-        if p.get("hidden"):
+        if p.get("hidden") or p.get("needs_summary"):  # feed items wait until explained properly
             continue
         p.setdefault("id", slugify(f"{p.get('title','')} {p.get('institution','')}"))
         if p["id"] in seen:
@@ -96,8 +96,7 @@ def head(title, desc, path, extra=""):
     canon = f"{BASE}/" if path in ("", "index.html") else f"{BASE}/{path}"
     ads = ""
     if CFG.get("adsense_client"):
-        ads = (f'<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client={e(CFG["adsense_client"])}" '
-               'crossorigin="anonymous"></script>')
+        ads = f'<meta name="rs-ads" content="{e(CFG["adsense_client"])}">'  # loaded by app.js only after consent
     ga = ""
     if CFG.get("google_analytics_id"):
         gid = e(CFG["google_analytics_id"])
@@ -176,13 +175,21 @@ def foot():
       <a href="{{R}}privacy.html">Privacy policy</a>
       <a href="{{R}}terms.html">Terms and refunds</a>
       <a href="{{R}}feed.xml">RSS feed</a>
+      <a href="#" id="cookie-settings">Cookie settings</a>
     </nav>
     <p class="muted small">Every listing is a summary written by us. Details can change, so always check the official announcement before applying. &copy; {yr} {e(SITE)}</p>
   </div>
 </footer>
-<div class="cookie" id="cookie" hidden role="region" aria-label="Cookie notice">
-  <p>We use only essential browser storage. If ads are shown, Google may use cookies, and visitors in Europe are asked for consent first. <a href="{{R}}privacy.html">Privacy policy</a></p>
-  <button type="button" id="cookie-ok">OK</button>
+<div class="cookie" id="cookie" hidden role="dialog" aria-labelledby="cookie-h">
+  <div>
+    <p id="cookie-h"><strong>Your cookie choices</strong></p>
+    <p>We use essential storage to make the site work. With your permission, our advertising partner Google may also use cookies to show and measure ads. <a href="{{R}}privacy.html">Privacy policy</a></p>
+  </div>
+  <div class="cookie-btns">
+    <button type="button" data-consent="reject">Reject all</button>
+    <button type="button" data-consent="essential">Essential only</button>
+    <button type="button" data-consent="all" class="accept">Accept all</button>
+  </div>
 </div>
 <script src="{{R}}assets/app.js" defer></script>
 </body>

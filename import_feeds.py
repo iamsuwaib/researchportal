@@ -94,6 +94,7 @@ def parse_feed(xml_text, feed):
         if not link:
             el = it.find("{http://www.w3.org/2005/Atom}link")
             link = el.get("href", "") if el is not None else ""
+        link = re.sub(r"/rss/click\.aspx\?", "/Vacancy.aspx?", link, flags=re.I)  # direct link to the ad, not the index
         desc = clean(get("description") or get("summary") or get("content"))
         text = f"{title} {desc}"
         if not title or not link.startswith("http") or SKIP.search(title):
@@ -126,7 +127,7 @@ def parse_feed(xml_text, feed):
             "summary": summary_for(kind, title, feed),
             "requirements": [],
             "official_url": link, "source_url": feed["url"],
-            "verified_on": TODAY.isoformat(), "auto": True,
+            "verified_on": TODAY.isoformat(), "auto": True, "needs_summary": True,
         }
         if deadline == "Rolling":
             p["expires"] = (dt.date.fromisoformat(posted) + dt.timedelta(days=ROLLING_MAX_AGE)).isoformat()

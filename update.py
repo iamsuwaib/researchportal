@@ -61,12 +61,18 @@ def main():
                 continue
             p.setdefault("added_on", TODAY)
             old = by_url.get(norm_url(p.get("official_url"))) or by_title.get(key_title(p))
+            if old and old.get("enriched") and p.get("auto"):
+                continue  # already explained by hand: never overwrite with a feed template
             if old:
                 keep = {k: old[k] for k in ("id", "added_on") if k in old}
                 old.update(p)
                 old.update(keep)
                 updated += 1
             else:
+                if "id" not in p:  # permanent page address, never changes even if the title is improved later
+                    base = re.sub(r"[^a-z0-9]+", "-", f"{p['title']} {p.get('institution','')}".lower()).strip("-")[:70].rstrip("-")
+                    taken = {q.get("id") for q in db}
+                    p["id"] = base if base not in taken else base + "-" + str(len(db))
                 db.append(p)
                 if p.get("official_url"):
                     by_url[norm_url(p["official_url"])] = p

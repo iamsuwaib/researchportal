@@ -22,13 +22,13 @@ def privacy(site, base, email):
 <p>We do not ask for, and you should not send us, sensitive information such as passport numbers or health data.</p>
 
 <h2>Cookies and advertising</h2>
-<p>The site itself works without tracking cookies. Your filter choices and whether you closed the cookie notice are stored in your own browser only.</p>
+<p>The site itself works without tracking cookies. Your filter choices and your cookie choice are stored in your own browser only.</p>
 <p>We use or may use Google AdSense to show advertisements. When ads are shown:</p>
 <ul>
 <li>Third-party vendors, including Google, use cookies to serve ads based on your previous visits to this website or other websites.</li>
 <li>Google's use of advertising cookies enables it and its partners to serve ads to you based on your visits to this site and/or other sites on the internet.</li>
 <li>You may opt out of personalised advertising by visiting <a href="https://adssettings.google.com" rel="noopener" target="_blank">Google Ads Settings</a>. You can also opt out of some third-party vendors' use of cookies for personalised advertising at <a href="https://www.aboutads.info/choices/" rel="noopener" target="_blank">www.aboutads.info</a>.</li>
-<li>Visitors in the European Economic Area, the United Kingdom and Switzerland are asked for consent before personalised ads or advertising cookies are used, through a consent message that lets you accept, reject or manage your choices.</li>
+<li>Advertising is loaded only if you choose <strong>Accept all</strong> in our cookie banner. If you choose <strong>Reject all</strong> or <strong>Essential only</strong>, no advertising cookies are set. You can change your choice at any time with the <strong>Cookie settings</strong> link at the bottom of every page.</li>
 </ul>
 <p>Learn more in <a href="https://policies.google.com/technologies/partner-sites" rel="noopener" target="_blank">how Google uses information from sites that use its services</a>.</p>
 

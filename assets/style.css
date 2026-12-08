@@ -174,7 +174,11 @@ input[type=checkbox]{accent-color:var(--teal);width:17px;height:17px}
 
 .cookie{position:fixed;left:16px;right:16px;bottom:16px;z-index:20;max-width:640px;margin:0 auto;background:var(--ink);color:#fff;border-radius:var(--r-lg);padding:14px 18px;display:flex;gap:16px;align-items:center;box-shadow:0 8px 30px rgba(23,32,51,.25)}
 .cookie p{margin:0;font-size:.92rem}.cookie a{color:var(--sun)}
-.cookie button{border:0;background:var(--sun);color:var(--ink);font:700 .95rem var(--body);padding:8px 18px;border-radius:999px;cursor:pointer}
+.cookie{flex-wrap:wrap;max-width:720px;border:1px solid rgba(255,255,255,.18)}
+.cookie p+p{margin-top:4px}
+.cookie-btns{display:flex;gap:8px;flex-wrap:wrap}
+.cookie button{border:1px solid rgba(255,255,255,.5);background:transparent;color:#fff;font:700 .92rem var(--body);padding:8px 16px;border-radius:999px;cursor:pointer}
+.cookie button.accept{background:var(--sun);border-color:var(--sun);color:var(--ink)}
 .prose-page ul{padding-left:1.2em}.prose-page li{margin-bottom:6px}
 .job.featured{border-color:var(--sun-d);border-left-color:var(--sun-d);background:#FFFBEF}
 .feat{font:700 .8rem var(--body);padding:2px 9px;border-radius:999px;background:var(--sun);color:var(--ink)}

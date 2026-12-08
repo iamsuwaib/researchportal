@@ -85,16 +85,29 @@
     apply(false);
   }
 
-  // Cookie notice: show once, remember the choice in this browser only
-  var ck = document.getElementById("cookie");
+  // Cookie consent: Reject all / Essential only / Accept all. Ads load only after "Accept all".
+  var ck = document.getElementById("cookie"), KEY = "rs-consent";
+  function getConsent() { try { return localStorage.getItem(KEY); } catch (e) { return null; } }
+  function loadAds() {
+    var m = document.querySelector('meta[name="rs-ads"]');
+    if (!m || document.getElementById("rs-ads-js")) return;
+    var sc = document.createElement("script");
+    sc.id = "rs-ads-js"; sc.async = true; sc.crossOrigin = "anonymous";
+    sc.src = "https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=" + encodeURIComponent(m.content);
+    document.head.appendChild(sc);
+  }
   if (ck) {
-    var seen = false;
-    try { seen = localStorage.getItem("rs-cookie-ok") === "1"; } catch (e) {}
-    if (!seen) ck.hidden = false;
-    document.getElementById("cookie-ok").addEventListener("click", function () {
+    var c = getConsent();
+    if (!c) ck.hidden = false; else if (c === "all") loadAds();
+    ck.addEventListener("click", function (ev) {
+      var b = ev.target.closest("[data-consent]"); if (!b) return;
+      var v = b.getAttribute("data-consent");
+      try { localStorage.setItem(KEY, v); } catch (e) {}
       ck.hidden = true;
-      try { localStorage.setItem("rs-cookie-ok", "1"); } catch (e) {}
+      if (v === "all") loadAds(); else if (document.getElementById("rs-ads-js")) location.reload();
     });
+    var cs = document.getElementById("cookie-settings");
+    if (cs) cs.addEventListener("click", function (ev) { ev.preventDefault(); ck.hidden = false; });
   }
 
   // Services page: preselect a service / position
