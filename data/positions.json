@@ -6849,28 +6849,73 @@
   "id": "research-fellow-in-geo-foundation-models-envge1288-university-of-leeds"
  },
  {
-  "title": "Marie Sklodowska-Curie Dual Doctoral Network PhD Fellow in Inclusive Mobility (ENVTR1228)",
+  "title": "Dual PhD Fellowship in Inclusive Mobility and Emerging Technologies",
   "type": "PhD",
   "institution": "University of Leeds",
-  "department": "",
+  "department": "Human Factors & Safety research group, Institute for Transport Studies",
   "city": "Leeds",
   "country": "UK",
   "region": "Europe",
-  "field": "Earth & Environment",
-  "funding": "See official announcement",
+  "field": "Engineering",
+  "funding": "£53,780 per annum",
   "duration": "Not stated",
   "deadline": "2026-12-20",
   "posted": "2026-11-20",
-  "summary": "A doctoral opportunity at University of Leeds on the topic \"Marie Sklodowska-Curie Dual Doctoral Network PhD Fellow in Inclusive Mobility\". Funding, eligibility and how to apply are set out in the official announcement, so read it in full before applying.",
-  "requirements": [],
+  "summary": "The University of Leeds is hiring a PhD researcher for a Marie Skłodowska-Curie Actions Dual Doctoral Network project focused on inclusive urban mobility. Working together with Technische Universität Dresden, the researcher will explore how pedestrians with mobility challenges interact with emerging technologies like automated vehicles and smart crossings. Successful completion results in a double doctoral degree from both partner universities.",
+  "requirements": [
+   "Must not already possess a doctoral degree",
+   "Must meet entry qualifications for doctoral enrolment at both the University of Leeds and Technische Universität Dresden",
+   "Must comply with MSCA mobility criteria (not resided or worked in the UK for over 12 months in the 3 years prior to recruitment)",
+   "Right to work in the UK (visa support is available)"
+  ],
   "official_url": "https://jobs.leeds.ac.uk/Vacancy.aspx?ref=ENVTR1228",
   "source_url": "https://jobs.leeds.ac.uk/RSS/rss.aspx",
   "verified_on": "2026-12-08",
   "auto": true,
   "added_on": "2026-12-08",
   "link_ok": true,
-  "needs_summary": true,
-  "id": "marie-sklodowska-curie-dual-doctoral-network-phd-fellow-in-inclusive-m"
+  "id": "marie-sklodowska-curie-dual-doctoral-network-phd-fellow-in-inclusive-m",
+  "full": {
+   "about": "This doctoral position is part of STEP-UP, an international Marie Skłodowska-Curie Actions (MSCA) Doctoral Network that trains early-career researchers to better embed pedestrian needs into urban planning, transport research, and street design. The network brings together ten doctoral candidates who examine pedestrian behaviour in cities across Europe from complementary disciplinary perspectives.\n\nThis specific doctoral project is offered jointly by the University of Leeds (UK) and Technische Universität Dresden (Germany). The successful candidate will be registered as a PhD student at both institutions, spending a defined research stay at both universities, and will graduate with a double doctoral degree. The project explores how pedestrians with mobility challenges navigate and interact with new mobility systems, such as automated vehicles, smart pedestrian crossings, and digital assistive navigation tools, aiming to improve accessibility, autonomy, and road safety.\n\nThe doctoral fellow will employ diverse qualitative and quantitative research approaches, including interviews, co-design workshops, observational fieldwork, and immersive virtual reality trials using the state-of-the-art Virtuocity simulation laboratories at Leeds.",
+   "duties": [
+    "Conduct innovative research on how pedestrians facing mobility challenges interact with new transport technologies.",
+    "Design and carry out experimental studies, observational investigations, workshops, interviews, and virtual reality simulations in the Virtuocity facility.",
+    "Spend one year on a research stay at Technische Universität Dresden (TUD) in Germany.",
+    "Complete a practical placement with inclusive transport experts at Leeds City Council to translate findings into policy recommendations and accessibility design standards.",
+    "Work actively with other doctoral researchers and project partners within the wider STEP-UP network.",
+    "Present scientific findings at academic conferences and prepare articles for peer-reviewed journals to fulfill double-degree PhD requirements."
+   ],
+   "team": "At the University of Leeds, you will join the vibrant and multidisciplinary Human Factors & Safety research group, which includes academic staff and researchers from more than 20 countries. Your lead supervisor in Leeds will be Associate Professor Dr Yee Mun Lee, with Professor Natasha Merat acting as co-supervisor. During your stay in Germany, you will be guided by co-supervisors Professor Susann Richter and Professor Tibor Petzoldt at Technische Universität Dresden.",
+   "offer": [
+    "A competitive gross salary of £53,780 per year in line with MSCA funding provisions.",
+    "A prestigious double PhD degree from two leading European universities: University of Leeds and Technische Universität Dresden.",
+    "Access to world-class simulation tools, including the Virtuocity immersive facilities.",
+    "Fully funded secondments and collaborative training across European partner institutions.",
+    "Advice and visa sponsorship support from the University of Leeds for candidates requiring UK right-to-work permissions."
+   ],
+   "essential": [
+    "Do not hold a doctoral degree.",
+    "Eligible for admission to the PhD programmes at both the University of Leeds and Technische Universität Dresden.",
+    "Compliance with the standard MSCA mobility rule: having spent no more than 12 months living or working in the UK during the 3 years immediately before recruitment.",
+    "Strong interest in pedestrian accessibility, transport safety, human factors, and emerging technologies."
+   ],
+   "desirable": [
+    "Experience with human factors methodologies, qualitative techniques, or simulation/virtual reality tools.",
+    "Prior exposure to transport planning, inclusive design, or user-centred accessibility research."
+   ],
+   "how_to_apply": [
+    "Submit your application through the official University of Leeds online recruitment portal using job reference ENVTR1228.",
+    "Upload all required supporting documents as outlined in the Candidate Brief on the university job website.",
+    "Ensure all application materials are received by the stated deadline of 20 December 2026."
+   ],
+   "contact": "For academic questions or informal inquiries about this post, email Associate Professor Dr Yee Mun Lee at Y.M.Lee@leeds.ac.uk.",
+   "notes": [
+    "Applicants of any nationality are welcome to apply, but candidates must meet the MSCA international mobility requirement (no more than 12 months in the UK in the past 3 years, excluding holidays, short visits, and refugee status procedures).",
+    "Securing the position requires holding or obtaining the legal right to work in the UK; the University of Leeds provides guidance and sponsorship support for the required visa.",
+    "Always consult the official University of Leeds candidate brief for detailed document requirements, as the online listing is the final authority."
+   ]
+  },
+  "enriched": true
  },
  {
   "title": "Marie Sklodowska-Curie Dual Doctoral Network PhD Fellow in Pedestrian Behaviour Modelling (ENVTR1229)",
