@@ -1,8 +1,8 @@
 {
-  "site_name": "ResearchPortal",
-  "tagline": "Open PhD and postdoc positions worldwide, explained in plain English",
-  "base_url": "https://www.example.com",
-  "contact_email": "hello@example.com",
+  "site_name": "ResearchScholarships",
+  "tagline": "Funded PhD and postdoc positions worldwide, explained in plain English",
+  "base_url": "https://researchscholarships.org",
+  "contact_email": "hello@researchscholarships.org",
   "whatsapp_number": "",
   "order_form_action": "",
   "newsletter_form_action": "",
@@ -16,7 +16,11 @@
       "price": 29,
       "turnaround": "48 hours",
       "blurb": "Line-by-line comments on your academic CV, checked against the position you are applying for.",
-      "includes": ["Comments in your file", "Structure and length fixes", "Publication and skills section advice"],
+      "includes": [
+        "Comments in your file",
+        "Structure and length fixes",
+        "Publication and skills section advice"
+      ],
       "pay_link": ""
     },
     {
@@ -25,7 +29,11 @@
       "price": 39,
       "turnaround": "3 days",
       "blurb": "A motivation or cover letter written or rewritten for one specific PhD or postdoc position.",
-      "includes": ["Tailored to the ad", "One round of revisions", "Email to the professor included"],
+      "includes": [
+        "Tailored to the ad",
+        "One round of revisions",
+        "Email to the professor included"
+      ],
       "pay_link": ""
     },
     {
@@ -34,7 +42,11 @@
       "price": 59,
       "turnaround": "5 days",
       "blurb": "Feedback on your research statement or proposal from a researcher with a PhD and peer-reviewed publications.",
-      "includes": ["Scientific logic and aims", "Fit with the host lab", "Language and length"],
+      "includes": [
+        "Scientific logic and aims",
+        "Fit with the host lab",
+        "Language and length"
+      ],
       "pay_link": ""
     },
     {
@@ -43,7 +55,11 @@
       "price": 79,
       "turnaround": "5 days",
       "blurb": "Everything for a Chinese university postdoc application: CV in the expected format, cover letter and professor email.",
-      "includes": ["CV in Chinese-university format", "Cover letter", "Cold email to the supervisor"],
+      "includes": [
+        "CV in Chinese-university format",
+        "Cover letter",
+        "Cold email to the supervisor"
+      ],
       "pay_link": ""
     },
     {
@@ -52,7 +68,11 @@
       "price": 99,
       "turnaround": "5 days",
       "blurb": "CV review, a tailored cover letter and a 30-minute video call to prepare for the interview.",
-      "includes": ["CV review", "Tailored cover letter", "30-minute interview prep call"],
+      "includes": [
+        "CV review",
+        "Tailored cover letter",
+        "30-minute interview prep call"
+      ],
       "pay_link": ""
     }
   ]
