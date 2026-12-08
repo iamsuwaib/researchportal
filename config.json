@@ -75,5 +75,7 @@
       ],
       "pay_link": ""
     }
-  ]
+  ],
+  "gemini_model": "gemini-4-hydrogen",
+  "gemini_per_night": 25
 }

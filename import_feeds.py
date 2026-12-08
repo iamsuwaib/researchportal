@@ -8,7 +8,7 @@ plus a short summary written from a template, never text copied from the ad.
     python import_feeds.py            # fetch all feeds
     python import_feeds.py --file x   # parse a saved RSS file (testing)
 """
-import json, re, sys, html, datetime as dt, urllib.request
+import hashlib, json, re, sys, html, datetime as dt, urllib.request
 import xml.etree.ElementTree as ET
 from email.utils import parsedate_to_datetime
 from pathlib import Path
@@ -97,6 +97,10 @@ def parse_feed(xml_text, feed):
         link = re.sub(r"/rss/click\.aspx\?", "/Vacancy.aspx?", link, flags=re.I)  # direct link to the ad, not the index
         desc = clean(get("description") or get("summary") or get("content"))
         text = f"{title} {desc}"
+        if link.startswith("http") and desc:  # private copy of the ad text for the nightly write-up (git-ignored)
+            cdir = ROOT / "cache" / "ads"
+            cdir.mkdir(parents=True, exist_ok=True)
+            (cdir / (hashlib.sha1(link.encode()).hexdigest()[:16] + ".txt")).write_text(f"{title}\n\n{desc}", encoding="utf-8")
         if not title or not link.startswith("http") or SKIP.search(title):
             continue
         kind = feed.get("type") or ("Postdoc" if POSTDOC.search(title) else "PhD" if PHD.search(title) else None)  # title only, to avoid admin jobs that mention postdocs

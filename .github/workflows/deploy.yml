@@ -37,6 +37,11 @@ jobs:
       - name: Merge new positions and check official links
         run: python update.py --check-links
 
+      - name: Write long-form explanations with Gemini (free tier, key kept in GitHub secrets)
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+        run: python gemini_write.py
+
       - name: Save merged database
         run: |
           git config user.name "portal-bot"
