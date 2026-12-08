@@ -7072,7 +7072,7 @@
   "needs_summary": true,
   "id": "marie-sklodowska-curie-dual-doctoral-network-phd-fellow-in-pedestrian",
   "gemini_failed": true,
-  "write_tries": 2
+  "write_tries": 3
  },
  {
   "title": "Research Fellow in Quantum Criticality and Conformal Field Theory (EPSPA1140)",
@@ -7319,29 +7319,67 @@
   "id": "post-doctoral-research-development-fellow-in-law-056426-university-of"
  },
  {
-  "title": "Research Fellow A / B in Neuromorphic and Quantum-Inspired Computing: Foundations and Applications in Wireless Communications (055726)",
+  "title": "Research Fellow in Neuromorphic and Quantum‑Inspired Computing for Wireless Communications",
   "type": "Postdoc",
   "institution": "University of Surrey",
-  "department": "",
+  "department": "Institute for Communication Systems (ICS), University of Surrey",
   "city": "Guildford",
   "country": "UK",
   "region": "Europe",
   "field": "Computer Science & AI",
-  "funding": "See official announcement",
-  "duration": "Not stated",
+  "funding": "£38,448 to £57,666 per annum",
+  "duration": "Fixed‑term until 31 Oct 2027",
   "deadline": "2026-12-21",
   "posted": "2026-11-13",
-  "summary": "A postdoctoral research role at University of Surrey working on \"Research Fellow A / B in Neuromorphic and Quantum-Inspired Computing: Foundations and Applications in Wireless Communications\". Funding, eligibility and how to apply are set out in the official announcement, so read it in full before applying.",
-  "requirements": [],
+  "summary": "The University of Surrey is hiring a postdoctoral Research Fellow to work on neuromorphic and quantum‑inspired computing for future wireless systems. The role is part of a major EU‑funded 6G project and will involve close collaboration with industry and academic partners worldwide.",
+  "requirements": [
+   "Not stated in the advertisement – see the essential criteria in the attached job profile"
+  ],
   "official_url": "https://jobs.surrey.ac.uk/Vacancy.aspx?ref=055726",
   "source_url": "https://jobs.surrey.ac.uk/RSS/rss.aspx",
   "verified_on": "2026-12-08",
   "auto": true,
   "added_on": "2026-12-08",
   "link_ok": true,
-  "needs_summary": true,
   "id": "research-fellow-a-b-in-neuromorphic-and-quantum-inspired-computing-fou",
-  "write_tries": 2
+  "write_tries": 2,
+  "full": {
+   "about": "The Institute for Communication Systems (ICS) at the University of Surrey hosts the 5G and 6G Innovation Centres, Europe’s largest academic ICT research institute. With more than 200 researchers, ICS provides world‑class testbeds, labs and computing facilities for communication and broadcasting research. The successful candidate will join the Wireless Systems Lab, a group that works closely with industrial partners and international academic collaborators.\n\nThe position is embedded in an EU‑funded 6G research project where Surrey leads the cross‑layer co‑design of radio‑access‑network (RAN) workloads for emerging computing accelerators. The project aims to make next‑generation RANs dramatically more energy‑efficient by moving intensive physical‑layer (PHY) functions from conventional digital hardware to novel architectures such as neuromorphic, in‑memory and analogue computing.\n\nThe Research Fellow will investigate how these unconventional computing platforms can be used for PHY receiver processing, especially to reduce dependence on high‑resolution analog‑to‑digital conversion and traditional digital signal processing. The work will combine theoretical modelling, algorithm development, and hardware‑level experimentation.\n\nThe role offers the chance to publish high‑impact research, contribute to standards‑relevant studies, and influence the design of future 6G wireless systems while interacting with leading industry players.",
+   "duties": [
+    "Conduct original research on neuromorphic, in‑memory and other unconventional computing architectures for wireless PHY processing.",
+    "Develop and evaluate algorithms that exploit event‑driven or analogue computing for receiver functions.",
+    "Collaborate with industrial partners to test prototypes on real‑world wireless testbeds.",
+    "Publish findings in peer‑reviewed journals and present at international conferences.",
+    "Contribute to the EU‑funded project’s deliverables, reports and cross‑disciplinary meetings."
+   ],
+   "team": "You will be part of the Wireless Systems Lab within the Institute for Communication Systems. The lab works closely with the 5G and 6G Innovation Centres, which bring together leading academic groups and key industry partners from the UK and abroad. The project’s consortium includes several European universities and technology companies, providing a broad network for collaboration and knowledge exchange.",
+   "offer": [
+    "Salary: £38,448 – £57,666 per year (depending on level A or B).",
+    "Contract: Fixed‑term appointment until 31 Oct 2027.",
+    "Start date: As soon as possible after the successful interview (exact date to be agreed).",
+    "Benefits: Access to state‑of‑the‑art labs, testbeds, computing resources, and a vibrant research community; eligibility for university staff development programmes."
+   ],
+   "essential": [
+    "Refer to the essential criteria in the attached Research Fellow A/B job profiles – the advertisement does not list them explicitly."
+   ],
+   "desirable": [
+    "Refer to the desirable criteria in the attached job profiles – not detailed in the advertisement."
+   ],
+   "how_to_apply": [
+    "Prepare a current CV and a cover letter that explains how you meet the selection criteria (as set out in the job profile).",
+    "Submit both documents through the University of Surrey online application portal (link provided in the original vacancy).",
+    "Make sure the application is received by the closing date, 21 Dec 2026."
+   ],
+   "contact": "For informal enquiries, email k.nikitopoulos@surrey.ac.uk.",
+   "notes": [
+    "International applicants must have the right to work in the UK or be able to obtain the necessary visa; the advertisement does not specify any visa sponsorship.",
+    "All application documents must be in English.",
+    "The official university job page is the final source of truth; any discrepancies should be clarified with the contact above.",
+    "The deadline is strict – applications received after 21 Dec 2026 will not be considered."
+   ]
+  },
+  "enriched": true,
+  "written_by": "groq:openai/gpt-oss-120b"
  },
  {
   "title": "Research Fellow A / B in Advanced Signal Processing for Future Communications Systems (055826)",
@@ -7366,7 +7404,7 @@
   "link_ok": true,
   "needs_summary": true,
   "id": "research-fellow-a-b-in-advanced-signal-processing-for-future-communica",
-  "write_tries": 1
+  "write_tries": 2
  },
  {
   "title": "Senior research associate on protecting people from deepfakes",
