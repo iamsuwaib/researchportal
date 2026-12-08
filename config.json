@@ -13,7 +13,7 @@
     {
       "id": "cv-review",
       "name": "CV review",
-      "price": 29,
+      "price": 9,
       "turnaround": "48 hours",
       "blurb": "Line-by-line comments on your academic CV, checked against the position you are applying for.",
       "includes": [
@@ -26,7 +26,7 @@
     {
       "id": "cover-letter",
       "name": "Cover letter",
-      "price": 39,
+      "price": 12,
       "turnaround": "3 days",
       "blurb": "A motivation or cover letter written or rewritten for one specific PhD or postdoc position.",
       "includes": [
@@ -39,7 +39,7 @@
     {
       "id": "research-proposal",
       "name": "Research proposal review",
-      "price": 59,
+      "price": 19,
       "turnaround": "5 days",
       "blurb": "Feedback on your research statement or proposal from a researcher with a PhD and peer-reviewed publications.",
       "includes": [
@@ -52,7 +52,7 @@
     {
       "id": "china-package",
       "name": "China postdoc package",
-      "price": 79,
+      "price": 25,
       "turnaround": "5 days",
       "blurb": "Everything for a Chinese university postdoc application: CV in the expected format, cover letter and professor email.",
       "includes": [
@@ -65,7 +65,7 @@
     {
       "id": "full-package",
       "name": "Complete application",
-      "price": 99,
+      "price": 35,
       "turnaround": "5 days",
       "blurb": "CV review, a tailored cover letter and a 30-minute video call to prepare for the interview.",
       "includes": [
