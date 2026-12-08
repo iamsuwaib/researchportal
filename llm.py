@@ -12,7 +12,7 @@ M = CFG.get("ai_models", {})
 
 OPENAI_STYLE = {  # name: (endpoint, key env, default models in order of preference)
     "groq": ("https://api.groq.com/openai/v1/chat/completions", "GROQ_API_KEY",
-             M.get("groq", ["llama-3.3-70b-versatile", "openai/gpt-oss-120b"])),
+             M.get("groq", ["openai/gpt-oss-120b", "qwen/qwen3-32b", "meta-llama/llama-4-scout-17b-16e-instruct"])),
     "cerebras": ("https://api.cerebras.ai/v1/chat/completions", "CEREBRAS_API_KEY",
                  M.get("cerebras", ["gpt-oss-120b", "llama-3.3-70b", "qwen-3-235b-a22b-instruct-2507"])),
     "mistral": ("https://api.mistral.ai/v1/chat/completions", "MISTRAL_API_KEY",
@@ -57,6 +57,13 @@ def _openai(name, prompt, max_tokens=4000):
             print(f"    {name}:{model} HTTP {exc.code} {msg}")
             last = exc
             if exc.code == 429:
+                if "per minute" in msg or "per_minute" in msg or "TPM" in msg or "RPM" in msg:
+                    time.sleep(65)  # free per-minute limit: wait and carry on
+                    try:
+                        data = _post(url, body, {"Authorization": f"Bearer {key}"})
+                        return data["choices"][0]["message"]["content"], f"{name}:{model}"
+                    except Exception:
+                        pass
                 raise Busy("quota")
             continue  # model missing or rejected: try the next model
     raise Busy(f"all models failed ({last})")

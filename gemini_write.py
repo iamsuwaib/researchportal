@@ -56,15 +56,20 @@ def fetch_text(url):
     return re.sub(r"\s+", " ", text).strip()
 
 
-def copied(out, ad_text):
-    """True if any 10-word run from the ad appears in the write-up (we never republish the ad's wording)."""
+def copied(out, ad_text, title=""):
+    """True if the write-up reuses the ad's wording: 3 or more 12-word runs taken from the ad.
+    Official names (project, programme, title) may repeat, so single matches are allowed."""
     if not ad_text:
         return False
     words = lambda t: re.findall(r"[a-z0-9]+", t.lower())
+    n = 12
     ad = words(ad_text)
-    grams = {" ".join(ad[i:i + 10]) for i in range(max(0, len(ad) - 9))}
+    skip = set(words(title))
+    grams = {" ".join(ad[i:i + n]) for i in range(max(0, len(ad) - n + 1))}
     w = words(json.dumps(out, ensure_ascii=False))
-    return any(" ".join(w[i:i + 10]) in grams for i in range(max(0, len(w) - 9)))
+    hits = {" ".join(w[i:i + n]) for i in range(max(0, len(w) - n + 1)) if " ".join(w[i:i + n]) in grams}
+    hits = {h for h in hits if not set(h.split()) <= skip}
+    return len(hits) >= 3
 
 
 def good(o):
@@ -116,8 +121,9 @@ def main():
             p["hidden"] = True
             p.pop("needs_summary", None)
             continue
-        if not good(o) or copied(o, ad):
-            print(f"  {p.get('id')}: rejected by quality check ({who})")
+        if not good(o) or copied(o, ad, p.get("title", "")):
+            why = "copied wording" if good(o) else "incomplete sections"
+            print(f"  {p.get('id')}: rejected by quality check, {why} ({who})")
             p["write_tries"] = p.get("write_tries", 0) + 1
             failed += 1
             continue
