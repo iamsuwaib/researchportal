@@ -91,7 +91,7 @@ def load_positions():
 # ---------------------------------------------------------------- layout
 
 def head(title, desc, path, extra=""):
-    canon = f"{BASE}/{path}" if path else f"{BASE}/"
+    canon = f"{BASE}/" if path in ("", "index.html") else f"{BASE}/{path}"
     ads = ""
     if CFG.get("adsense_client"):
         ads = (f'<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client={e(CFG["adsense_client"])}" '
