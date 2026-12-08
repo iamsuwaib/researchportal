@@ -7,15 +7,16 @@ Gemini, check the result, and publish it.
 
 Needs the GitHub secret GEMINI_API_KEY. Without it, this step does nothing.
 """
-import hashlib, json, os, re, sys, time, urllib.request
+import hashlib, json, os, re, sys, time, urllib.request, urllib.error
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent
 DB = ROOT / "data" / "positions.json"
 CACHE = ROOT / "cache" / "ads"          # git-ignored: ad text never becomes public
 CFG = json.loads((ROOT / "config.json").read_text(encoding="utf-8"))
-MODEL = os.environ.get("GEMINI_MODEL") or CFG.get("gemini_model", "gemini-flash-latest")
-PER_NIGHT = int(CFG.get("gemini_per_night", 25))
+MODELS = [m for m in [os.environ.get("GEMINI_MODEL")] + CFG.get("gemini_models", [CFG.get("gemini_model", "gemini-flash-latest")]) if m]
+MODEL = MODELS[0]
+PER_NIGHT = int(os.environ.get("GEMINI_LIMIT") or CFG.get("gemini_per_night", 25))
 FIELDS = ["Life Sciences & Medicine", "Computer Science & AI", "Engineering", "Physics & Mathematics",
           "Chemistry & Materials", "Earth & Environment", "Social Sciences & Economics", "Humanities & Arts",
           "Agriculture & Food", "Multiple disciplines"]
@@ -41,15 +42,48 @@ Official link: {url}
 {source}"""
 
 
+def list_models():
+    """Print the models this key can use (shown in the job log when something fails)."""
+    try:
+        req = urllib.request.Request("https://generativelanguage.googleapis.com/v1beta/models?pageSize=200",
+                                     headers={"x-goog-api-key": os.environ["GEMINI_API_KEY"]})
+        with urllib.request.urlopen(req, timeout=30) as r:
+            ms = json.loads(r.read()).get("models", [])
+        names = [m["name"].split("/")[-1] for m in ms if "generateContent" in m.get("supportedGenerationMethods", [])]
+        print("  models available to this key:", ", ".join(names))
+    except Exception as exc:
+        print("  could not list models:", exc)
+
+
 def call_gemini(prompt, use_url):
+    global MODEL
+    last = None
+    for model in MODELS:
+        try:
+            out = _call(model, prompt, use_url)
+            MODEL = model
+            return out
+        except urllib.error.HTTPError as exc:
+            body = exc.read().decode("utf-8", "replace")[:300].replace("\n", " ")
+            print(f"  {model}: HTTP {exc.code} {body}")
+            last = exc
+            if exc.code in (400, 403, 404, 429):
+                continue  # try the next model in the list
+            raise
+    raise last
+
+
+def _call(model, prompt, use_url):
     body = {"contents": [{"parts": [{"text": prompt}]}], "generationConfig": {"temperature": 0.4}}
+    if not use_url:
+        body["generationConfig"]["responseMimeType"] = "application/json"
     if use_url:
         body["tools"] = [{"url_context": {}}]  # let Gemini read the official page itself
     req = urllib.request.Request(
-        f"https://generativelanguage.googleapis.com/v1beta/models/{MODEL}:generateContent",
+        f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent",
         data=json.dumps(body).encode(), method="POST",
         headers={"Content-Type": "application/json", "x-goog-api-key": os.environ["GEMINI_API_KEY"]})
-    with urllib.request.urlopen(req, timeout=120) as r:
+    with urllib.request.urlopen(req, timeout=240) as r:
         data = json.loads(r.read())
     text = "".join(p.get("text", "") for p in data["candidates"][0]["content"]["parts"])
     text = re.sub(r"^```(json)?|```$", "", text.strip(), flags=re.M).strip()
@@ -87,10 +121,20 @@ def main():
         source = f"Ad text:\n{ad_text[:12000]}" if ad_text else "Read the ad at the official link above."
         prompt = PROMPT.format(fields=" | ".join(FIELDS), title=p["title"], institution=p.get("institution", ""),
                                url=p.get("official_url", ""), source=source)
-        try:
-            o = call_gemini(prompt, use_url=not ad_text)
-        except Exception as exc:
-            print(f"  error for {p.get('id')}: {exc.__class__.__name__}")
+        o, last = None, None
+        for attempt in range(3):  # Google's free model is sometimes busy (503): wait and retry
+            try:
+                o = call_gemini(prompt, use_url=not ad_text)
+                break
+            except Exception as exc:
+                last = exc
+                if getattr(exc, "code", None) in (500, 502, 503, 504):
+                    time.sleep(30 * (attempt + 1))
+                    continue
+                break
+        if o is None:
+            exc = last
+            print(f"  error for {p.get('id')}: {exc.__class__.__name__} {getattr(exc, 'code', '')}")
             failed += 1
             if "429" in str(exc):
                 break  # free daily limit reached: continue tomorrow
@@ -114,7 +158,9 @@ def main():
         p["enriched"] = True
         p.pop("needs_summary", None)
         done += 1
-        time.sleep(4)  # stay inside free-tier rate limits
+        time.sleep(8)  # about 7 requests a minute: well inside free-tier per-minute limits
+    if failed and not done:
+        list_models()
     DB.write_text(json.dumps(db, ensure_ascii=False, indent=1), encoding="utf-8")
     print(f"Gemini ({MODEL}): {done} written, {failed} failed, {max(0, len(todo) - PER_NIGHT)} left for later nights")
 
