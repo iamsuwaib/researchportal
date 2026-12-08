@@ -6265,29 +6265,72 @@
   "write_tries": 1
  },
  {
-  "title": "Research Associate (ED14082)",
+  "title": "Postdoctoral Research Associate in Nutrition, Exercise, and Metabolism",
   "type": "Postdoc",
   "institution": "University of Bath",
-  "department": "",
+  "department": "Education & Research",
   "city": "Bath",
   "country": "UK",
   "region": "Europe",
   "field": "Life Sciences & Medicine",
-  "funding": "See official announcement",
-  "duration": "Not stated",
+  "funding": "£39,560 to £46,970 per year",
+  "duration": "Fixed term until December 2027",
   "deadline": "2026-12-11",
   "posted": "2026-11-10",
-  "summary": "A postdoctoral research role at University of Bath working on \"Research Associate\". Funding, eligibility and how to apply are set out in the official announcement, so read it in full before applying.",
-  "requirements": [],
+  "summary": "The University of Bath is seeking a postdoctoral researcher to join the Centre for Nutrition, Exercise & Metabolism for the BBSRC-funded Bath MyoRhythms Project. The successful candidate will coordinate international tissue analysis, perform biochemical laboratory assays, analyze data, and help write manuscripts for publication.",
+  "requirements": [
+   "PhD or equivalent experience in a relevant scientific discipline",
+   "Strong laboratory biochemistry skills including tissue processing",
+   "Experience with ELISA, multiplex assays, automated spectrophotometry, and Western blotting",
+   "Ability to coordinate research activities with international partners"
+  ],
   "official_url": "https://www.bath.ac.uk/jobs/Vacancy.aspx?ref=ED14082",
   "source_url": "https://www.bath.ac.uk/jobs/rss/rss.aspx",
   "verified_on": "2026-12-08",
   "auto": true,
   "added_on": "2026-12-08",
   "link_ok": true,
-  "needs_summary": true,
   "id": "research-associate-ed14082-university-of-bath",
-  "write_tries": 1
+  "write_tries": 1,
+  "full": {
+   "about": "The University of Bath invites applications for a postdoctoral researcher to join the Centre for Nutrition, Exercise & Metabolism (CNEM). This vibrant center comprises around thirty-five to forty people and offers opportunities to mentor doctoral students and help organize center activities. You will work specifically on the Bath MyoRhythms Project, which is funded by the BBSRC to investigate how the timing of exercise influences metabolic rhythms in human skeletal muscle.\n\nYour core responsibilities will involve organizing tissue analysis across several international collaborating sites, leading the biochemical processing of samples at Bath, managing data collection and analysis, and writing up findings for academic publication. The university is dedicated to fostering an inclusive environment, holding a Silver Athena SWAN award, operating as a Disability Confident Leader, and supporting a diverse international community of staff from over sixty countries.",
+   "duties": [
+    "Coordinate tissue analysis across multiple international partner sites",
+    "Lead biochemical laboratory analysis of human tissue samples such as blood and skeletal muscle",
+    "Perform assays including ELISA, multiplex assays, automated spectrophotometric assays, and Western blotting",
+    "Collate and analyze resulting project data",
+    "Contribute to writing research manuscripts for publication",
+    "Mentor PhD students and assist with general organization within the Centre for Nutrition, Exercise & Metabolism"
+   ],
+   "team": "You will work within the Centre for Nutrition, Exercise & Metabolism, a collaborative group of approximately 35 to 40 researchers and students. The wider university features a diverse international staff and a strong commitment to staff wellbeing, equality, and professional development.",
+   "offer": [
+    "Salary between £39,560 and £46,970 per year",
+    "Full-time, fixed-term contract expected to end in December 2027",
+    "Generous annual leave allowance plus five discretionary days",
+    "Employer contributory pension schemes",
+    "Relocation allowance, visa reimbursement, and interest-free loan for immigration expenses",
+    "Various employee benefits including cycle to work scheme, electric vehicle salary sacrifice scheme, gym discounts, and employee assistance services"
+   ],
+   "essential": [
+    "Biochemistry laboratory analytical skills",
+    "Experience handling and processing human tissue samples like blood and skeletal muscle",
+    "Proficiency in performing ELISA, MSD multiplex assays, Randox Daytona automated spectrophotometric assays, and Western blotting"
+   ],
+   "desirable": [],
+   "how_to_apply": [
+    "Review the job details and prepare your application materials",
+    "Submit your application through the official University of Bath online portal by the closing date of December 11, 2026"
+   ],
+   "contact": "Refer to the official University of Bath job portal or human resources department for inquiries regarding this vacancy.",
+   "notes": [
+    "The position is full-time and fixed-term until December 2027.",
+    "The university offers visa reimbursement and an interest-free loan to assist with immigration expenses.",
+    "The official vacancy page and application portal are the final authority for all application details and instructions.",
+    "Visa regulations are subject to change; applicants should verify their eligibility to work in the United Kingdom."
+   ]
+  },
+  "enriched": true,
+  "written_by": "gemini:gemini-flash-lite-latest"
  },
  {
   "title": "Postdoc on organic thin films for lubrication",
@@ -7029,7 +7072,7 @@
   "needs_summary": true,
   "id": "marie-sklodowska-curie-dual-doctoral-network-phd-fellow-in-pedestrian",
   "gemini_failed": true,
-  "write_tries": 1
+  "write_tries": 2
  },
  {
   "title": "Research Fellow in Quantum Criticality and Conformal Field Theory (EPSPA1140)",
@@ -7298,7 +7341,7 @@
   "link_ok": true,
   "needs_summary": true,
   "id": "research-fellow-a-b-in-neuromorphic-and-quantum-inspired-computing-fou",
-  "write_tries": 1
+  "write_tries": 2
  },
  {
   "title": "Research Fellow A / B in Advanced Signal Processing for Future Communications Systems (055826)",
