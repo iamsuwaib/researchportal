@@ -176,3 +176,5 @@ input[type=checkbox]{accent-color:var(--teal);width:17px;height:17px}
 .cookie p{margin:0;font-size:.92rem}.cookie a{color:var(--sun)}
 .cookie button{border:0;background:var(--sun);color:var(--ink);font:700 .95rem var(--body);padding:8px 18px;border-radius:999px;cursor:pointer}
 .prose-page ul{padding-left:1.2em}.prose-page li{margin-bottom:6px}
+.job.featured{border-color:var(--sun-d);border-left-color:var(--sun-d);background:#FFFBEF}
+.feat{font:700 .8rem var(--body);padding:2px 9px;border-radius:999px;background:var(--sun);color:var(--ink)}

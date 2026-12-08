@@ -135,3 +135,47 @@ def contact(site, email, form_action, whatsapp):
     </form>
   </section>
 </div>"""
+
+
+def advertise(site, email, cur, n_positions):
+    subject = "Advertising%20on%20" + site
+    return f"""<section class="subhero"><div class="wrap"><h1>Advertise with {site}</h1><p class="lead">Reach PhD candidates and postdoctoral researchers from around the world, at the moment they are choosing where to apply. We currently list {n_positions} open positions, with a strong audience from Asia, Africa, the Middle East and Europe.</p></div></section>
+<div class="wrap">
+  <div class="svc-grid">
+    <article class="svc">
+      <h2>Featured position</h2>
+      <p class="price"><strong>{cur}49</strong> <span>for 30 days</span></p>
+      <p>Your vacancy pinned to the top of the relevant lists, highlighted, and written up in full by us from your announcement.</p>
+      <ul><li>Top of the homepage and PhD, postdoc or China page</li><li>"Featured" highlight</li><li>Included in the weekly newsletter</li></ul>
+      <a class="btn btn-teal" href="mailto:{email}?subject=Featured%20position">Feature a position</a>
+    </article>
+    <article class="svc">
+      <h2>Newsletter sponsorship</h2>
+      <p class="price"><strong>{cur}39</strong> <span>per issue</span></p>
+      <p>A short message and link at the top of our weekly email of new positions, sent to subscribed researchers.</p>
+      <ul><li>One sponsor per issue</li><li>Text and link written with you</li><li>Ideal for programmes, scholarships and summer schools</li></ul>
+      <a class="btn btn-teal" href="mailto:{email}?subject=Newsletter%20sponsorship">Sponsor an issue</a>
+    </article>
+    <article class="svc">
+      <h2>Banner placement</h2>
+      <p class="price"><strong>{cur}99</strong> <span>per month</span></p>
+      <p>Your banner on every position page, for graduate programmes, research institutes, language schools or academic services.</p>
+      <ul><li>Shown across all listing pages</li><li>Your own image and link</li><li>Monthly visitor report</li></ul>
+      <a class="btn btn-teal" href="mailto:{email}?subject=Banner%20advertising">Book a banner</a>
+    </article>
+  </div>
+  <section class="order">
+    <div>
+      <h2>Universities and research groups</h2>
+      <p>Basic listings are always free: we add open PhD and postdoc positions so that researchers can find them. Paid options give your vacancy more visibility. Featured and sponsored content is always clearly labelled.</p>
+      <h3>What we do not accept</h3>
+      <p>Paid admission or "guaranteed placement" schemes, essay mills, or anything that charges applicants to apply. We protect our readers first.</p>
+    </div>
+    <div>
+      <h2>Get in touch</h2>
+      <p>Email <a href="mailto:{email}?subject={subject}">{email}</a> with your organisation, what you want to promote and your preferred dates. We reply within one working day with availability and an invoice.</p>
+      <p class="muted small">Prices exclude VAT where applicable. Custom packages for doctoral schools and funding programmes are available.</p>
+      <a class="btn btn-sun" href="mailto:{email}?subject={subject}">Email us about advertising</a>
+    </div>
+  </section>
+</div>"""

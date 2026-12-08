@@ -52,6 +52,7 @@
         j.hidden = !ok; if (ok) shown++;
       });
       jobs.sort(function (a, b) {
+        if (a.dataset.featured !== b.dataset.featured) return b.dataset.featured.localeCompare(a.dataset.featured);
         if (sort === "new") return (b.dataset.posted || "").localeCompare(a.dataset.posted || "");
         return (a.dataset.deadline || "9999").localeCompare(b.dataset.deadline || "9999");
       }).forEach(function (j) { list.appendChild(j); });

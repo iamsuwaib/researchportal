@@ -172,6 +172,7 @@ def foot():
       <a href="{{R}}services.html">Application help</a>
       <a href="{{R}}about.html">About</a>
       <a href="{{R}}contact.html">Contact</a>
+      <a href="{{R}}advertise.html">Advertise with us</a>
       <a href="{{R}}privacy.html">Privacy policy</a>
       <a href="{{R}}terms.html">Terms and refunds</a>
       <a href="{{R}}feed.xml">RSS feed</a>
@@ -221,7 +222,8 @@ def clock(p, big=False):
 def tags(p):
     t = p.get("type", "")
     c = FIELDS[p["field"]]
-    return (f'<div class="tags"><span class="kind kind-{e(t.lower())}">{e(t)}</span>'
+    star = '<span class="feat">Featured</span>' if p.get("featured") else ''
+    return (f'<div class="tags">{star}<span class="kind kind-{e(t.lower())}">{e(t)}</span>'
             f'<span class="field" style="--fc:{c}">{e(p["field"])}</span></div>')
 
 
@@ -232,7 +234,8 @@ def where(p):
 
 def row(p, R=""):
     text = " ".join(str(p.get(k, "")) for k in ("title", "institution", "department", "city", "country", "field", "summary")).lower()
-    return f"""<article class="job" data-type="{e(p['type'])}" data-region="{e(p['region'])}" data-field="{e(p['field'])}" data-deadline="{p['_dl'].isoformat() if p['_dl'] else ''}" data-posted="{e(p.get('posted',''))}" data-text="{e(text)}">
+    feat = ' featured' if p.get("featured") else ''
+    return f"""<article class="job{feat}" data-featured="{1 if p.get('featured') else 0}" data-type="{e(p['type'])}" data-region="{e(p['region'])}" data-field="{e(p['field'])}" data-deadline="{p['_dl'].isoformat() if p['_dl'] else ''}" data-posted="{e(p.get('posted',''))}" data-text="{e(text)}">
   <div class="job-main">
     {tags(p)}
     <h3><a href="{R}positions/{p['id']}.html">{e(p['title'])}</a></h3>
@@ -290,7 +293,7 @@ def service_banner(R, pid=""):
 
 
 def listing(items, preset):
-    items = sorted(items, key=lambda p: (p["_dl"] or dt.date.max))
+    items = sorted(items, key=lambda p: (not p.get("featured"), p["_dl"] or dt.date.max))
     rows = "\n".join(row(p) for p in items)
     lock = " ".join(f'data-lock-{k}="{e(v)}"' for k, v in preset.items())
     return f"""<div class="board" {lock}>
@@ -496,12 +499,14 @@ def build_services(pos):
          legal.terms(SITE, BASE, contact, CUR))
     page("contact.html", f"Contact | {SITE}", "Contact ResearchScholarships about listings, services, corrections or partnerships.",
          legal.contact(SITE, contact, CFG.get("order_form_action", ""), re.sub(r"[^0-9]", "", CFG.get("whatsapp_number", ""))))
+    page("advertise.html", f"Advertise with us | {SITE}", "Feature your PhD or postdoc vacancy, sponsor our newsletter or place a banner in front of researchers worldwide.",
+         legal.advertise(SITE, contact, CUR, sum(1 for p in pos if p["_status"] != "closed")))
     page("404.html", f"Page not found | {SITE}", "Page not found.",
          '<section class="subhero"><div class="wrap"><h1>This page does not exist</h1><p class="lead">The position may have been removed. <a href="index.html">See all open positions</a>.</p></div></section>')
 
 
 def build_feeds(pos, live):
-    urls = ["", "phd.html", "postdoc.html", "china.html", "services.html", "about.html", "contact.html", "privacy.html", "terms.html", "archive.html"]
+    urls = ["", "phd.html", "postdoc.html", "china.html", "services.html", "about.html", "contact.html", "advertise.html", "privacy.html", "terms.html", "archive.html"]
     urls += [f"positions/{p['id']}.html" for p in pos]
     sm = "".join(f"<url><loc>{BASE}/{u}</loc><lastmod>{TODAY.isoformat()}</lastmod></url>" for u in urls)
     (OUT / "sitemap.xml").write_text(f'<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">{sm}</urlset>', encoding="utf-8")
