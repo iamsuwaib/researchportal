@@ -1756,31 +1756,78 @@
   "id": "doctoral-fellow-etranslife-reliable-high-frequency-electric-transmissi"
  },
  {
-  "title": "University Assistant Predoctoral: Metal Age Lifeworlds (Prehistoric Archaeology)",
+  "title": "Predoctoral University Assistant in Metal Age Lifeworlds and Prehistoric Archaeology",
   "type": "PhD",
   "institution": "University of Vienna",
-  "department": "Institute for Prehistory and Historical Archaeology, Faculty of Historical and Cultural Studies",
+  "department": "Faculty of Historical and Cultural Studies, Institute for Prehistory and Historical Archaeology",
   "city": "Vienna",
   "country": "Austria",
   "region": "Europe",
   "field": "Humanities & Arts",
-  "funding": "EUR 3,836.10 gross per month (full-time basis), 30 h/week",
-  "duration": "Up to 4 years (contract until 31 January 2031)",
-  "deadline": "2026-12-15",
+  "funding": "EUR 3,836.10 gross per month on a full-time basis, which increases if relevant professional experience is credited (the position is 30 hours per week)",
+  "duration": "3 years (initially limited to 1.5 years, automatically extended to 3 years unless terminated in the first 12 months; extendable to a maximum of 4 years with good progress)",
+  "deadline": "Rolling",
   "posted": "2026-12-02",
-  "summary": "Write a dissertation on Iron Age burials or settlements using bioarchaeological finds from excavations. You will join an active research group on body and material culture and also teach and support students.",
+  "summary": "The University of Vienna invites applications for a predoctoral university assistant position focusing on Metal Age lifeworlds within the Institute for Prehistory and Historical Archaeology. The successful candidate will conduct research linked to Katharina Rebay-Salisbury's 'Body and Material Culture' group, analyze bioarchaeological data from excavations, and complete a doctoral dissertation.",
   "requirements": [
-   "Master's in prehistory and historical archaeology or a related field",
-   "Knowledge of bioarchaeology, geoarchaeology or materials science",
-   "Microscopy and excavation experience",
-   "Good English; German at C1 later"
+   "Master's degree in Prehistory and Historical Archaeology or a related field before starting",
+   "Knowledge in bioarchaeology, geoarchaeology, or materials science from education or practice",
+   "Experience with microscopy related to research fields like botany, zoology, micromorphology, or use-wear analysis",
+   "Excavation experience including digital documentation, interpretation, and reporting",
+   "Strong written and spoken English skills for working in an international team"
   ],
   "official_url": "https://jobs.univie.ac.at/job/University-assistant-predoctoral/1453837233/",
   "source_url": "https://jobs.univie.ac.at/go/Praedoc/8877001/",
   "verified_on": "2026-12-08",
   "added_on": "2026-12-08",
   "link_ok": true,
-  "id": "university-assistant-predoctoral-metal-age-lifeworlds-prehistoric-arch"
+  "id": "university-assistant-predoctoral-metal-age-lifeworlds-prehistoric-arch",
+  "full": {
+   "about": "The University of Vienna is seeking a predoctoral assistant for the Institute for Prehistory and Historical Archaeology to focus on Metal Age lifeworlds. The role is closely tied to Katharina Rebay-Salisbury's research group 'Body and Material Culture' and concentrates on bioarchaeological research involving features and finds from rescue and research excavations. You will work within an international and interdisciplinary team utilizing diverse methodological and theoretical frameworks.\n\nYour duties include participating in ongoing research projects, contributing to scientific publications and lectures, and writing a doctoral dissertation. You must finalize a dissertation agreement within your first 12 months. Additional duties involve independent teaching of university courses according to collective agreement provisions, supervising students, and helping organize meetings, conferences, and symposia, alongside general department administration.",
+   "duties": [
+    "Participate in research projects and departmental activities",
+    "Contribute to scientific publications, articles, and lecturing activities",
+    "Write and complete a dissertation on Iron Age burial or settlement features within a structured agreement",
+    "Teach university courses independently and supervise students",
+    "Help organize academic meetings, conferences, and symposia"
+   ],
+   "team": "You will join an accomplished, international, and interdisciplinary academic team at the Institute for Prehistory and Historical Archaeology. The group provides an inspiring, fair, and healthy working atmosphere with various theoretical and methodological traditions.",
+   "offer": [
+    "A gross basic monthly salary of EUR 3,836.10 calculated for a full-time position, with potential increases for prior professional experience",
+    "A part-time contract of 30 hours per week",
+    "An employment period of 3 years starting on February 1, 2027, with potential extension up to 4 years",
+    "A shared office workspace in Vienna with possible remote working arrangements and flexible hours"
+   ],
+   "essential": [
+    "Master's degree in Prehistory and Historical Archaeology or related discipline prior to commencement",
+    "Practical or educational background in bioarchaeology, geoarchaeology, or materials science",
+    "Hands-on experience using microscopy in relevant research areas",
+    "Excavation background covering digital documentation, reporting, and interpretation",
+    "Proficiency in spoken and written English"
+   ],
+   "desirable": [
+    "Familiarity with digital image processing and geographic information systems, especially QGIS",
+    "Prior involvement in scientific project work",
+    "Advanced knowledge of German (C1 level required after the initial contract period)"
+   ],
+   "how_to_apply": [
+    "Prepare your application documents in either German or English",
+    "Include a motivational cover letter of maximum 2 pages",
+    "Provide a brief project description of your proposed dissertation, maximum 2 pages",
+    "Attach a PDF of your Master's thesis or a relevant scientific publication",
+    "Include your curriculum vitae and copies of degree certificates",
+    "Submit your application through the online portal or contact the designated person"
+   ],
+   "contact": "For any inquiries regarding the position, please reach out to Katharina Rebay-Salisbury via email at katharina.rebay-salisbury@univie.ac.at",
+   "notes": [
+    "Advanced German proficiency (C1) must be achieved following the initial contract period.",
+    "The position is based in Vienna, Austria, though remote working days can be arranged under certain conditions.",
+    "Always refer to the official university job portal for the final and most accurate instructions.",
+    "Visa and work permit regulations for international applicants should be verified independently."
+   ]
+  },
+  "enriched": true,
+  "written_by": "gemini:gemini-flash-lite-latest"
  },
  {
   "title": "University Assistant Praedoc in Development Studies",
@@ -1808,7 +1855,7 @@
   "added_on": "2026-12-08",
   "link_ok": true,
   "id": "university-assistant-praedoc-in-development-studies-university-of-vien",
-  "write_tries": 1
+  "write_tries": 2
  },
  {
   "title": "University Assistant Predoctoral: Tuning 1D and 2D Nanostructures",
@@ -1836,7 +1883,7 @@
   "added_on": "2026-12-08",
   "link_ok": true,
   "id": "university-assistant-predoctoral-tuning-1d-and-2d-nanostructures-unive",
-  "write_tries": 1
+  "write_tries": 2
  },
  {
   "title": "PhD: Regulatory Roles of Disordered Regions in Kinases",
@@ -2819,7 +2866,7 @@
   "id": "fully-funded-phd-programs-fall-2027-entry-kaust-fellowship-king-abdull"
  },
  {
-  "title": "PhD Program in Economics (September 2027 entry)",
+  "title": "PhD Program in Economics",
   "type": "PhD",
   "institution": "Massachusetts Institute of Technology (MIT)",
   "department": "Department of Economics",
@@ -2827,23 +2874,68 @@
   "country": "USA",
   "region": "North America",
   "field": "Social Sciences & Economics",
-  "funding": "Years 1-2 fellowship with full tuition, nine-month stipend and health insurance; years 3-6 funded via TA/RA posts",
-  "duration": "Funding described for up to 6 years",
+  "funding": "Not stated",
+  "duration": "Not stated",
   "deadline": "2026-12-15",
   "posted": "",
-  "summary": "MIT's doctoral program trains researchers across all areas of economics. Admitted students receive fellowship support for the first two years, followed by funded teaching or research assistantships while they make good progress.",
+  "summary": "The Massachusetts Institute of Technology invites applications for its doctoral program in economics, encompassing both economics and business economics tracks, with classes starting in September 2027. Prospective candidates must submit their online applications and all supporting credentials through the application portal by the mid-December deadline.",
   "requirements": [
-   "Transcripts, CV and a writing sample",
-   "Three recommendation letters by 15 December",
-   "GRE required for the 2027-2028 cycle",
-   "English test for most non-native speakers"
+   "Completed online application form with a ninety-dollar application fee",
+   "Scanned copies of university transcripts and a current resume or CV",
+   "Three letters of recommendation submitted by the writers",
+   "A writing sample or research paper in PDF format",
+   "GRE score report and English proficiency test scores if applicable"
   ],
   "official_url": "https://economics.mit.edu/academic-programs/phd-program/admissions",
   "source_url": "https://economics.mit.edu/academic-programs/phd-program/financial-support",
   "verified_on": "2026-12-08",
   "added_on": "2026-12-08",
   "link_ok": true,
-  "id": "phd-program-in-economics-september-2027-entry-massachusetts-institute"
+  "id": "phd-program-in-economics-september-2027-entry-massachusetts-institute",
+  "full": {
+   "about": "The doctoral track in economics provides rigorous training and prepares students for academic and professional research careers. Applicants can apply to either the standard economics or the business economics pathway. The admissions process looks closely at academic history, research potential, and letters of recommendation to select a talented cohort of incoming scholars.",
+   "duties": [
+    "Participate in advanced coursework and seminars",
+    "Engage in original academic research",
+    "Fulfill department milestones and dissertation requirements"
+   ],
+   "team": "Doctoral candidates join a vibrant academic community and have opportunities to collaborate with faculty members and peers across various departments and research centers at the institute.",
+   "offer": [
+    "Not stated",
+    "Full-time doctoral student status",
+    "September 2027 start date",
+    "Access to university resources and student support programs"
+   ],
+   "essential": [
+    "Prior academic degrees or relevant coursework",
+    "Strong academic transcripts",
+    "Letters of recommendation from academic referees",
+    "Submitted writing sample or research paper",
+    "Valid GRE scores and English proficiency test results where required"
+   ],
+   "desirable": [
+    "Prior research or professional experience",
+    "Evidence of academic publications or presentations",
+    "Optional personal statement outlining academic objectives"
+   ],
+   "how_to_apply": [
+    "Access the online application through the MIT Application Management portal.",
+    "Upload scanned academic transcripts from all previously attended universities.",
+    "Provide three letters of recommendation via the application system's status section.",
+    "Upload a resume or curriculum vitae and at least one research writing sample in PDF format.",
+    "Arrange for official GRE and English proficiency test scores to be sent directly to the institution using the provided school codes.",
+    "Submit the complete application and fee by December 15, 2026."
+   ],
+   "contact": "For questions not covered in the frequently asked questions page, applicants can send an email to econ-admit@mit.edu.",
+   "notes": [
+    "International applicants whose native language is not English must provide standardized test scores unless they qualify for an automatic exemption or waiver.",
+    "Automatic exemptions apply to native English speakers and those who completed an undergraduate degree at an English-speaking university in specified countries within the last five years.",
+    "Always consult the official MIT Economics admissions webpage for the definitive and most up-to-date application guidelines.",
+    "Visa regulations and immigration requirements are managed by the university's international student office upon admission."
+   ]
+  },
+  "enriched": true,
+  "written_by": "gemini:gemini-flash-lite-latest"
  },
  {
   "title": "PhD in Mechanobiology (August 2027 intake)",
@@ -2951,7 +3043,7 @@
   "added_on": "2026-12-08",
   "link_ok": true,
   "id": "research-fellows-computational-or-experimental-x-ray-euv-nanophotonics",
-  "write_tries": 1
+  "write_tries": 2
  },
  {
   "title": "PhD Scholarship: Carbonate Chemistry and Alkalinity Dynamics in the Coastal Ocean",
@@ -2980,30 +3072,70 @@
   "id": "phd-scholarship-carbonate-chemistry-and-alkalinity-dynamics-in-the-coa"
  },
  {
-  "title": "Postdoctoral Fellow, Swine Welfare",
+  "title": "Postdoctoral Fellowship in Swine Behaviour and Welfare",
   "type": "Postdoc",
   "institution": "University of Saskatchewan",
-  "department": "Western College of Veterinary Medicine / Prairie Swine Centre",
+  "department": "Western College of Veterinary Medicine",
   "city": "Saskatoon, SK",
   "country": "Canada",
   "region": "North America",
   "field": "Agriculture & Food",
-  "funding": "CAD 45,000 per year plus benefits",
-  "duration": "1.5 years, extendable",
-  "deadline": "2026-12-15",
+  "funding": "$45,000/year Canadian with a 2.5% annual increase plus benefits",
+  "duration": "1.5 years with the possibility of extension depending on funding",
+  "deadline": "Rolling",
   "posted": "",
-  "summary": "A postdoc in pig welfare research run with the Prairie Swine Centre, starting in January 2027 or shortly after. Apply by email to Dr. Martyna Lagoda.",
+  "summary": "The University of Saskatchewan is hiring a postdoctoral researcher to lead applied studies on swine behavior and welfare. The fellow will focus on developing and testing fibre enrichment for group-housed gestating sows in collaboration with the Prairie Swine Centre.",
   "requirements": [
-   "PhD in animal science, veterinary science or a related field",
-   "CV, one-page cover letter and two references",
-   "Able to start around January 2027"
+   "A completed PhD in animal science, applied ethology, animal welfare science, veterinary medicine, zoology, comparative psychology, or a closely related field",
+   "A valid driver's licence, access to a personal vehicle for commuting to the research centre, and readiness to drive during Canadian winters",
+   "Strong written and verbal communication skills alongside a robust analytical and detail-oriented mindset",
+   "Capacity to operate both independently and as part of a collaborative, multidisciplinary team"
   ],
   "official_url": "https://agbio.usask.ca/students/graduate/work-here.php",
   "source_url": "https://agbio.usask.ca/students/graduate/work-here.php",
   "verified_on": "2026-12-08",
   "added_on": "2026-12-08",
   "link_ok": true,
-  "id": "postdoctoral-fellow-swine-welfare-university-of-saskatchewan"
+  "id": "postdoctoral-fellow-swine-welfare-university-of-saskatchewan",
+  "full": {
+   "about": "This position is situated within a dedicated and passionate research group studying pig behavior and welfare with the ultimate aim of translating scientific findings into practical, on-farm applications. The chosen scholar will be based at the Western College of Veterinary Medicine and will conduct experiments at the Prairie Swine Centre. The overarching goal is to generate new scientific knowledge and improve animal well-being through strong partnerships.\n\nThe primary focus of the role is to direct a multi-faceted initiative investigating the advantages of supplying dietary fibre enrichment to sows kept in group gestation systems without bedding. The target is to create a biologically meaningful enrichment that functions effectively in facilities with fully slatted floors. This work aims to enhance sow fullness, reduce abnormal behaviors, and deliver biological advantages that translate into financial gains for pork producers.\n\nBeyond the main project, the fellow will assist with the broader research agenda of the swine ethology and welfare teams at both the university and the centre. This includes supporting ongoing studies on loose farrowing, automated carcass welfare assessment, novel enrichment routines, and space allocations for heavy finisher pigs. Opportunities for grant writing, teaching, and animal welfare consulting are also accessible.",
+   "duties": [
+    "Oversee and spearhead the sow fibre enrichment research at the Prairie Swine Centre",
+    "Plan experiments, gather behavioral data, and collect physiological samples such as blood",
+    "Perform statistical evaluations and laboratory analyses of biological samples",
+    "Engage with project partners, present discoveries at scientific gatherings, and write publications",
+    "Communicate results to industry stakeholders and facilitate knowledge transfer",
+    "Supervise and train team members while aiding overall program progress",
+    "Travel occasionally across Canada for data collection and work on weekends when necessary, with time taken off in lieu"
+   ],
+   "team": "The researcher will join a dynamic group co-supervised by Dr. Yolande Seddon at the Western College of Veterinary Medicine and Dr. Jen-Yun Chou at the Prairie Swine Centre. The environment fosters cross-disciplinary cooperation with academic and industry partners, offering extensive avenues to broaden management and research expertise.",
+   "offer": [
+    "$45,000 annual Canadian salary with a 2.5% yearly increase",
+    "Standard employee benefits package",
+    "Initial 1.5-year term with potential extension contingent on funding availability",
+    "Anticipated start in January 2027 or as soon thereafter as feasible"
+   ],
+   "essential": [
+    "Doctoral degree in animal science, applied ethology, animal welfare, zoology, veterinary medicine, comparative psychology, or related subject",
+    "Valid driver's license and own vehicle for travel to the research facility",
+    "Preparedness for winter driving conditions in Canada",
+    "Strong analytical capabilities, problem-solving skills, and a dedicated work ethic"
+   ],
+   "desirable": [
+    "Prior experience in animal welfare research or commercial swine settings"
+   ],
+   "how_to_apply": [
+    "The ad text cuts off before detailing the complete application submission steps.",
+    "Review the official university career or department employment portal for full document instructions and submission channels."
+   ],
+   "contact": "Inquire directly with the supervising faculty members, Dr. Yolande Seddon or Dr. Jen-Yun Chou, through the Western College of Veterinary Medicine or the Prairie Swine Centre.",
+   "notes": [
+    "Check the official University of Saskatchewan portals for complete instructions regarding international applicant eligibility and work permits.",
+    "Verify all official deadlines and submission requirements directly on the host institution website as application procedures can update."
+   ]
+  },
+  "enriched": true,
+  "written_by": "gemini:gemini-flash-lite-latest"
  },
  {
   "title": "Postdoctoral Research Fellow (Cloud Physics)",
@@ -4621,32 +4753,78 @@
   "id": "doctoral-researcher-in-physics-enhanced-machine-learning-for-floating"
  },
  {
-  "title": "Doctoral Researcher in Adaptive Grid-Interactive Edge Datacenter Fleets (MSCA Doctoral Network)",
+  "title": "Doctoral Researcher in End-to-End Energy Modeling for Distributed AI Services",
   "type": "PhD",
   "institution": "Aalto University",
-  "department": "School of Electrical Engineering, Department of Information and Communications Engineering",
+  "department": "Department of Information and Communications Engineering, School of Electrical Engineering",
   "city": "Espoo",
   "country": "Finland",
   "region": "Europe",
   "field": "Computer Science & AI",
-  "funding": "EU MSCA Doctoral Network AEGIS",
-  "duration": "3 years, start March to June 2027",
+  "funding": "Not stated",
+  "duration": "3 years",
   "deadline": "2026-12-15",
   "posted": "2026-10-12",
-  "summary": "Part of an EU doctoral network making edge data centres respond to signals from the power grid. You will build energy models spanning radio, transport and server hardware, feeding a fast tool that estimates the energy cost of running an AI service.",
+  "summary": "Aalto University offers a three-year doctoral position focused on creating end-to-end energy and carbon models for distributed artificial intelligence services within the European AEGIS network. The successful candidate will develop low-latency query APIs, build compositional models, and complete research visits to partners in Finland and Austria.",
   "requirements": [
-   "Master's in computer science, telecommunications or related field with strong grades",
-   "Hands-on AI/ML experience including deep neural networks",
-   "Understanding of computer and radio access networks",
-   "Experience with energy or power measurement preferred",
-   "Good programming skills (code sample requested)"
+   "Master's degree in computer science, telecommunications, communications engineering, or a related field with a minimum CGPA of 4/5",
+   "Background in artificial intelligence and machine learning, including deep neural networks and model training",
+   "Familiarity with computer and telecommunications networks such as radio access networks",
+   "Strong programming skills with a code sample required for the application",
+   "Fluent written and spoken English proficiency"
   ],
   "official_url": "https://www.aalto.fi/en/open-positions/doctoral-researcher-in-adaptive-grid-interactive-edge-datacenter-fleets-msca-doctoral-network",
   "source_url": "https://www.aalto.fi/en/open-positions",
   "verified_on": "2026-12-08",
   "added_on": "2026-12-08",
   "link_ok": true,
-  "id": "doctoral-researcher-in-adaptive-grid-interactive-edge-datacenter-fleet"
+  "id": "doctoral-researcher-in-adaptive-grid-interactive-edge-datacenter-fleet",
+  "full": {
+   "about": "This doctoral researcher position is part of the AEGIS network, which stands for Adaptive Grid-Interactive Edge Datacenter Fleets. Funded by the European Union through a Marie Skłodowska-Curie Doctoral Network and running from 2026 until 2030, the consortium trains fifteen doctoral candidates to transform edge data centers into active, carbon-efficient, and grid-responsive resources. The project relies on three distinct layers: a programmable infrastructure layer for safe power and hardware control, an intelligence layer that translates real-time grid signals into hardware actions, and a fleet orchestration layer that connects multiple sites to act as a virtual power plant.\n\nThe specific role focuses on end-to-end energy modeling for distributed artificial intelligence services. The researcher will create compositional energy models spanning radio networks, transport networks, and datacenter hardware, and expose them through a rapid query interface. Expected deliverables include validated models with under ten percent prediction error tested on Aalto and Ericsson infrastructures, a query API delivering energy estimates in under one hundred milliseconds, and a completed doctoral dissertation.\n\nThe project includes two mandatory secondments: a three-month industry research visit starting around May 2028 with Tomas Mecklin at Ericsson in Finland to test models on testbeds, and a three-month academic visit starting around May 2029 with Ivona Brandić at TU Wien in Austria to integrate digital twin models with energy models.",
+   "duties": [
+    "Develop compositional energy models for disaggregated radio components, transport networks, and hardware",
+    "Build a low-latency query API providing end-to-end energy cost estimates for artificial intelligence services",
+    "Conduct research visits at partner organizations Ericsson in Finland and TU Wien in Austria",
+    "Write and defend a doctoral dissertation"
+   ],
+   "team": "The researcher will join the Cloud and Network Computing group led by assistant professor Gopika Premsankar and will be advised by full professor in Communications Engineering Riku Jäntti. Both research groups operate inside the Department of Information and Communications Engineering at the School of Electrical Engineering.",
+   "offer": [
+    "Employment contract for a duration of three years",
+    "Start date in March 2027 or by mutual agreement, no later than June 2027",
+    "Salary details are not stated in the advertisement",
+    "Participation in an international European training network with funded research visits"
+   ],
+   "essential": [
+    "Master's degree in communications engineering, computer science, telecommunications, or a related field with a CGPA of at least 4 out of 5",
+    "Experience in artificial intelligence and machine learning encompassing neural network architectures and model training",
+    "Understanding of telecommunication and computer networks",
+    "Ability to write good code and provide a software sample",
+    "Fluency in English"
+   ],
+   "desirable": [
+    "Prior empirical measurement experience, especially regarding power or energy measurement",
+    "Aptitude or interest in data analysis, behavioral feature identification, and analytical modeling"
+   ],
+   "how_to_apply": [
+    "Prepare all application files in PDF format",
+    "Submit a curriculum vitae",
+    "Provide a maximum one-page motivation letter explaining personal interest, unique details not found in the CV, and alignment with the requirements",
+    "Include sample code, preferably via a repository URL, accompanied by a one-paragraph description of personal software development contributions",
+    "List names and email addresses of two referees who will be contacted later",
+    "Attach Bachelor's and Master's degree transcripts of grades, combining multiple files into a single PDF if necessary to stay within the five-attachment limit",
+    "Submit everything through the online recruitment system via the Apply button by December 15, 2026, at 23:59 EET",
+    "Internal university employees must apply via the internal Workday system instead of the external page"
+   ],
+   "contact": "For further information, consult the official university job posting and project websites.",
+   "notes": [
+    "Applicants must not hold a doctoral degree at the time of recruitment",
+    "Candidates must satisfy the Marie Skłodowska-Curie mobility rule, meaning they must not have resided or performed main activities in Finland for more than 12 months in the 36 months prior to recruitment, excluding compulsory national service or refugee procedures",
+    "The position is open to individuals of any nationality",
+    "Official proof of English language proficiency is not required at the time of application, but successful candidates must fulfill the doctoral program's language criteria when formally applying for study rights within six months of starting"
+   ]
+  },
+  "enriched": true,
+  "written_by": "gemini:gemini-flash-lite-latest"
  },
  {
   "title": "Postdoc: Genome Engineering Screens for New Diabetes Targets",
@@ -5305,34 +5483,77 @@
   "written_by": "gemini:gemini-flash-lite-latest"
  },
  {
-  "title": "PhD in Computer Science (Fall 2027 entry)",
+  "title": "PhD Positions in Computer Science",
   "type": "PhD",
   "institution": "Vanderbilt University",
-  "department": "Department of Computer Science",
+  "department": "Department of Computer Science, College of Connected Computing",
   "city": "Nashville",
   "country": "USA",
   "region": "North America",
   "field": "Computer Science & AI",
-  "funding": "Competitive stipend, full tuition waiver and health insurance via TA/RA; extra fellowships of USD 5,000 to 10,000 per year possible",
+  "funding": "Competitive funding package (teaching or research assistantship)",
   "duration": "Not stated",
   "deadline": "2026-12-15",
   "posted": "",
-  "summary": "A fully funded computer science doctorate with assistantship support and optional top-up fellowships for strong applicants. The GRE is waived, and complete files by December 15 are also considered for university fellowships.",
+  "summary": "Vanderbilt University invites applications for doctoral studies in Computer Science starting in Fall 2027. Students can enter directly with a bachelor's degree and participate in cutting-edge research supported by competitive assistantship funding packages.",
   "requirements": [
-   "CV, statement of purpose and recommendation letters",
-   "Unofficial transcripts",
-   "TOEFL or IELTS (waivable); GRE not required",
-   "USD 95 application fee (waivers available)"
+   "Bachelor's or master's degree in computer science or a related discipline",
+   "Statement of purpose and current CV",
+   "Letters of recommendation and academic transcripts",
+   "English language test scores (TOEFL or IELTS) if required"
   ],
   "official_url": "https://computing.vanderbilt.edu/csphd/",
   "source_url": "https://computing.vanderbilt.edu/csphd/",
   "verified_on": "2026-12-08",
   "added_on": "2026-12-08",
   "link_ok": true,
-  "id": "phd-in-computer-science-fall-2027-entry-vanderbilt-university"
+  "id": "phd-in-computer-science-fall-2027-entry-vanderbilt-university",
+  "full": {
+   "about": "The Department of Computer Science within the College of Connected Computing at Vanderbilt University offers comprehensive doctoral training with opportunities for both foundational and highly interdisciplinary research. Enrolled doctoral researchers gain access to modern computing infrastructures, specialized testing facilities, and high-performance networks across multiple domains.\n\nThe doctoral curriculum and research activities are structured around four core pillars: Computing Foundations, Computer and Network Systems, Information and Intelligent Systems, and Medical Image Computing. Research topics span artificial intelligence, robotics, cyber-physical systems, software engineering, image processing, trustworthy computing, distributed real-time embedded systems, human-systems integration, and computer animation.",
+   "duties": [
+    "Carry out original theoretical or experimental computing research under faculty mentorship",
+    "Author scientific papers and present findings at academic conferences",
+    "Perform assigned duties as a graduate teaching assistant or graduate research assistant",
+    "Complete necessary advanced coursework and fulfill all departmental doctoral milestone requirements"
+   ],
+   "team": "Doctoral researchers join an active academic community collaborating across departmental and school boundaries. While applicants do not need to secure a dedicated supervisor prior to being reviewed, they are encouraged to browse faculty profiles and cite prospective advisors whose laboratory interests align with their goals.",
+   "offer": [
+    "Competitive graduate financial support package provided upon admission",
+    "Funding provided through teaching assistant (TA) or research assistant (RA) appointments",
+    "Opportunity to earn an en-route Master of Science degree for direct-entry bachelor's students",
+    "Access to cutting-edge research facilities, specialized laboratories, and computational tools"
+   ],
+   "essential": [
+    "Undergraduate or graduate degree relevant to computer science",
+    "Demonstrated academic promise and commitment to computing research",
+    "Unofficial copies of academic transcripts from all prior higher education",
+    "Statement of purpose outlining research interests and academic aspirations",
+    "Academic or professional letters of recommendation",
+    "Proficiency in English confirmed through recognized exams (TOEFL/IELTS) where applicable"
+   ],
+   "desirable": [
+    "Prior exposure to academic research, published papers, or advanced software projects",
+    "Clearly articulated research alignment with current Vanderbilt computer science faculty"
+   ],
+   "how_to_apply": [
+    "Submit an electronic application via the Vanderbilt University Graduate School admissions portal.",
+    "Upload your CV, statement of purpose, unofficial transcripts, and contact details for recommendation letters.",
+    "Provide English proficiency exam results unless eligible for a waiver (GRE scores are not required and have been indefinitely waived).",
+    "Pay the 95 USD application fee, or submit by the priority deadline of December 1, 2026, to be automatically considered for a fee waiver.",
+    "Complete and submit the full application before the final cutoff on December 15, 2026."
+   ],
+   "contact": "For questions concerning admissions procedures and requirements, reach out to Melissa Harrell via the department's graduate admissions office.",
+   "notes": [
+    "English proficiency waivers are reviewed strictly after application submission and any necessary fee payment; approval will appear directly on your status portal checklist.",
+    "The program does not provide Day 1 CPT work authorization for international students.",
+    "Prospective candidates should review official graduate school guidelines directly, as international visa regulations and institutional policies are subject to formal criteria."
+   ]
+  },
+  "enriched": true,
+  "written_by": "gemini:gemini-flash-latest"
  },
  {
-  "title": "PhD in Chemistry (Fall 2027 entry)",
+  "title": "PhD in Chemistry",
   "type": "PhD",
   "institution": "Vanderbilt University",
   "department": "Department of Chemistry",
@@ -5340,26 +5561,66 @@
   "country": "USA",
   "region": "North America",
   "field": "Chemistry & Materials",
-  "funding": "USD 36,500 stipend (2026-27), full tuition scholarship and health insurance, guaranteed for 5 years",
-  "duration": "5 years of guaranteed funding",
+  "funding": "Not stated",
+  "duration": "Not stated",
   "deadline": "2026-12-15",
   "posted": "",
-  "summary": "A five-year funded chemistry PhD with a solid stipend and full tuition coverage. Applicants from chemistry, biochemistry or chemical biology backgrounds are encouraged, especially those with research experience.",
+  "summary": "Vanderbilt University is inviting applications for its chemistry doctoral program starting in Fall 2027, featuring an interdisciplinary research environment and holistic candidate evaluations. The preferred application deadline is December 1, 2026, with the final deadline closing on December 15, 2026.",
   "requirements": [
-   "Undergraduate degree or equivalent coursework in chemistry",
-   "Three recommendation letters (research mentors valued)",
-   "Statement of purpose and transcripts; GRE not required",
-   "TOEFL 89, IELTS 7.0 or Duolingo 130 for international applicants"
+   "Undergraduate degree in chemistry, biochemistry, chemical biology, or 35 hours of foundational coursework",
+   "Previous research experience such as internships or summer programs",
+   "Minimum of three recommendation letters",
+   "Statement of Purpose detailing background and aspirations",
+   "English language proficiency test scores for international candidates"
   ],
   "official_url": "https://as.vanderbilt.edu/chemistry/phd-admissions/",
   "source_url": "https://as.vanderbilt.edu/chemistry/phd-financial-aid/",
   "verified_on": "2026-12-08",
   "added_on": "2026-12-08",
   "link_ok": true,
-  "id": "phd-in-chemistry-fall-2027-entry-vanderbilt-university"
+  "id": "phd-in-chemistry-fall-2027-entry-vanderbilt-university",
+  "full": {
+   "about": "The chemistry doctoral program at Vanderbilt University offers a strong foundation in chemical sciences while embracing interdisciplinary approaches to solve complex modern challenges. Students gain access to diverse concepts, tools, and methodologies that bridge multiple disciplines to advance scientific discovery.\n\nThe admissions committee utilizes a holistic evaluation strategy to assess candidates. This comprehensive review looks closely at science coursework performance, recommendation letters, personal statements, and prior research background. Because this is primarily a research-focused degree, demonstrated hands-on laboratory experience through undergraduate projects or summer programs carries significant weight.",
+   "duties": [
+    "Conducting original academic research",
+    "Participating in interdisciplinary scientific training",
+    "Fulfilling departmental degree and coursework requirements"
+   ],
+   "team": "The department provides a collaborative research environment where students work alongside faculty and peers on cutting-edge scientific problems.",
+   "offer": [
+    "Admission to a structured doctoral research curriculum",
+    "Opportunity to attend an invited Recruiting Weekend upon acceptance",
+    "Holistic admissions review that does not mandate GRE scores"
+   ],
+   "essential": [
+    "An undergraduate background in chemistry, biochemistry, chemical biology, or equivalent coursework in general chemistry, quantitative analysis, inorganic chemistry, organic chemistry, and physical chemistry (35 hours)",
+    "Strong recommendation letters, ideally from research mentors",
+    "A well-crafted Statement of Purpose",
+    "English test scores meeting graduate school minimums for international applicants"
+   ],
+   "desirable": [
+    "Prior involvement in undergraduate research, NSF Research Experiences for Undergraduates, or related internships",
+    "Optional submission of GRE scores"
+   ],
+   "how_to_apply": [
+    "Prepare the most current academic transcripts.",
+    "Secure at least three letters of recommendation.",
+    "Write a Statement of Purpose explaining academic history, research background, and professional aspirations.",
+    "Submit English proficiency scores if applicable (TOEFL, IELTS, or Duolingo, subject to institutional thresholds and waiver policies).",
+    "Complete the application through the online portal by the priority date of December 1, 2026, or the final cutoff of December 15, 2026."
+   ],
+   "contact": "For campus visits or other inquiries, reach out directly to the graduate program coordinator, Hailey Perry, at hailey.perry@vanderbilt.edu.",
+   "notes": [
+    "International candidates must prove English proficiency through tests like TOEFL (minimum 89 on older scale or 4.5 on the revised 1-6 scale), IELTS (minimum 7.0), or Duolingo (minimum 130), unless eligible for a waiver.",
+    "Deferrals are strictly limited to specific situations such as serious medical conditions, visa delays or denials, or military leave.",
+    "Consult the official university admissions web pages and international applicant FAQ flyer to verify all current rules, as the official site serves as the ultimate authority."
+   ]
+  },
+  "enriched": true,
+  "written_by": "gemini:gemini-flash-lite-latest"
  },
  {
-  "title": "PhD in Political Science (Fall 2027 entry)",
+  "title": "PhD in Political Science",
   "type": "PhD",
   "institution": "Yale University",
   "department": "Department of Political Science",
@@ -5367,23 +5628,71 @@
   "country": "USA",
   "region": "North America",
   "field": "Social Sciences & Economics",
-  "funding": "Five years of full funding (tuition, health insurance and stipend), with a possible sixth year",
-  "duration": "5-6 years",
+  "funding": "Five full years of funding including tuition, health insurance, and a generous stipend, with a possible sixth year",
+  "duration": "5 years (with possible 6th year)",
   "deadline": "2026-12-15",
   "posted": "",
-  "summary": "A full-time political science doctorate at Yale where every admitted student is funded for at least five years. Applicants pick a main subfield and are judged on their writing and research potential.",
+  "summary": "Yale University invites applications for its full-time PhD program in Political Science starting in Fall 2027. Admitted candidates receive comprehensive financial support for five years while choosing from various subfields or optional joint degrees. Applicants must submit test scores, recommendation letters, transcripts, and written statements by the mid-December deadline.",
   "requirements": [
-   "GRE General scores",
-   "Writing sample and personal statement (max 1,000 words)",
-   "Three recommendation letters and transcripts",
-   "TOEFL or IELTS if not taught in English"
+   "GRE General Exam test scores",
+   "Three letters of recommendation",
+   "Writing sample and academic transcripts",
+   "Personal statement of up to 1000 words",
+   "TOEFL or IELTS scores for non-native English speakers unless holding a degree from an English-language institution"
   ],
   "official_url": "https://politicalscience.yale.edu/node/56",
   "source_url": "https://politicalscience.yale.edu/node/56",
   "verified_on": "2026-12-08",
   "added_on": "2026-12-08",
   "link_ok": true,
-  "id": "phd-in-political-science-fall-2027-entry-yale-university"
+  "id": "phd-in-political-science-fall-2027-entry-yale-university",
+  "full": {
+   "about": "The Department of Political Science exclusively accepts candidates for full-time doctoral studies and does not offer a standalone master's degree or part-time enrollment. Students can focus on multiple subfields such as American politics, comparative politics, international relations, political economy, political theory, quantitative empirical methods, qualitative and archival methods, and formal theory. Joint degrees are also possible in cooperation with Black Studies, Statistics and Data Science, Yale Law School, or the School of Management, though candidates must gain separate admission to both participating programs. The department actively works to foster a welcoming and diverse academic community.",
+   "duties": [
+    "Engage in full-time doctoral coursework and research",
+    "Select a primary subfield of study",
+    "Fulfill all program requirements for the PhD in Political Science"
+   ],
+   "team": "You will join a vibrant academic community within the political science department at a world-class university. The faculty and peers engage in cutting-edge research across diverse methodological and thematic approaches. The department also collaborates with specialized centers and participates in initiatives aimed at broadening participation in the discipline.",
+   "offer": [
+    "Five full years of financial support",
+    "Full coverage of tuition fees",
+    "Comprehensive health insurance included",
+    "A generous living stipend",
+    "Potential for a sixth year of support"
+   ],
+   "essential": [
+    "Completed online application via the Yale Graduate School of Arts & Sciences",
+    "GRE General Exam test scores",
+    "Three recommendation letters",
+    "Academic transcripts",
+    "Writing sample",
+    "Personal statement of 1000 words maximum covering research motivation, experience, proposed topics, and fit with Yale",
+    "English language proficiency test scores if applicable"
+   ],
+   "desirable": [
+    "Background in quantitative or qualitative political science research",
+    "Clear alignment with the department's research fields and faculty interests"
+   ],
+   "how_to_apply": [
+    "Review all application policies, instructions, and procedures on the Yale Graduate School of Arts & Sciences website.",
+    "Prepare your personal statement (maximum 1000 words) addressing your research motivation, prior training, planned topics, and why Yale is a good fit.",
+    "Gather your academic transcripts and writing sample.",
+    "Arrange for three people to submit letters of recommendation.",
+    "Take and submit your GRE General Exam scores.",
+    "Submit TOEFL or IELTS test scores if your native language is not English and you do not qualify for a waiver.",
+    "Complete and submit the online application by December 15, 2026."
+   ],
+   "contact": "For questions about admissions procedures, policies, and instructions, consult the admissions FAQ and resources provided by the Yale Graduate School of Arts & Sciences.",
+   "notes": [
+    "The program is strictly for full-time study; part-time options and standalone master's degrees are not available.",
+    "Applicants whose native language is not English must provide TOEFL or IELTS results unless they will earn a bachelor's degree from an English-medium college prior to starting at Yale.",
+    "Joint degree applicants must independently apply to and be accepted by both programs.",
+    "Always check the official Yale admissions portal for the definitive guidelines and updates."
+   ]
+  },
+  "enriched": true,
+  "written_by": "gemini:gemini-flash-lite-latest"
  },
  {
   "title": "Wharton Doctoral Programs (Fall 2027 entry)",
@@ -6262,7 +6571,7 @@
   "needs_summary": true,
   "id": "research-associate-ss14075-university-of-bath",
   "gemini_failed": true,
-  "write_tries": 2
+  "write_tries": 3
  },
  {
   "title": "Postdoctoral Research Associate in Nutrition, Exercise, and Metabolism",
@@ -6333,22 +6642,23 @@
   "written_by": "gemini:gemini-flash-lite-latest"
  },
  {
-  "title": "Postdoc on organic thin films for lubrication",
+  "title": "Postdoctoral Research Fellow in Organic Thin Films for Lubrication",
   "type": "Postdoc",
   "institution": "University of Southampton",
-  "department": "Energy Technology Group, Mechanical Engineering",
+  "department": "Energy Technology Group",
   "city": "Southampton",
-  "country": "UK",
+  "country": "United Kingdom",
   "region": "Europe",
-  "field": "Chemistry & Materials",
-  "funding": "£37,369 to £38,448 per year",
-  "duration": "6 months, starting 1 February 2027",
+  "field": "Engineering",
+  "funding": "£37,369 to £38,448 per annum",
+  "duration": "Fixed term for 6 months",
   "deadline": "2026-12-14",
   "posted": "2026-12-07",
-  "summary": "You would study ordered nanoscale films and liquid crystal lubricants in sliding contacts, in an EPSRC-funded project. It is a short, focused post in a well-known tribology group.",
+  "summary": "The University of Southampton is seeking a postdoctoral researcher to work on an EPSRC-funded project combining experimental optics, lamellar liquid crystals, and lubrication. The successful candidate will build and test self-assembled and Langmuir-Blodgett coatings to study their behavior in tribological contacts.",
   "requirements": [
-   "PhD or equivalent",
-   "Experience depositing and characterising thin films"
+   "Hold a PhD or equivalent in a relevant subject",
+   "Demonstrable experience in depositing and characterizing thin films",
+   "Strong practical laboratory skills for independent experimental research"
   ],
   "official_url": "https://jobs.soton.ac.uk/Vacancy.aspx?ref=3561926DA-R",
   "source_url": "https://jobs.soton.ac.uk/RSS/rss.aspx?cat=282",
@@ -6358,7 +6668,48 @@
   "link_ok": true,
   "enriched": true,
   "id": "research-fellow-in-organic-thin-films-3561926da-r-university-of-southa",
-  "write_tries": 1
+  "write_tries": 1,
+  "full": {
+   "about": "The Energy Technology Group at the Highfield Campus of the University of Southampton is offering a temporary research position. This EPSRC-supported study brings together experimental physics, chemistry, and mechanical engineering. The goal is to use an advanced optical microscopy method to build a unique experimental apparatus that examines lamellar liquid crystal lubricants directly inside tribological contacts.\n\nYour primary tasks involve creating custom self-assembled and Langmuir-Blodgett layers on glass discs, checking the structural and optical traits of these layers, and running experiments with a brand-new optical tribology setup and special rheometers. You will test how various nanostructured coatings perform under different conditions and link the nanostructure of the layers to their optical behavior.",
+   "duties": [
+    "Build custom self-assembled and Langmuir-Blodgett coatings on glass discs",
+    "Analyze the structural and optical qualities of the created films",
+    "Perform experiments with a new optical tribology device and specific rheometers",
+    "Assess how different nanostructured layers perform in various environments",
+    "Connect the nanostructure of the coatings to their optical responses",
+    "Carry out independent, top-tier experimental research",
+    "Help mentor and guide Master's and PhD students"
+   ],
+   "team": "You will collaborate with other postdoctoral scholars, senior faculty members at the University of Southampton, and industrial partners located in London and Tokyo who handle theory and project management. You will be part of the Energy Technology Group within Mechanical Engineering, giving you access to interdisciplinary networks and a dynamic working atmosphere.",
+   "offer": [
+    "Salary between £37,369 and £38,448 per year",
+    "Full-time fixed-term contract lasting six months",
+    "Start date is 1 February 2027",
+    "Participation in a collaborative research project with international industrial partners"
+   ],
+   "essential": [
+    "A PhD or equivalent professional qualification in a related field",
+    "Proven background in thin film deposition and characterization",
+    "Excellent practical laboratory abilities"
+   ],
+   "desirable": [
+    "Background in soft matter and liquid crystal systems",
+    "Familiarity with organic and self-assembled molecular layers",
+    "Experience using Langmuir-Blodgett deposition methods",
+    "Knowledge of optical microscopy and surface analysis",
+    "Familiarity with lubricants and tribology systems"
+   ],
+   "how_to_apply": [
+    "Submit your application through the official University of Southampton job portal by the closing date of 14 December 2026."
+   ],
+   "contact": "For more details, reach out to Dr Monica Ratoi via email at m.ratoi@soton.ac.uk.",
+   "notes": [
+    "The official university recruitment page is the final authority for all application details.",
+    "Check the official portal for any specific eligibility or language requirements not explicitly detailed in the summary.",
+    "Visa rules for international applicants should be verified independently through official government channels."
+   ]
+  },
+  "written_by": "gemini:gemini-flash-lite-latest"
  },
  {
   "title": "Postdoc in microbiology of methane-eating bacteria in Arctic soils",
@@ -7144,7 +7495,7 @@
   "link_ok": true,
   "needs_summary": true,
   "id": "research-fellow-in-quantum-criticality-and-conformal-field-theory-epsp",
-  "write_tries": 2
+  "write_tries": 3
  },
  {
   "title": "Research Fellow in Topological Quantum Matter",
@@ -7757,5 +8108,696 @@
    ]
   },
   "written_by": "gemini:gemini-flash-latest"
+ },
+ {
+  "title": "Postdoctoral Researcher in Molecular Cancer Therapy",
+  "type": "Postdoc",
+  "institution": "Karolinska Institutet",
+  "department": "Department of Oncology-Pathology",
+  "city": "Stockholm",
+  "country": "Sweden",
+  "region": "Europe",
+  "field": "Life Sciences & Medicine",
+  "funding": "Not stated",
+  "duration": "2 years, with the possibility of extension",
+  "deadline": "2025-01-20",
+  "posted": "2026-12-07",
+  "summary": "A two-year postdoctoral position is available at the Rudd Lab, located at SciLifeLab in Stockholm, to study molecular mechanisms of anti-leukemic therapy in collaboration with the Herold lab. The project focuses on improving treatments for paediatric T-cell acute lymphoblastic leukaemia through biochemical, molecular, and cell biology approaches.",
+  "requirements": [
+   "PhD degree or foreign equivalent, preferably completed within the last three years",
+   "Strong background in biochemical, molecular, and cell biology methods",
+   "Experience in bioinformatics and a first-author publication or preprint",
+   "Fluency in written and spoken English with good teamwork and communication skills"
+  ],
+  "official_url": "https://ki.varbi.com/en/what:job/jobID:999076/",
+  "source_url": "https://ki.varbi.com/what:rssfeed/",
+  "verified_on": "2026-12-08",
+  "auto": true,
+  "expires": "2027-01-21",
+  "added_on": "2026-12-08",
+  "id": "postdoctoral-researcher-in-molecular-cancer-therapy-ki-varbi",
+  "link_ok": true,
+  "full": {
+   "about": "The Rudd Lab is inviting researchers to join a collaborative translational project alongside the Herold lab, situated at SciLifeLab in Stockholm under the Department of Oncology-Pathology. The primary objective is to investigate antimetabolite cancer therapies, which are standard treatments for leukaemias but often vary in success due to poorly understood molecular processes. By uncovering how these drugs work and why they sometimes fail, the team hopes to design better treatment strategies for paediatric T-cell acute lymphoblastic leukaemia. This role is part of the KI-SciLifeLab Clinical Translational Postdoc Program, designed to connect SciLifeLab science with clinical research at Karolinska Institutet, allowing the chosen candidate to join a supported peer network.",
+   "duties": [
+    "Conduct biochemical, molecular, and cell biology experiments",
+    "Collaborate closely with clinical partners in the Herold lab within the Department of Women's and Children's Health",
+    "Apply bioinformatics skills to analyze research data",
+    "Work towards the translational goals of improving cancer therapies"
+   ],
+   "team": "You will work in a creative and inspiring environment at Karolinska Institutet, one of the world's leading medical universities. The setting encourages cross-disciplinary collaborations, bringing together experts from diverse medical specialisms and healthcare providers to advance global health research.",
+   "offer": [
+    "Individual and differentiated salary set according to collective agreements RALS and RALS-T",
+    "A two-year contract with a possibility of extension",
+    "State university benefits through collective agreements",
+    "Access to a vibrant network through the KI-SciLifeLab Clinical Translational Postdoc Program"
+   ],
+   "essential": [
+    "A PhD or an equivalent foreign degree, required by the time of the employment decision",
+    "A keen interest in translational cancer research",
+    "Familiarity with standard molecular, biochemical, and cell biology techniques",
+    "At least one first-author publication or preprint",
+    "Proficiency in English with effective communication skills",
+    "Ability to collaborate well within a team",
+    "Experience in bioinformatics"
+   ],
+   "desirable": [
+    "Background in leukaemia biology or therapy",
+    "Experience studying genome stability, nucleotide metabolism, or molecular pharmacology",
+    "Prior work with preclinical cancer models and patient-derived materials"
+   ],
+   "how_to_apply": [
+    "Prepare your PhD certificate in English or Swedish",
+    "Write a complete resume containing your thesis defense date, thesis title, past and present academic positions and titles, academic distinctions, and committee work",
+    "Compile a full list of your publications",
+    "Draft a summary of your current research in no more than one page",
+    "Submit all application materials through the Varbi recruitment system by January 20th"
+   ],
+   "contact": "Please consult the official job advertisement page for specific contact details or inquiries regarding the application process.",
+   "notes": [
+    "Applicants must hold a PhD or equivalent degree by the time of the employment decision, with graduation within the past three years considered an advantage unless special circumstances apply.",
+    "Fluency in English is mandatory.",
+    "Application documents must be provided in either English or Swedish.",
+    "Always check the official institution website for the final word on guidelines and eligibility."
+   ]
+  },
+  "enriched": true,
+  "written_by": "gemini:gemini-flash-lite-latest"
+ },
+ {
+  "title": "Postdoctoral Fellowship in Molecular Imaging and ChAT Tracer Development for Neurodegenerative Diseases",
+  "type": "Postdoc",
+  "institution": "Karolinska Institutet",
+  "department": "Cholinergic Pathobiology PET-Imaging, Darreh Shori Group",
+  "city": "Stockholm",
+  "country": "Sweden",
+  "region": "Europe",
+  "field": "Life Sciences & Medicine",
+  "funding": "Tax-free scholarship, set for 12 months at a time and paid every 6 months",
+  "duration": "Initial one-year term with a possible one-year extension, for a maximum of two years",
+  "deadline": "Rolling",
+  "posted": "2026-12-04",
+  "summary": "A two-year postdoctoral scholarship is available at Karolinska Institutet focusing on PET tracer development and molecular imaging for Alzheimer's disease and ALS. The successful candidate will work within Associate Professor Taher Darreh-Shori's research group on cholinergic pathway technologies and neurodegenerative disorders.",
+  "requirements": [
+   "PhD in neuroscience, neuropharmacology, neurodegenerative diseases, or a related field",
+   "Strong background in biochemistry and experimental neuroscience",
+   "Hands-on experience with animal models and postmortem tissue handling",
+   "Excellence in written and spoken English for reporting and presentations"
+  ],
+  "official_url": "https://ki.varbi.com/en/what:job/jobID:994437/",
+  "source_url": "https://ki.varbi.com/what:rssfeed/",
+  "verified_on": "2026-12-08",
+  "auto": true,
+  "expires": "2027-01-18",
+  "added_on": "2026-12-08",
+  "id": "postdoctoral-scholarship-in-chat-pet-tracer-development-and-molecular",
+  "link_ok": true,
+  "full": {
+   "about": "The Darreh-Shori Group at Karolinska Institutet specializes in neuropharmacology, drug development, and biomarkers for neurodegenerative conditions, focusing particularly on cholinergic systems. Current research centers on choline acetyltransferase (ChAT) and involves two platforms: creating PET imaging tracers using small-molecule ChAT ligands, and developing Cholinergic Activity-Potentiating Particles (CAPs) which are bioengineered nanoparticles designed to boost acetylcholine production. These technologies aim to improve diagnosis and treatment for conditions like Alzheimer's disease and amyotrophic lateral sclerosis (ALS).",
+   "duties": [
+    "Plan and execute independent research activities to meet project deadlines",
+    "Handle, process, and characterize frozen biological materials and postmortem tissues",
+    "Perform cryosectioning, whole-body cryosectioning, and quantitative autoradiography",
+    "Conduct radioligand binding assays, ex vivo biodistribution studies, and immunohistochemistry",
+    "Analyze experimental data, interpret scientific findings, and prepare research manuscripts",
+    "Present research outcomes at national and international scientific meetings"
+   ],
+   "team": "You will join a multidisciplinary and international team led by Associate Professor Taher Darreh-Shori. The group operates within a leading medical university environment known for fostering cross-disciplinary medical innovations and close ties to healthcare providers.",
+   "offer": [
+    "Tax-free scholarship funding paid in six-month installments",
+    "One-year initial appointment with potential extension for a second year based on progress",
+    "Access to modern on-site gym facilities with professional staff",
+    "Placement at the Campus Flemingsberg location"
+   ],
+   "essential": [
+    "Doctoral degree in a relevant discipline, or completion of all degree requirements prior to the start date",
+    "Practical experience in tissue handling and characterization of frozen biological samples",
+    "Ability to work independently and collaboratively within a diverse team",
+    "Strong organizational skills with careful attention to detail"
+   ],
+   "desirable": [
+    "Experience researching Alzheimer's disease, ALS, or related neurodegenerative disorders",
+    "Documented expertise in cryosectioning large frozen specimens and whole-body samples for autoradiography",
+    "Familiarity with quantitative whole-body autoradiography and radioligand binding assays",
+    "Background in ex vivo biodistribution studies and tissue immunohistochemical methods"
+   ],
+   "how_to_apply": [
+    "Prepare a complete curriculum vitae in English or Swedish detailing your thesis defence date, thesis title, past and present academic positions, titles, distinctions, and committee work",
+    "Compile a full publication list",
+    "Write a summary of your current work of no more than one page",
+    "Submit all required application materials through the online portal by the specified closing procedure"
+   ],
+   "contact": "For questions or further information regarding the position, please reach out to the contacts designated within the official Karolinska Institutet advertisement.",
+   "notes": [
+    "The scholarship is specifically for international researchers coming to Sweden exclusively for this postdoctoral training.",
+    "Individuals who live in Sweden or completed all or part of their academic education at Karolinska Institutet or another Swedish university are ineligible.",
+    "Applicants who have not yet finished their PhD may apply provided they complete all degree requirements before starting the fellowship.",
+    "Consult the official Karolinska Institutet application page for definitive instructions and up-to-date guidelines."
+   ]
+  },
+  "enriched": true,
+  "written_by": "gemini:gemini-flash-lite-latest"
+ },
+ {
+  "title": "Postdoctoral Researcher in Infection Immunology and Next-Generation Diagnostics",
+  "type": "Postdoc",
+  "institution": "Karolinska Institutet",
+  "department": "Department of Medicine, Solna, Division of Infectious Diseases",
+  "city": "Solna",
+  "country": "Sweden",
+  "region": "Europe",
+  "field": "Life Sciences & Medicine",
+  "funding": "Not stated",
+  "duration": "Not stated",
+  "deadline": "Rolling",
+  "posted": "2026-11-27",
+  "summary": "Karolinska Institutet is seeking a postdoctoral researcher to study mosquito-borne viruses and develop improved diagnostic tests using multiplex immunoassays. The successful candidate will analyze immune memory, work with unique patient samples, and collaborate closely with clinical and international partners.",
+  "requirements": [
+   "PhD in immunology, infection biology, microbiology, or a related field",
+   "Hands-on experience with multiplex immunoassays such as bead- or array-based serology",
+   "Very good written and spoken English",
+   "Good organizational, careful, and solution-oriented working style"
+  ],
+  "official_url": "https://ki.varbi.com/en/what:job/jobID:995327/",
+  "source_url": "https://ki.varbi.com/what:rssfeed/",
+  "verified_on": "2026-12-08",
+  "auto": true,
+  "expires": "2027-01-11",
+  "added_on": "2026-12-08",
+  "id": "postdoctoral-researcher-in-infection-immunology-and-next-generation-di",
+  "link_ok": true,
+  "full": {
+   "about": "This position offers a central role in a translational research project bridging immunology, seroepidemiology, and diagnostic development for mosquito-transmitted viruses like dengue and Zika. Due to cross-reactive antibodies, standard tests struggle to identify specific infections. You will investigate how virus-specific and cross-reactive immune memory, including antibodies and memory B cells, develops and persists after infection and vaccination. Using this mechanistic insight, you will help create novel diagnostic tools.\n\nYou will operate within the Global infections research group, led by Professor Anna Färnert, with the project directed by principal investigator Victor Yman. Your daily work takes place at BioClinicum on the Karolinska University Hospital campus in Solna, embedded in an interdisciplinary environment with strong links to clinics and national and international partners.",
+   "duties": [
+    "Plan and perform bead-based multiplex serological assays, covering antigen coupling, optimization, and quality control",
+    "Develop and validate novel assays and antigen panels",
+    "Contribute to recombinant protein production and memory B-cell characterization with protein engineering and B-cell immunology collaborators",
+    "Process, analyze, and visualize data alongside the project leader",
+    "Write scientific papers, present findings at conferences, and help supervise students",
+    "Participate in other vector-borne infection projects within the group if needed"
+   ],
+   "team": "You will join the Global infections research group at the Department of Medicine, Solna, situated at BioClinicum on the Karolinska University Hospital campus. The team investigates global infections like malaria and tropical diseases through methods ranging from experiments to clinical trials. You will work alongside researchers specializing in multiplex serology, immunology, and quantitative modelling.",
+   "offer": [
+    "Individual and differentiated salary setting based on collective agreements RALS and RALS-T",
+    "Employment at a leading state medical university in Sweden with collective agreement benefits",
+    "Access to state-of-the-art infrastructure and a creative, collaborative research environment"
+   ],
+   "essential": [
+    "PhD or foreign equivalent in immunology, infection biology, microbiology, or a related field",
+    "Documented practical experience in setting up and optimizing multiplex immunoassays",
+    "Very good written and spoken English proficiency"
+   ],
+   "desirable": [
+    "Research background in the immunology of flaviviruses or other arboviruses",
+    "Experience in recombinant protein production and purification",
+    "Familiarity with monoclonal antibody isolation and cloning",
+    "Knowledge of ELISpot or FluoroSpot assays",
+    "Skills in flow cytometry and cell sorting",
+    "Data analysis and visualization capabilities in R or similar programming languages",
+    "Completion of your doctoral degree within the past three years"
+   ],
+   "how_to_apply": [
+    "Submit your application through the Varbi recruitment system",
+    "Include a PhD certificate",
+    "Include a complete resume containing thesis defense date, thesis title, past academic positions, academic titles, current position, distinctions, and committee work",
+    "Include a complete publication list",
+    "Include a summary of current work of maximum one page",
+    "Ensure all documents are written in English or Swedish"
+   ],
+   "contact": "For further information regarding the application process or scientific details, please consult the official Karolinska Institutet recruitment advertisement and contact channels listed on the Varbi system.",
+   "notes": [
+    "A PhD degree is mandatory and must be fulfilled at the latest by the employment decision time",
+    "Having completed your PhD within the last three years is treated as an advantage, though earlier degrees may be accepted for special reasons",
+    "Very good written and spoken English is required",
+    "The official Karolinska Institutet job page is the final word on all application requirements and rules"
+   ]
+  },
+  "enriched": true,
+  "written_by": "gemini:gemini-flash-lite-latest"
+ },
+ {
+  "title": "Postdoctoral Researcher in Metabolism, Aging and Stem Cell Biology",
+  "type": "Postdoc",
+  "institution": "Karolinska Institutet",
+  "department": "",
+  "city": "Huddinge",
+  "country": "Sweden",
+  "region": "Europe",
+  "field": "Life Sciences & Medicine",
+  "funding": "Not stated",
+  "duration": "2 years with a possible extension for up to 2 additional years",
+  "deadline": "2026-12-18",
+  "posted": "2026-11-26",
+  "summary": "A two-year postdoctoral position is available at Karolinska Institutet to study how metabolism influences stem cell aging and tissue regeneration. Funded by NovoNordisk and the Swedish Research Council, the successful candidate will use mouse models and multi-omics approaches to find ways to extend healthspan.",
+  "requirements": [
+   "PhD in hematology, stem cell biology, aging, or a related field",
+   "Laboratory Animal Science certification and strong expertise in working with mice",
+   "At least one first-author publication in a recognized peer-reviewed journal",
+   "Excellent English communication skills and strong data analysis abilities"
+  ],
+  "official_url": "https://ki.varbi.com/en/what:job/jobID:994310/",
+  "source_url": "https://ki.varbi.com/what:rssfeed/",
+  "verified_on": "2026-12-08",
+  "auto": true,
+  "expires": "2027-01-10",
+  "added_on": "2026-12-08",
+  "id": "postdoctoral-researcher-are-you-interested-in-discovering-how-metaboli",
+  "link_ok": true,
+  "full": {
+   "about": "Aging often brings a decline in tissue regeneration due to the loss of stem cell function, which contributes significantly to age-related health issues and rising healthcare costs. This project is supported by NovoNordisk and the Swedish Research Council Starting Grant, focusing on how rejuvenating the blood system affects systemic metabolic functions. The ultimate goal is to restore cellular functions metabolically to help extend the healthy years of life.\n\nThe research group is situated within the modern NEO research hub at Karolinska Institutet in Huddinge. Researchers operate in an open, welcoming, international, and interdisciplinary setting that encourages collaboration across multiple teams and access to advanced core facilities for microscopy, sequencing, cell sorting, and clinical samples.",
+   "duties": [
+    "Utilize mouse hematopoietic stem cells to uncover metabolic factors driving aging",
+    "Perform flow cytometry, RNA and DNA sequencing, proteomics, and metabolomics",
+    "Conduct immunofluorescence microscopy and hematopoietic stem cell transplantation",
+    "Execute multi-organ assays and independently drive forward cutting-edge scientific projects"
+   ],
+   "team": "You will join the research laboratory led by Assistant Professor Dr. Jette Lengefeld. The team works within a broader network of researchers at Karolinska Institutet, sharing knowledge and methods to push the boundaries of global medical research.",
+   "offer": [
+    "Individual and differentiated salary setting based on collective agreements RALS and RALS-T",
+    "A two-year initial appointment with a potential extension of up to two more years",
+    "Start date is not explicitly specified in the text",
+    "State university benefits through Swedish collective agreements"
+   ],
+   "essential": [
+    "PhD or an equivalent foreign degree, ideally completed within the last three years (earlier completion accepted for special reasons)",
+    "Laboratory Animal Science certification and hands-on experience with mice",
+    "At least one first-author publication in a peer-reviewed journal",
+    "Strong motivation, collaborative mindset, and logical thinking in biological terms",
+    "Proficiency in English communication and familiarity with data analysis tools"
+   ],
+   "desirable": [
+    "Practical experience with advanced flow cytometry",
+    "Previous research background in experimental hematology and stem cell biology"
+   ],
+   "how_to_apply": [
+    "Prepare a complete curriculum vitae in English of maximum 1 page, including a short publication list, held positions, awards, prices, and a link to your Google Scholar profile",
+    "Submit the application through the Varbi recruitment system by December 18, 2026"
+   ],
+   "contact": "Please refer to the official lab webpage or recruitment portal for inquiries regarding the position.",
+   "notes": [
+    "Applicants must hold a PhD or equivalent degree by the time of the employment decision.",
+    "Completing your doctorate within the past three years is viewed as an advantage.",
+    "The official recruitment page and system should be consulted for final instructions and updates.",
+    "Visa and work permit regulations are determined by Swedish authorities and the institution's HR guidelines."
+   ]
+  },
+  "enriched": true,
+  "written_by": "gemini:gemini-flash-lite-latest"
+ },
+ {
+  "title": "Postdoctoral Fellowship in Thymic Regeneration and Anti-Cancer Immunity",
+  "type": "Postdoc",
+  "institution": "Karolinska Institutet",
+  "department": "Department of Laboratory Medicine",
+  "city": "Huddinge",
+  "country": "Sweden",
+  "region": "Europe",
+  "field": "Life Sciences & Medicine",
+  "funding": "Tax-free scholarship amount set for twelve months at a time",
+  "duration": "Maximum of two years within a four-year period after earning the doctoral degree",
+  "deadline": "Rolling",
+  "posted": "2026-11-18",
+  "summary": "An ambitious postdoctoral researcher is sought to join the Lemarquis group at Karolinska Institutet to study thymic function and immune reconstitution. The project focuses on translational mechanisms to restore T-cell immunity following cancer treatments, utilizing animal models, human tissues, and advanced single-cell technologies.",
+  "requirements": [
+   "Hold a PhD obtained within one year of the application deadline in tumor immunology, molecular biology, cellular biology, or a closely related field",
+   "Experience working with murine models and flow cytometry",
+   "Strong communication skills and ability to collaborate in a multidisciplinary team",
+   "Ability to drive research projects and mentor junior team members"
+  ],
+  "official_url": "https://ki.varbi.com/en/what:job/jobID:992109/",
+  "source_url": "https://ki.varbi.com/what:rssfeed/",
+  "verified_on": "2026-12-08",
+  "auto": true,
+  "expires": "2027-01-02",
+  "added_on": "2026-12-08",
+  "id": "postdoctoral-studies-in-thymic-regeneration-and-anti-cancer-immunity-s",
+  "link_ok": true,
+  "full": {
+   "about": "The Lemarquis group at Karolinska Institutet is offering a postdoctoral position focused on translational research and interventions that rebuild T-cell immunity after aging, transplantation, and cancer therapy. The team investigates thymic regeneration, immune reconstitution, and regenerative pathways that bring back naïve T-cell production in humans. Work in the laboratory combines lineage-tracing preclinical models, advanced cellular immunology, spatial transcriptomics, and single-cell multi-omics to discover new therapeutic strategies. Projects involve close cooperation with clinical cohorts and human tissue samples, linking mechanistic findings directly to translational biomarkers and therapy creation.\n\nThe successful candidate will take a primary role in active projects exploring innovative methods to boost thymic activity in clinically important scenarios like chemotherapy, allogeneic hematopoietic cell transplantation, and cancer treatments. Responsibilities include managing human and mouse models, handling immune monitoring samples, engineering cells for transdifferentiation, and conducting detailed phenotyping with high-parameter flow cytometry. Depending on what the project demands, the fellow will also create and evaluate bulk and single-cell transcriptomic and epigenetic datasets, combine multi-modal data, perform laboratory assays, and run targeted experiments to test gene function.",
+   "duties": [
+    "Take a leading role in projects examining ways to enhance thymic function for clinical applications",
+    "Handle human and murine models as well as immune monitoring materials",
+    "Engineer cells for transdifferentiation and conduct high-parameter flow cytometry",
+    "Generate, analyze, and integrate single-cell transcriptomic and epigenetic datasets",
+    "Perform in vitro assays and targeted loss- or gain-of-function experiments",
+    "Contribute to scientific manuscripts, give presentations, and mentor students and junior researchers"
+   ],
+   "team": "The position is based in the Lemarquis group within the Department of Laboratory Medicine on the Flemingsberg campus. The team works within a translational immunology environment, maintaining close links with clinical partners and core facilities specializing in advanced cytometry and sequencing profiling.",
+   "offer": [
+    "A tax-free scholarship stipend paid out every six months, awarded for twelve months at a time",
+    "A dynamic and inspiring workplace at a world-leading medical university",
+    "Opportunities for cross-disciplinary collaboration and knowledge exchange across diverse medical fields",
+    "Free access to modern on-site gym facilities with trained staff"
+   ],
+   "essential": [
+    "Doctoral degree obtained within the last year in tumor immunology, molecular/cellular biology, or a related subject",
+    "Background in handling murine models and flow cytometry",
+    "Interest in translational immunology and pursuing an academic career"
+   ],
+   "desirable": [
+    "Experience with cellular engineering or extracellular vesicle engineering",
+    "Specialized skills applicable to cancer immunotherapy"
+   ],
+   "how_to_apply": [
+    "Prepare a complete curriculum vitae including thesis defense date, thesis title, past academic roles, current position, academic honors, and committee service",
+    "Compile a full list of publications",
+    "Write a summary of current research work restricted to a maximum of one page",
+    "Draft a motivation letter",
+    "Submit all application documents in English or Swedish via the Varbi recruitment portal before the deadline"
+   ],
+   "contact": "Refer to the official job posting and Karolinska Institutet contact channels for inquiries regarding the application process.",
+   "notes": [
+    "This position is funded as a postdoctoral scholarship intended for international researchers coming to Sweden specifically for postdoctoral training",
+    "Individuals who live in Sweden or have completed all or part of their academic education at a Swedish educational institution are generally ineligible for this scholarship type",
+    "Applicants who have not yet finished their doctorate may apply if all degree requirements are met prior to the planned start date",
+    "Always consult the official Karolinska Institutet job advertisement for final details and official application instructions"
+   ]
+  },
+  "enriched": true,
+  "written_by": "gemini:gemini-flash-lite-latest"
+ },
+ {
+  "title": "Postdoctoral Research Fellowships in Vascular Biology",
+  "type": "Postdoc",
+  "institution": "Karolinska Institutet",
+  "department": "Department of Medical Biochemistry and Biophysics, Division of Vascular Biology",
+  "city": "Stockholm Solna",
+  "country": "Sweden",
+  "region": "Europe",
+  "field": "Life Sciences & Medicine",
+  "funding": "Scholarship fellowship (Not stated in exact figures)",
+  "duration": "Maximum of two years within a four-year period following doctoral degree",
+  "deadline": "2024-09-02",
+  "posted": "2026-11-17",
+  "summary": "Karolinska Institutet is inviting applications for two postdoctoral scholarship fellowships in vascular biology within the Jakobsson lab. Successful candidates will focus either on vascular malformations and heart failure or on intravital imaging of lymphatic malformations and cancer transformation.",
+  "requirements": [
+   "Doctorate in molecular, cell, developmental, cardiovascular, cancer biology or a related area",
+   "Doctor degree obtained within the last two years outside of Sweden",
+   "Living outside Sweden and intending to stay temporarily for postdoctoral training",
+   "Strong English communication skills, both written and spoken"
+  ],
+  "official_url": "https://ki.varbi.com/en/what:job/jobID:991921/",
+  "source_url": "https://ki.varbi.com/what:rssfeed/",
+  "verified_on": "2026-12-08",
+  "auto": true,
+  "expires": "2027-01-01",
+  "added_on": "2026-12-08",
+  "id": "postdoctoral-studies-in-vascular-biology-vascular-malformations-heart",
+  "link_ok": true,
+  "full": {
+   "about": "The Jakobsson lab investigates how blood and lymphatic vessels form and function during development and disease, with an emphasis on vascular malformations and cancer development. The ultimate goal is to generate foundational biological knowledge that leads to novel treatments. Researchers make extensive use of mouse disease models involving inducible genetic or pharmacological techniques, advanced microscopy such as intravital two-photon and light-sheet imaging, and single-cell RNA sequencing. The group operates within a highly collaborative setting that connects basic science with clinical practice.\n\nTwo separate fellowships are available. Fellowship One, backed by the Swedish Heart-Lung Foundation, explores how arteriovenous malformations develop in hereditary haemorrhagic telangiectasia, how they cause high-output heart failure, and whether this condition is reversible. Fellowship Two, supported by the Swedish Cancer Society, investigates the transition of vascular malformations into angiosarcoma-like states triggered by oncogenes, utilizing specialized mouse models and intravital two-photon imaging.",
+   "duties": [
+    "Drive an externally funded research project independently yet collaboratively",
+    "Apply inducible, endothelial cell-specific mouse models",
+    "Perform advanced microscopy, single-cell RNA sequencing, and tissue analyses",
+    "Work closely with another postdoctoral researcher sharing similar methodologies"
+   ],
+   "team": "You will join the research group led by Dr. Lars Jakobsson, situated inside the modern Biomedicum facility at the university's Solna campus. The team benefits from international networks, cutting-edge core facilities for drug screening, proteomics, spatial transcriptomics, and strong ties to clinical healthcare providers.",
+   "offer": [
+    "Tax-free scholarship fellowship funding",
+    "Maximum duration of two years",
+    "Start date to be arranged",
+    "Access to modern on-site gym facilities with professional staff"
+   ],
+   "essential": [
+    "PhD or equivalent foreign degree obtained recently or near completion",
+    "Meets official rules for foreign researcher scholarships in Sweden",
+    "Fluency in English communication",
+    "Strong track record of scientific publications"
+   ],
+   "desirable": [
+    "Prior background in vascular biology",
+    "Hands-on expertise in confocal microscopy and image analysis",
+    "Experience in in vivo experiments, tissue culture, and cell signalling",
+    "Bioinformatics skills, particularly single-cell RNA sequencing data analysis",
+    "For Fellowship 1: cardiovascular phenotyping and echocardiography",
+    "For Fellowship 2: intravital microscopy and two-photon imaging experience"
+   ],
+   "how_to_apply": [
+    "Visit the official Karolinska Institutet recruitment portal using the provided link",
+    "Prepare and submit all requested application documents before the deadline of September 2, 2024"
+   ],
+   "contact": "Refer to the official Karolinska Institutet job portal or lab website for any inquiries regarding the application process.",
+   "notes": [
+    "Applicants must be foreign researchers currently living outside Sweden who have not previously lived in Sweden or completed academic education at Karolinska Institutet or other Swedish universities.",
+    "Scholarships are intended to promote international mobility and research training within four years of doctoral graduation.",
+    "Candidates who have not yet finished their doctorate may apply if all degree requirements are met prior to the start date.",
+    "The official university webpage serves as the final authority on all requirements and visa-related regulations."
+   ]
+  },
+  "enriched": true,
+  "written_by": "gemini:gemini-flash-lite-latest"
+ },
+ {
+  "title": "Postdoctoral Researcher and Organoid Platform Lead in Respiratory Mucosal Immunology",
+  "type": "Postdoc",
+  "institution": "Karolinska Institutet",
+  "department": "Department of Clinical Sciences, Danderyd Hospital",
+  "city": "Stockholm",
+  "country": "Sweden",
+  "region": "Europe",
+  "field": "Life Sciences & Medicine",
+  "funding": "Not stated",
+  "duration": "Not stated",
+  "deadline": "Rolling",
+  "posted": "2026-11-16",
+  "summary": "The Thålin research group at Karolinska Institutet is seeking a senior postdoctoral researcher to lead and expand their human respiratory organoid platform. The role combines hands-on laboratory work in mucosal immunology with scientific leadership, mentoring, and strategic platform development.",
+  "requirements": [
+   "PhD in a relevant academic field",
+   "Extensive background in human organoid research, preferably with respiratory models",
+   "At least two years of prior postdoctoral research experience",
+   "Proven capability to supervise junior researchers and work independently"
+  ],
+  "official_url": "https://ki.varbi.com/en/what:job/jobID:990285/",
+  "source_url": "https://ki.varbi.com/what:rssfeed/",
+  "verified_on": "2026-12-08",
+  "auto": true,
+  "expires": "2026-12-31",
+  "added_on": "2026-12-08",
+  "id": "postdoctoral-researcher-and-organoid-platform-lead-in-respiratory-muco",
+  "link_ok": true,
+  "full": {
+   "about": "The position is hosted within the Thålin research group at the Department of Clinical Sciences, Danderyd Hospital, Karolinska Institutet. The team focuses on immune protection at respiratory mucosal surfaces, examining antibody glycobiology, host-pathogen interactions, and novel preventive methods, including the ERC-funded T-MAP project. Investigators utilize adult stem cell-derived human nasal and lung organoids to create patient-specific disease models, particularly targeting chronic obstructive pulmonary disease.\n\nThe host institution is a globally recognized medical university in Sweden known for its integration of academic research and clinical healthcare providers. Researchers benefit from a collaborative international network and access to fresh human biological samples, patient cohorts, and advanced laboratory infrastructure.",
+   "duties": [
+    "Take charge of scientific and strategic development for the human respiratory organoid platform",
+    "Build and cultivate advanced air-liquid interface cultures and disease-specific model systems",
+    "Drive organoid-focused investigations across collaborative projects",
+    "Oversee, grow, and curate the respiratory organoid biobank",
+    "Mentor and guide PhD candidates and junior team members",
+    "Organize daily laboratory operations, resource allocation, and long-range experiments",
+    "Contribute actively to scientific writing, publication, and grant proposal creation"
+   ],
+   "team": "You will join the Thålin research group, an expanding and ambitious team situated at Danderyd Hospital. The group is deeply integrated into international mucosal immunology networks and works closely with clinical medicine, providing a dynamic and supportive environment for scientific innovation.",
+   "offer": [
+    "Individual and differentiated salary settings managed through collective agreements RALS and RALS-T",
+    "Employment at a leading state medical university with standard public sector employee benefits",
+    "Substantial scientific independence to shape a growing research platform",
+    "Access to cross-disciplinary expertise and modern medical research facilities at Karolinska Institutet"
+   ],
+   "essential": [
+    "Doctoral degree or an equivalent foreign qualification by the time of the employment decision",
+    "Deep expertise in human organoid technology, ideally with respiratory tissues",
+    "Minimum of two years of postdoctoral research background",
+    "Demonstrated scientific autonomy and organizational skills",
+    "Proficiency in advanced epithelial cell culture methods, microscopy, and molecular analysis"
+   ],
+   "desirable": [
+    "Holding a doctoral degree awarded within the past three years",
+    "Prior involvement in infection models, co-cultures of epithelial and immune cells, or microbial systems",
+    "Experience working with patient-derived organoids or translational medicine"
+   ],
+   "how_to_apply": [
+    "Prepare your PhD certificate",
+    "Write a comprehensive resumé detailing your thesis defense date, thesis title, previous and current positions, academic titles, distinctions, and committee service",
+    "Compile a full list of your academic publications",
+    "Draft a maximum one-page summary of your ongoing work",
+    "Submit all required documents in either English or Swedish through the Varbi online recruitment system by the stated rolling deadline"
+   ],
+   "contact": "For questions about the role or application procedure, please consult the official Karolinska Institutet job portal or reach out via the contacts listed on the Varbi recruitment page.",
+   "notes": [
+    "A PhD or equivalent foreign degree is strictly required for eligibility.",
+    "Having completed your PhD within the last three years is viewed favorably, though exceptions can be made for special reasons.",
+    "Application materials must be submitted in either English or Swedish.",
+    "Always check the official Karolinska Institutet recruitment page for any updates, final requirements, and exact instructions."
+   ]
+  },
+  "enriched": true,
+  "written_by": "gemini:gemini-flash-lite-latest"
+ },
+ {
+  "title": "Postdoctoral Researcher in mechano-immunology",
+  "type": "Postdoc",
+  "institution": "ki (Varbi)",
+  "department": "",
+  "city": "",
+  "country": "Sweden",
+  "region": "Europe",
+  "field": "Life Sciences & Medicine",
+  "funding": "See official announcement",
+  "duration": "Not stated",
+  "deadline": "Rolling",
+  "posted": "2026-11-16",
+  "summary": "A postdoctoral research role at ki (Varbi) working on \"Postdoctoral Researcher in mechano-immunology\". Funding, eligibility and how to apply are set out in the official announcement, so read it in full before applying.",
+  "requirements": [],
+  "official_url": "https://ki.varbi.com/en/what:job/jobID:991125/",
+  "source_url": "https://ki.varbi.com/what:rssfeed/",
+  "verified_on": "2026-12-08",
+  "auto": true,
+  "needs_summary": true,
+  "expires": "2026-12-31",
+  "added_on": "2026-12-08",
+  "id": "postdoctoral-researcher-in-mechano-immunology-ki-varbi",
+  "link_ok": true,
+  "write_tries": 1
+ },
+ {
+  "title": "PhD Researcher: Remote AI Training Expert",
+  "type": "PhD",
+  "institution": "Carson-Newman College",
+  "department": "",
+  "city": "",
+  "country": "United States",
+  "region": "North America",
+  "field": "Computer Science & AI",
+  "funding": "See official announcement",
+  "duration": "Not stated",
+  "deadline": "Rolling",
+  "posted": "2026-11-16",
+  "summary": "A doctoral opportunity at Carson-Newman College on the topic \"PhD Researcher: Remote AI Training Expert\". Funding, eligibility and how to apply are set out in the official announcement, so read it in full before applying.",
+  "requirements": [],
+  "official_url": "https://www.cn.edu/jobs/phd-researcher-remote-ai-training-expert/",
+  "source_url": "https://cn.edu/jobs/feed",
+  "verified_on": "2026-12-08",
+  "auto": true,
+  "expires": "2026-12-31",
+  "added_on": "2026-12-08",
+  "id": "phd-researcher-remote-ai-training-expert-carson-newman-college",
+  "link_ok": true,
+  "hidden": true
+ },
+ {
+  "title": "Postdoc in Cognitive Science: Extending Human Thinking through AI Collaboration",
+  "type": "Postdoc",
+  "institution": "Lund University",
+  "department": "",
+  "city": "",
+  "country": "Sweden",
+  "region": "Europe",
+  "field": "Computer Science & AI",
+  "funding": "See official announcement",
+  "duration": "Not stated",
+  "deadline": "Rolling",
+  "posted": "2026-12-01",
+  "summary": "A postdoctoral research role at Lund University working on \"Postdoc in Cognitive Science: Extending Human Thinking through AI Collaboration\". Funding, eligibility and how to apply are set out in the official announcement, so read it in full before applying.",
+  "requirements": [],
+  "official_url": "https://lu.varbi.com/en/what:job/jobID:975211/",
+  "source_url": "https://lu.varbi.com/what:rssfeed/",
+  "verified_on": "2026-12-08",
+  "auto": true,
+  "needs_summary": true,
+  "expires": "2027-01-15",
+  "added_on": "2026-12-08",
+  "id": "postdoc-in-cognitive-science-extending-human-thinking-through-ai-colla",
+  "link_ok": true
+ },
+ {
+  "title": "Postdoc in Developmental Pragmatics (3 years)",
+  "type": "Postdoc",
+  "institution": "Lund University",
+  "department": "",
+  "city": "",
+  "country": "Sweden",
+  "region": "Europe",
+  "field": "Computer Science & AI",
+  "funding": "See official announcement",
+  "duration": "Not stated",
+  "deadline": "Rolling",
+  "posted": "2026-11-26",
+  "summary": "A postdoctoral research role at Lund University working on \"Postdoc in Developmental Pragmatics (3 years)\". Funding, eligibility and how to apply are set out in the official announcement, so read it in full before applying.",
+  "requirements": [],
+  "official_url": "https://lu.varbi.com/en/what:job/jobID:994818/",
+  "source_url": "https://lu.varbi.com/what:rssfeed/",
+  "verified_on": "2026-12-08",
+  "auto": true,
+  "needs_summary": true,
+  "expires": "2027-01-10",
+  "added_on": "2026-12-08",
+  "id": "postdoc-in-developmental-pragmatics-3-years-lund-university",
+  "link_ok": true
+ },
+ {
+  "title": "PhD position/student in Diagnostic Radiology",
+  "type": "PhD",
+  "institution": "Lund University",
+  "department": "",
+  "city": "",
+  "country": "Sweden",
+  "region": "Europe",
+  "field": "Computer Science & AI",
+  "funding": "See official announcement",
+  "duration": "Not stated",
+  "deadline": "Rolling",
+  "posted": "2026-11-19",
+  "summary": "A doctoral opportunity at Lund University on the topic \"PhD position/student in Diagnostic Radiology\". Funding, eligibility and how to apply are set out in the official announcement, so read it in full before applying.",
+  "requirements": [],
+  "official_url": "https://lu.varbi.com/en/what:job/jobID:987293/",
+  "source_url": "https://lu.varbi.com/what:rssfeed/",
+  "verified_on": "2026-12-08",
+  "auto": true,
+  "needs_summary": true,
+  "expires": "2027-01-03",
+  "added_on": "2026-12-08",
+  "id": "phd-position-student-in-diagnostic-radiology-lund-university",
+  "link_ok": true
+ },
+ {
+  "title": "Postdoc in History",
+  "type": "Postdoc",
+  "institution": "Lund University",
+  "department": "",
+  "city": "",
+  "country": "Sweden",
+  "region": "Europe",
+  "field": "Life Sciences & Medicine",
+  "funding": "See official announcement",
+  "duration": "Not stated",
+  "deadline": "Rolling",
+  "posted": "2026-11-12",
+  "summary": "A postdoctoral research role at Lund University working on \"Postdoc in History\". Funding, eligibility and how to apply are set out in the official announcement, so read it in full before applying.",
+  "requirements": [],
+  "official_url": "https://lu.varbi.com/en/what:job/jobID:986564/",
+  "source_url": "https://lu.varbi.com/what:rssfeed/",
+  "verified_on": "2026-12-08",
+  "auto": true,
+  "needs_summary": true,
+  "expires": "2026-12-27",
+  "added_on": "2026-12-08",
+  "id": "postdoc-in-history-lund-university",
+  "link_ok": true
+ },
+ {
+  "title": "Postdoc in comparative literature",
+  "type": "Postdoc",
+  "institution": "Lund University",
+  "department": "",
+  "city": "",
+  "country": "Sweden",
+  "region": "Europe",
+  "field": "Life Sciences & Medicine",
+  "funding": "See official announcement",
+  "duration": "Not stated",
+  "deadline": "Rolling",
+  "posted": "2026-10-30",
+  "summary": "A postdoctoral research role at Lund University working on \"Postdoc in comparative literature\". Funding, eligibility and how to apply are set out in the official announcement, so read it in full before applying.",
+  "requirements": [],
+  "official_url": "https://lu.varbi.com/en/what:job/jobID:976719/",
+  "source_url": "https://lu.varbi.com/what:rssfeed/",
+  "verified_on": "2026-12-08",
+  "auto": true,
+  "needs_summary": true,
+  "expires": "2026-12-14",
+  "added_on": "2026-12-08",
+  "id": "postdoc-in-comparative-literature-lund-university",
+  "link_ok": true
  }
 ]
