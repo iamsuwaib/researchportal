@@ -392,6 +392,27 @@ def jsonld(p):
     return '<script type="application/ld+json">' + json.dumps(data, ensure_ascii=False).replace("</", "<\\/") + "</script>"
 
 
+def full_sections(p):
+    """Long-form write-up (all in our own words), rendered when present."""
+    f = p.get("full")
+    if not f:
+        return ""
+    lst = lambda items: "<ul class=\"reqs\">" + "".join(f"<li>{e(i)}</li>" for i in items) + "</ul>" if items else ""
+    par = lambda t: "".join(f'<p class="prose">{e(x)}</p>' for x in t.split("\n\n") if x.strip()) if t else ""
+    parts = [
+        ("About the project", par(f.get("about"))),
+        ("What you will do", lst(f.get("duties"))),
+        ("The team and where you will work", par(f.get("team"))),
+        ("What you get", lst(f.get("offer"))),
+        ("Essential requirements", lst(f.get("essential"))),
+        ("Desirable, but not required", lst(f.get("desirable"))),
+        ("How to apply", lst(f.get("how_to_apply"))),
+        ("Questions about the position", par(f.get("contact"))),
+        ("Our notes for international applicants", lst(f.get("notes"))),
+    ]
+    return "".join(f"<h2>{h}</h2>{body}" for h, body in parts if body)
+
+
 def build_details(pos, live):
     for p in pos:
         R = "../"
@@ -426,9 +447,9 @@ def build_details(pos, live):
   </div>
   <div class="detail-body">
     <section>
-      <h2>What this position is about</h2>
+      <h2>{'In short' if p.get('full') else 'What this position is about'}</h2>
       <p class="prose">{e(p.get('summary',''))}</p>
-      {('<h2>Who should apply</h2><ul class="reqs">' + reqs + '</ul>') if reqs else ''}
+      {full_sections(p) or (('<h2>Who should apply</h2><ul class="reqs">' + reqs + '</ul>') if reqs else '')}
       <p class="check">Our summary is written in our own words to help you decide quickly. Read the full official announcement for every requirement and the exact documents to send.</p>
     </section>
     <dl class="facts">{facts_html}</dl>
