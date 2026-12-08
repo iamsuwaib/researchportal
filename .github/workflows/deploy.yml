@@ -35,15 +35,30 @@ jobs:
       - name: Import new positions from university RSS feeds (free, no AI)
         run: python import_feeds.py
 
+      - name: Discover new positions worldwide (Gemini + Google Search, verified)
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
+          CEREBRAS_API_KEY: ${{ secrets.CEREBRAS_API_KEY }}
+          MISTRAL_API_KEY: ${{ secrets.MISTRAL_API_KEY }}
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+        run: python discover.py
+
       - name: Apply plain-English write-ups
         run: python enrich.py
 
       - name: Merge new positions and check official links
         run: python update.py --check-links
 
-      - name: Write long-form explanations with Gemini (free tier, key kept in GitHub secrets)
+      - name: Write long-form explanations (free AI rotation, keys kept in GitHub secrets)
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
+          CEREBRAS_API_KEY: ${{ secrets.CEREBRAS_API_KEY }}
+          MISTRAL_API_KEY: ${{ secrets.MISTRAL_API_KEY }}
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
           GEMINI_LIMIT: ${{ github.event.inputs.gemini_limit }}
         run: python gemini_write.py
 
