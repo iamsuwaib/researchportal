@@ -107,7 +107,11 @@ def write_one(p):
 def main():
     db = json.loads(DB.read_text(encoding="utf-8"))
     todo = [p for p in db if not p.get("hidden") and not p.get("full") and p.get("write_tries", 0) < 3]
-    todo.sort(key=lambda p: (not p.get("needs_summary"), p.get("deadline") or ""))  # hidden ones first
+    # fair sharing: alternate between new (hidden) positions and existing short listings, soonest deadline first
+    by_dl = lambda p: p.get("deadline") or ""
+    new = sorted([p for p in todo if p.get("needs_summary")], key=by_dl)
+    old = sorted([p for p in todo if not p.get("needs_summary")], key=by_dl)
+    todo = [x for pair in __import__("itertools").zip_longest(old, new) for x in pair if x]
     done = failed = 0
     for p in todo[:PER_NIGHT]:
         o, who, ad = write_one(p)

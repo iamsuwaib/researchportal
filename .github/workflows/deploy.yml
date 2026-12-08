@@ -4,7 +4,8 @@ on:
   push:
     branches: [main]
   schedule:
-    - cron: "17 3 * * *"
+    - cron: "17 3 * * *"   # 4:17 am Berlin
+    - cron: "17 15 * * *"  # 4:17 pm Berlin: second writing round
   workflow_dispatch:
     inputs:
       gemini_limit:
