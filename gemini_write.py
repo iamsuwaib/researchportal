@@ -84,7 +84,7 @@ def write_one(p):
     ad = cp.read_text(encoding="utf-8") if cp.exists() else fetch_text(url)
     fmt = dict(fields=" | ".join(FIELDS), title=p["title"], institution=p.get("institution", ""), url=url)
     if len(ad) >= 600:
-        text, who = llm.write(PROMPT.format(source="Ad text:\n" + ad[:7000], **fmt))
+        text, who = llm.write(PROMPT.format(source="Ad text:\n" + ad[:7000], **fmt), attempt=p.get("write_tries", 0))
     else:  # page needs a real browser: let Gemini read the link itself
         try:
             text, who = llm.gemini(PROMPT.format(source="Read the ad at the official link above.", **fmt),

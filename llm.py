@@ -106,9 +106,11 @@ def gemini(prompt, tools=None, json_mode=False):
     raise Busy("gemini failed")
 
 
-def write(prompt):
-    """Return (text, provider) from the first free provider that answers."""
-    for name in WRITE_ORDER:
+def write(prompt, attempt=0):
+    """Return (text, provider) from the first free provider that answers.
+    A retry (attempt > 0) starts with a different provider than last time."""
+    k = attempt % len(WRITE_ORDER)
+    for name in WRITE_ORDER[k:] + WRITE_ORDER[:k]:
         if name in exhausted:
             continue
         try:
