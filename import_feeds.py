@@ -20,7 +20,7 @@ ROLLING_MAX_AGE = 45       # feeds without deadlines: keep items this many days 
 
 PHD = re.compile(r"\b(phd|ph\.d|doctoral|studentship|doctorate|predoc|pre-doc|dphil|mphil/phd)\b", re.I)
 POSTDOC = re.compile(r"\b(post[- ]?doc\w*|post[- ]doctoral|postdoctoral|research (fellow|associate)|research scientist)\b", re.I)
-SKIP = re.compile(r"\b(self-funded|self funded|technician|administrator|lecturer|professor|manager|assistant(?! professor)|officer)\b", re.I)
+SKIP = re.compile(r"\b(staff only|internal applicants|self-funded|self funded|technician|administrator|lecturer|professor|manager|assistant(?! professor)|officer)\b", re.I)
 
 FIELD_WORDS = [
     ("Computer Science & AI", r"\b(ai|artificial intelligence|machine learning|deep learning|computer|computing|software|data science|robot|algorithm|cyber)"),
@@ -84,7 +84,7 @@ def summary_for(kind, title, feed):
 
 
 def parse_feed(xml_text, feed):
-    root = ET.fromstring(xml_text.encode("utf-8") if isinstance(xml_text, str) else xml_text)
+    root = ET.fromstring(xml_text.encode("utf-8") if isinstance(xml_text, str) else xml_text)  # bytes keep their declared encoding
     items = root.findall(".//item") or root.findall(".//{http://www.w3.org/2005/Atom}entry")
     out = []
     for it in items:
@@ -147,7 +147,7 @@ def main():
             try:
                 req = urllib.request.Request(f["url"], headers={"User-Agent": "Mozilla/5.0 ResearchScholarships feed reader"})
                 with urllib.request.urlopen(req, timeout=30) as r:
-                    raw = r.read().decode(r.headers.get_content_charset() or "utf-8", "replace")
+                    raw = r.read()  # bytes: let the XML parser use the feed's own encoding
                 items = parse_feed(raw, f)
                 print(f"{f['institution']}: {len(items)} usable items")
                 found += items
