@@ -157,17 +157,15 @@ def main():
             except Exception as exc:
                 return f, [], exc
 
+        health_file = ROOT / "data" / "feed_health.json"  # own file, so the feed finder never clashes with it
+        health = json.loads(health_file.read_text()) if health_file.exists() else {}
+        active = [f for f in feeds if f.get("enabled", True) and health.get(f["url"], 0) < 7]  # 7 failures: skip
         with ThreadPoolExecutor(max_workers=24) as pool:
-            for f, items, exc in pool.map(fetch, [f for f in feeds if f.get("enabled", True)]):
-                if exc:
-                    f["fails"] = f.get("fails", 0) + 1
-                    if f["fails"] >= 7:
-                        f["enabled"] = False  # feed gone for a week: stop asking
-                    continue
-                f["fails"] = 0
+            for f, items, exc in pool.map(fetch, active):
+                health[f["url"]] = health.get(f["url"], 0) + 1 if exc else 0
                 found += items
-        print(f"Read {sum(1 for f in feeds if f.get('enabled', True))} feeds, {len(found)} research items")
-        (ROOT / "feeds.json").write_text(json.dumps(feeds, ensure_ascii=False, indent=1), encoding="utf-8")
+        print(f"Read {len(active)} feeds, {len(found)} research items")
+        health_file.write_text(json.dumps(health, indent=0), encoding="utf-8")
     if found:
         out = ROOT / "raw" / f"feeds-{TODAY.isoformat()}.json"
         out.parent.mkdir(exist_ok=True)
