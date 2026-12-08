@@ -6262,7 +6262,7 @@
   "needs_summary": true,
   "id": "research-associate-ss14075-university-of-bath",
   "gemini_failed": true,
-  "write_tries": 1
+  "write_tries": 2
  },
  {
   "title": "Postdoctoral Research Associate in Nutrition, Exercise, and Metabolism",
@@ -6886,29 +6886,76 @@
   "id": "research-fellow-in-atomic-scale-simulation-in-planetary-cores-envee189"
  },
  {
-  "title": "Research Fellow in Spinal Cord Injury Research (FBSBM1242)",
+  "title": "Research Fellow – Spinal Cord Injury (University of Leeds)",
   "type": "Postdoc",
   "institution": "University of Leeds",
-  "department": "",
+  "department": "Faculty of Health and Life Sciences, University of Leeds",
   "city": "Leeds",
   "country": "UK",
   "region": "Europe",
-  "field": "Computer Science & AI",
-  "funding": "See official announcement",
+  "field": "Life Sciences & Medicine",
+  "funding": "£41,885 to £49,798 per annum",
   "duration": "Not stated",
   "deadline": "2027-01-05",
   "posted": "2026-11-25",
-  "summary": "A postdoctoral research role at University of Leeds working on \"Research Fellow in Spinal Cord Injury Research\". Funding, eligibility and how to apply are set out in the official announcement, so read it in full before applying.",
-  "requirements": [],
+  "summary": "The University of Leeds is hiring a Research Fellow to work on spinal cord injury (SCI) projects within its new Leeds Centre for Spinal Cord Injury Research. The role focuses on testing a new plasticity‑enhancing approach combined with intensive neurorehabilitation and epidural stimulation in rodent models of chronic severe SCI.",
+  "requirements": [
+   "PhD completed or near completion, preferably in neurotrauma, spinal cord injury or a related field",
+   "Hands‑on experience with in‑vivo or ex‑vivo rodent models of SCI",
+   "Demonstrated ability to design and carry out translational pre‑clinical experiments",
+   "Strong communication skills for collaboration with a multi‑institutional team"
+  ],
   "official_url": "https://jobs.leeds.ac.uk/Vacancy.aspx?ref=FBSBM1242",
   "source_url": "https://jobs.leeds.ac.uk/RSS/rss.aspx",
   "verified_on": "2026-12-08",
   "auto": true,
   "added_on": "2026-12-08",
   "link_ok": true,
-  "needs_summary": true,
   "id": "research-fellow-in-spinal-cord-injury-research-fbsbm1242-university-of",
-  "write_tries": 1
+  "write_tries": 1,
+  "full": {
+   "about": "The Leeds Centre for Spinal Cord Injury Research brings together scientists from several disciplines to uncover the biological mechanisms that follow spinal cord damage and to test new therapeutic strategies. The centre’s mission is to move promising interventions quickly from the laboratory to the clinic, improving quality of life for people living with paralysis.\n\nThe Research Fellow will be funded by a grant from the Wings for Life foundation. The main project combines a novel method to boost neural plasticity with intensive neurorehabilitation and epidural electrical stimulation, using a rodent model of chronic severe SCI. Work will be carried out in close partnership with Dr Cedric Geoffroy at King’s College London and under the supervision of Prof Ichiyama, the centre’s lead investigator.\n\nThe position sits within a large, interdisciplinary team that includes neuroscientists, engineers, clinicians and rehabilitation specialists. The fellow will have regular interaction with the principal investigators, postdoctoral researchers and PhD students, contributing to joint meetings, data analysis and manuscript preparation.\n\nLeeds University offers a supportive environment with extensive family‑friendly policies, flexible‑working options, and a commitment to equality and inclusion as demonstrated by its Athena SWAN charter membership.",
+   "duties": [
+    "Plan, execute and analyse in‑vivo and ex‑vivo rodent experiments testing the combined plasticity‑enhancing and neurorehabilitation protocol",
+    "Maintain animal colonies, ensure compliance with ethical and welfare regulations",
+    "Collect behavioural, electrophysiological and histological data and perform statistical analysis",
+    "Collaborate with the partner group at King’s College London to align protocols and share results",
+    "Prepare progress reports for the Wings for Life funder and contribute to scientific publications and conference presentations"
+   ],
+   "team": "You will work directly with Prof Ichiyama, who leads the centre, and with Dr Cedric Geoffroy from King’s College London, who provides expertise on neurorehabilitation. The broader team includes postdoctoral researchers, PhD students, and technical staff from neuroscience, bioengineering and clinical backgrounds, offering a rich interdisciplinary environment.",
+   "offer": [
+    "Salary: £41,885 – £49,798 per year (depending on experience)",
+    "Contract: full‑time research fellowship (duration not specified)",
+    "Start date: agreed with the hiring manager, as soon as possible after the closing date",
+    "Benefits: 26 days annual leave plus ~16 university holidays (≈42 days total), generous pension contribution (14.5% of salary), life assurance, discounted gym membership, on‑site childcare, shopping discounts, travel schemes, and 10 days of staff development per year"
+   ],
+   "essential": [
+    "PhD (or near completion) in a relevant discipline such as neuroscience, neurobiology, or biomedical engineering",
+    "Practical experience with rodent models of spinal cord injury",
+    "Ability to work independently and as part of a collaborative, multi‑institutional team",
+    "Good written and oral communication skills in English"
+   ],
+   "desirable": [
+    "Experience with epidural electrical stimulation or intensive neurorehabilitation protocols",
+    "Previous involvement in translational or pre‑clinical research projects",
+    "Knowledge of statistical software and data‑visualisation tools"
+   ],
+   "how_to_apply": [
+    "Prepare a CV that highlights your research experience, especially with SCI models",
+    "Write a cover letter describing why you are interested in this project and how your skills match the essential criteria",
+    "Provide the names and contact details of two academic referees (or upload reference letters if requested)",
+    "Submit all documents through the University of Leeds online recruitment portal (link in the original job posting) before 05 Jan 2027"
+   ],
+   "contact": "Ronaldo Ichiyama, Professor of Neural Control of Movement, Chair of the Leeds Centre for Spinal Cord Injury Research – Phone: +44 (0)113 343 4291 – Email: r.m.ichiyama@leeds.ac.uk",
+   "notes": [
+    "The university may sponsor the role under the UK Skilled Worker visa, but first‑time applicants might need to meet salary thresholds for concessions.",
+    "Eligibility for the Global Talent visa will also be considered for research‑focused applicants.",
+    "All information, including visa rules, is subject to change; the official university job page is the definitive source.",
+    "English language proficiency is required; the ad does not specify additional language tests."
+   ]
+  },
+  "enriched": true,
+  "written_by": "groq:openai/gpt-oss-120b"
  },
  {
   "title": "Research Fellow in Geo-Foundation Models",
@@ -7097,57 +7144,160 @@
   "link_ok": true,
   "needs_summary": true,
   "id": "research-fellow-in-quantum-criticality-and-conformal-field-theory-epsp",
-  "write_tries": 1
+  "write_tries": 2
  },
  {
-  "title": "Research Fellow in Topological Quantum Matter (EPSPA1142)",
+  "title": "Research Fellow in Topological Quantum Matter",
   "type": "Postdoc",
   "institution": "University of Leeds",
-  "department": "",
+  "department": "Theoretical Physics, University of Leeds",
   "city": "Leeds",
   "country": "UK",
   "region": "Europe",
-  "field": "Life Sciences & Medicine",
-  "funding": "See official announcement",
+  "field": "Physics & Mathematics",
+  "funding": "£41,064 to £48,822 per annum",
   "duration": "Not stated",
   "deadline": "2027-01-04",
   "posted": "2026-10-16",
-  "summary": "A postdoctoral research role at University of Leeds working on \"Research Fellow in Topological Quantum Matter\". Funding, eligibility and how to apply are set out in the official announcement, so read it in full before applying.",
-  "requirements": [],
+  "summary": "The University of Leeds seeks a post‑doctoral researcher to develop new theoretical and computational methods for studying topological quantum matter, focusing on fractional quantum Hall states and fractional Chern insulators. The role combines analytical work with advanced numerical techniques such as exact diagonalisation, matrix‑product‑state, and neural‑quantum‑state methods.",
+  "requirements": [
+   "PhD in physics or a closely related discipline",
+   "Research experience with topological phases of matter or quantum many‑body simulations",
+   "Proficiency in numerical methods (exact diagonalisation, MPS, neural quantum states) and scientific programming",
+   "Strong publication record in condensed‑matter or quantum‑physics research"
+  ],
   "official_url": "https://jobs.leeds.ac.uk/Vacancy.aspx?ref=EPSPA1142",
   "source_url": "https://jobs.leeds.ac.uk/RSS/rss.aspx",
   "verified_on": "2026-12-08",
   "auto": true,
   "added_on": "2026-12-08",
   "link_ok": true,
-  "needs_summary": true,
   "id": "research-fellow-in-topological-quantum-matter-epspa1142-university-of",
-  "write_tries": 1
+  "write_tries": 1,
+  "full": {
+   "about": "The project is part of the University of Leeds’ strong condensed‑matter research programme. It aims to create and apply novel theoretical frameworks and computational tools to explore the geometric and topological properties of fractional quantum Hall states and fractional Chern insulators. Work will be carried out in collaboration with experimental groups studying ultracold atomic systems, providing a bridge between theory and real‑world quantum simulators. Recent publications from the group (see arXiv links in the original ad) demonstrate the high impact and visibility of this research area.\n\nThe successful fellow will join Professor Zlatko Papic’s theoretical physics group, which is internationally recognised for its contributions to topological quantum matter. The group offers a supportive environment with regular seminars, collaborations across the UK and Europe, and access to high‑performance computing resources.",
+   "duties": [
+    "Develop new analytical models for topological quantum phases",
+    "Implement and optimise numerical simulations using exact diagonalisation, matrix‑product‑state, and neural‑quantum‑state techniques",
+    "Perform quantum‑simulation studies relevant to ultracold atomic platforms",
+    "Analyse simulation data and interpret results in the context of recent literature",
+    "Publish findings in peer‑reviewed journals and present at international conferences"
+   ],
+   "team": "Professor Zlatko Papic leads a vibrant research team that includes senior scientists, post‑doctoral researchers, and PhD students. The group collaborates closely with experimental colleagues in the School of Physics and Astronomy and with external partners in Europe, providing ample opportunities for interdisciplinary work and networking.",
+   "offer": [
+    "Salary: £41,064 – £48,822 per year (depending on experience)",
+    "Contract: Not stated (standard university post‑doctoral terms)",
+    "Start date: To be agreed with the department",
+    "Benefits: 42 days of annual leave (including 26 days holiday + ~16 university holidays), 14.5 % pension contribution, life assurance, discounted gym membership, on‑site childcare, shopping discounts, travel schemes, and access to professional development courses"
+   ],
+   "essential": [
+    "PhD in physics, applied mathematics, or a closely related field",
+    "Demonstrated experience with topological quantum matter or many‑body numerical simulations",
+    "Ability to write and maintain scientific code (e.g., Python, C/C++)",
+    "Strong analytical and problem‑solving skills"
+   ],
+   "desirable": [
+    "Experience with ultracold atomic experiments or quantum‑simulation platforms",
+    "Familiarity with recent publications listed in the ad",
+    "Experience in collaborative, interdisciplinary projects",
+    "Knowledge of additional computational methods such as quantum Monte Carlo"
+   ],
+   "how_to_apply": [
+    "Visit the University of Leeds job portal at https://jobs.leeds.ac.uk/Vacancy.aspx?ref=EPSPA1142",
+    "Create an account or log in to the portal",
+    "Complete the online application form",
+    "Upload a current CV, a cover letter outlining your suitability, and any supporting documents (e.g., research statement, list of publications)",
+    "Submit the application before the closing date 04 Jan 2027"
+   ],
+   "contact": "For questions, contact Professor Zlatko Papic, Theoretical Physics, University of Leeds – Tel: +44 (0)113 343 3882 – Email: Z.Papic@leeds.ac.uk",
+   "notes": [
+    "The position may be eligible for Skilled Worker visa sponsorship, but first‑time applicants might need to meet salary thresholds.",
+    "Global Talent visa eligibility will also be considered for research and academic posts.",
+    "International applicants should verify visa requirements on the UK Government’s Skilled Worker and Global Talent pages.",
+    "All details are subject to confirmation on the official University of Leeds job page; that page is the final authority."
+   ]
+  },
+  "enriched": true,
+  "written_by": "groq:openai/gpt-oss-120b"
  },
  {
-  "title": "Research Fellow in Quantum Simulations of Gauge Theories (EPSPA1143)",
+  "title": "Research Fellow in Quantum Simulations of Gauge Theories",
   "type": "Postdoc",
   "institution": "University of Leeds",
-  "department": "",
+  "department": "School of Physics and Astronomy, University of Leeds",
   "city": "Leeds",
   "country": "UK",
   "region": "Europe",
-  "field": "Life Sciences & Medicine",
-  "funding": "See official announcement",
+  "field": "Physics & Mathematics",
+  "funding": "£41,064 to £48,822 per annum",
   "duration": "Not stated",
   "deadline": "2027-01-04",
   "posted": "2026-10-16",
-  "summary": "A postdoctoral research role at University of Leeds working on \"Research Fellow in Quantum Simulations of Gauge Theories\". Funding, eligibility and how to apply are set out in the official announcement, so read it in full before applying.",
-  "requirements": [],
+  "summary": "A research fellowship is offered to develop new theoretical and computational methods for lattice gauge theories, both in equilibrium and out of equilibrium. The role involves classical and quantum simulations using techniques such as exact diagonalisation, matrix product states and neural quantum states. The position is based at the University of Leeds and may be eligible for UK Skilled Worker or Global Talent visa sponsorship.",
+  "requirements": [
+   "PhD in theoretical physics, condensed‑matter physics, or a closely related field",
+   "Experience with lattice gauge theories or non‑equilibrium quantum many‑body simulations",
+   "Proficiency in numerical methods such as exact diagonalisation, matrix product states or neural quantum states",
+   "Strong programming skills (e.g., Python, C++, Julia) for large‑scale simulations",
+   "Ability to work independently and publish research results"
+  ],
   "official_url": "https://jobs.leeds.ac.uk/Vacancy.aspx?ref=EPSPA1143",
   "source_url": "https://jobs.leeds.ac.uk/RSS/rss.aspx",
   "verified_on": "2026-12-08",
   "auto": true,
   "added_on": "2026-12-08",
   "link_ok": true,
-  "needs_summary": true,
   "id": "research-fellow-in-quantum-simulations-of-gauge-theories-epspa1143-uni",
-  "write_tries": 1
+  "write_tries": 1,
+  "full": {
+   "about": "The University of Leeds is seeking a motivated researcher to join Professor Zlatko Papic’s theoretical physics group. The project focuses on advancing our understanding of lattice gauge theories, covering topics such as many‑body dynamics, ergodicity breaking, and false‑vacuum decay. You will design and implement new theoretical frameworks and computational tools, applying both classical algorithms and emerging quantum‑simulation techniques.\n\nRecent publications from the group (see arXiv links in the original ad) demonstrate a strong track record in high‑impact research on quantum simulations of gauge theories. The fellowship offers the chance to contribute to cutting‑edge work, collaborate with international experts, and develop skills that are valuable for both academia and industry.\n\nThe role is open to candidates worldwide and may be eligible for UK visa sponsorship under the Skilled Worker or Global Talent routes, subject to salary thresholds and other eligibility criteria. Successful applicants will become part of a vibrant research community within the School of Physics and Astronomy, benefiting from excellent facilities and interdisciplinary collaborations.",
+   "duties": [
+    "Develop new theoretical approaches for lattice gauge theories in and out of equilibrium",
+    "Implement and run classical simulations using exact diagonalisation, matrix product state, and neural quantum state methods",
+    "Explore quantum‑simulation platforms for gauge‑theory models",
+    "Analyse simulation data, interpret physical results, and prepare manuscripts for peer‑reviewed journals",
+    "Present findings at conferences, seminars and internal group meetings"
+   ],
+   "team": "You will work closely with Professor Zlatko Papic, a leading expert in theoretical physics, and his research group at Leeds. The team includes postdoctoral researchers, PhD students, and collaborators from other UK and international institutions. Regular interactions, joint seminars, and shared computing resources foster a collaborative environment.\n\nThe university also provides access to high‑performance computing facilities and, where relevant, experimental quantum‑simulation platforms through partner labs.",
+   "offer": [
+    "salary: £41,064 – £48,822 per annum (depending on experience)",
+    "contract: fixed‑term research fellowship (exact length not specified)",
+    "start: as soon as a suitable candidate is found, subject to university hiring procedures",
+    "benefits: 26 days annual leave plus ~16 university holidays (≈42 days total), 14.5% pension contribution, life assurance, discounted gym membership, on‑site childcare, shopping discounts, travel schemes, and personal‑development courses"
+   ],
+   "essential": [
+    "PhD in a relevant discipline (theoretical physics, condensed‑matter physics, quantum information, etc.)",
+    "Demonstrated experience with lattice gauge theory or non‑equilibrium quantum many‑body simulations",
+    "Proficiency in at least one high‑performance programming language (Python, C++, Julia, etc.)",
+    "Record of scientific publications in peer‑reviewed journals",
+    "Strong written and spoken English"
+   ],
+   "desirable": [
+    "Experience with quantum‑hardware platforms or quantum‑simulation experiments",
+    "Familiarity with machine‑learning approaches such as neural quantum states",
+    "Previous involvement in collaborative, interdisciplinary projects",
+    "Teaching or mentorship experience"
+   ],
+   "how_to_apply": [
+    "Visit the University of Leeds job portal at https://jobs.leeds.ac.uk/Vacancy.aspx?ref=EPSPA1143",
+    "Create an account or log in to the portal",
+    "Complete the online application form and upload the following documents:",
+    " • Curriculum Vitae (including publications list)",
+    " • Cover letter describing your research experience and motivation for the role",
+    " • Evidence of PhD qualification (e.g., diploma or transcript)",
+    " • Up to three references (contact details or letters as requested)",
+    "Submit the application before 23:59 GMT on 04 January 2027"
+   ],
+   "contact": "Professor Zlatko Papic, Theoretical Physics, University of Leeds. Email: Z.Papic@leeds.ac.uk. Phone: +44 (0)113 343 3882.",
+   "notes": [
+    "The position may be eligible for Skilled Worker visa sponsorship, but first‑time applicants might need to meet salary thresholds.",
+    "Applicants who qualify for the Global Talent visa route are also encouraged to apply.",
+    "All information about visa eligibility should be verified on the UK Government’s Skilled Worker and Global Talent visa pages.",
+    "English language proficiency is required; the university will follow its standard policy for non‑native speakers."
+   ]
+  },
+  "enriched": true,
+  "written_by": "groq:openai/gpt-oss-120b"
  },
  {
   "title": "Research fellow building an online learning programme on coeliac disease",
@@ -7382,29 +7532,76 @@
   "written_by": "groq:openai/gpt-oss-120b"
  },
  {
-  "title": "Research Fellow A / B in Advanced Signal Processing for Future Communications Systems (055826)",
+  "title": "Research Fellow in Advanced Signal Processing for Future Communications Systems",
   "type": "Postdoc",
   "institution": "University of Surrey",
-  "department": "",
+  "department": "Institute for Communication Systems (ICS)",
   "city": "Guildford",
   "country": "UK",
   "region": "Europe",
-  "field": "Computer Science & AI",
-  "funding": "See official announcement",
-  "duration": "Not stated",
+  "field": "Engineering",
+  "funding": "£38,448 to £57,666 per annum",
+  "duration": "Fixed‑term until 2027-10-31",
   "deadline": "2026-12-21",
   "posted": "2026-11-13",
-  "summary": "A postdoctoral research role at University of Surrey working on \"Research Fellow A / B in Advanced Signal Processing for Future Communications Systems\". Funding, eligibility and how to apply are set out in the official announcement, so read it in full before applying.",
-  "requirements": [],
+  "summary": "The University of Surrey seeks a post‑doctoral researcher to develop and evaluate advanced signal‑processing algorithms for next‑generation wireless systems, including 5G, 6G, and non‑terrestrial networks. The role involves theoretical work, simulations, experimental validation, publishing, and supporting PhD students.",
+  "requirements": [
+   "PhD in Electrical Engineering, Telecommunications, Signal Processing or a closely related discipline",
+   "Demonstrated experience with MIMO, NOMA, low‑complexity detection, channel coding or PHY design for satellite/NTN systems",
+   "Strong record of publishing in reputable journals or conferences",
+   "Ability to work with industrial partners and contribute to grant proposals"
+  ],
   "official_url": "https://jobs.surrey.ac.uk/Vacancy.aspx?ref=055826",
   "source_url": "https://jobs.surrey.ac.uk/RSS/rss.aspx",
   "verified_on": "2026-12-08",
   "auto": true,
   "added_on": "2026-12-08",
   "link_ok": true,
-  "needs_summary": true,
   "id": "research-fellow-a-b-in-advanced-signal-processing-for-future-communica",
-  "write_tries": 2
+  "write_tries": 2,
+  "full": {
+   "about": "The Institute for Communication Systems, home to the 5G and 6G Innovation Centres, is looking for a research fellow to join its Wireless Systems Lab. The successful candidate will collaborate closely with both academic and industrial partners worldwide, focusing on the design, analysis and testing of cutting‑edge transceiver algorithms. The work will cover topics such as multi‑antenna (MIMO) techniques, non‑orthogonal multiple access, low‑complexity non‑linear detection, channel coding, and physical‑layer design for satellite and other non‑terrestrial networks. The position blends theoretical modelling, computer simulations, and, where appropriate, laboratory experiments using the institute’s large‑scale testbeds.\n\nThe fellow will be expected to publish results in top‑tier journals and conferences, contribute to research grant applications, protect intellectual property, and help supervise PhD candidates. The institute hosts over 200 researchers and offers state‑of‑the‑art computing and laboratory facilities, providing a vibrant environment for high‑impact research in future communication technologies.",
+   "duties": [
+    "Design and analyse advanced signal‑processing algorithms for next‑generation wireless systems",
+    "Implement and evaluate algorithms through simulations and experimental testbeds",
+    "Prepare and submit scientific papers to leading journals and conferences",
+    "Assist in writing research grant proposals and managing intellectual‑property matters",
+    "Supervise and mentor PhD students working on related topics"
+   ],
+   "team": "You will become a member of the Wireless Systems Lab within the Institute for Communication Systems, which is the largest ICT research institute in Europe. The lab works closely with the 5G and 6G Innovation Centres, national and international academic partners, and a network of industry collaborators. The environment encourages interdisciplinary interaction and provides access to large‑scale test facilities for real‑world validation of research ideas.",
+   "offer": [
+    "Salary between £38,448 and £57,666 per year, dependent on experience (Research Fellow A or B level)",
+    "Fixed‑term contract running until 31 October 2027",
+    "Start date to be agreed, typically as soon as possible after the closing date",
+    "Standard University of Surrey employee benefits, including pension scheme, health services and professional development support"
+   ],
+   "essential": [
+    "PhD completed or near completion in a relevant field",
+    "Proven expertise in advanced wireless signal‑processing techniques (e.g., MIMO, NOMA, channel coding)",
+    "Record of peer‑reviewed publications",
+    "Experience with MATLAB, Python or similar simulation tools",
+    "Ability to work collaboratively with industry and academic partners"
+   ],
+   "desirable": [
+    "Experience with hardware prototyping or test‑bed measurements",
+    "Knowledge of non‑terrestrial network standards (e.g., satellite, UAV communications)",
+    "Previous involvement in grant writing or IP generation"
+   ],
+   "how_to_apply": [
+    "Prepare a current CV and a cover letter that addresses each item in the person specification",
+    "Upload the documents through the University of Surrey online recruitment portal (link provided in the advert)",
+    "Submit the application before the closing date of 21 December 2026"
+   ],
+   "contact": "For informal enquiries, email k.nikitopoulos@surrey.ac.uk",
+   "notes": [
+    "International applicants must have the right to work in the UK or be able to obtain a suitable visa; the university will provide guidance if you are shortlisted",
+    "All applicants are expected to have a high level of English proficiency, as the role involves writing papers and presenting results in English",
+    "The official job page (https://jobs.surrey.ac.uk/Vacancy.aspx?ref=055826) contains the definitive information; refer to it for any updates",
+    "Do not assume any additional benefits beyond those listed; the university’s HR policies will apply"
+   ]
+  },
+  "enriched": true,
+  "written_by": "groq:openai/gpt-oss-120b"
  },
  {
   "title": "Senior research associate on protecting people from deepfakes",
