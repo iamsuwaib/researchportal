@@ -1807,7 +1807,8 @@
   "verified_on": "2026-12-08",
   "added_on": "2026-12-08",
   "link_ok": true,
-  "id": "university-assistant-praedoc-in-development-studies-university-of-vien"
+  "id": "university-assistant-praedoc-in-development-studies-university-of-vien",
+  "write_tries": 1
  },
  {
   "title": "University Assistant Predoctoral: Tuning 1D and 2D Nanostructures",
@@ -1834,7 +1835,8 @@
   "verified_on": "2026-12-08",
   "added_on": "2026-12-08",
   "link_ok": true,
-  "id": "university-assistant-predoctoral-tuning-1d-and-2d-nanostructures-unive"
+  "id": "university-assistant-predoctoral-tuning-1d-and-2d-nanostructures-unive",
+  "write_tries": 1
  },
  {
   "title": "PhD: Regulatory Roles of Disordered Regions in Kinases",
@@ -2545,7 +2547,8 @@
   "verified_on": "2026-12-08",
   "added_on": "2026-12-08",
   "link_ok": true,
-  "id": "university-assistant-postdoctoral-spatial-data-science-and-geoai-for-c"
+  "id": "university-assistant-postdoctoral-spatial-data-science-and-geoai-for-c",
+  "hidden": true
  },
  {
   "title": "Postdoctoral position in Cepheid binary systems",
@@ -2947,7 +2950,8 @@
   "verified_on": "2026-12-08",
   "added_on": "2026-12-08",
   "link_ok": true,
-  "id": "research-fellows-computational-or-experimental-x-ray-euv-nanophotonics"
+  "id": "research-fellows-computational-or-experimental-x-ray-euv-nanophotonics",
+  "write_tries": 1
  },
  {
   "title": "PhD Scholarship: Carbonate Chemistry and Alkalinity Dynamics in the Coastal Ocean",
@@ -5240,7 +5244,7 @@
   "id": "postdoctoral-fellow-in-blood-cancer-genetics-and-genomics-nandakumar-l"
  },
  {
-  "title": "PhD in Quantum Science and Engineering (Fall 2027 entry)",
+  "title": "PhD in Quantum Science and Engineering at University of Chicago",
   "type": "PhD",
   "institution": "University of Chicago",
   "department": "Pritzker School of Molecular Engineering",
@@ -5248,22 +5252,57 @@
   "country": "USA",
   "region": "North America",
   "field": "Physics & Mathematics",
-  "funding": "Full tuition, living stipend and student health insurance premium for the duration of study in good standing",
+  "funding": "Not stated",
   "duration": "Not stated",
   "deadline": "2026-12-14",
   "posted": "",
-  "summary": "A doctoral program at the intersection of quantum physics and engineering, hosted by one of the leading molecular engineering schools in the US. Admitted students are supported with tuition, a stipend and health coverage throughout their studies.",
+  "summary": "The University of Chicago invites applications for the PhD in Quantum Science and Engineering for Autumn 2027 enrollment. The application deadline is December 14, 2026, at 11:59 p.m. US Central Time.",
   "requirements": [
-   "Online application selecting 2027 Regular term",
-   "Strong background in physics, engineering or related field",
-   "Deadline December 14, 2026 at 11:59 pm Central"
+   "Submit an online application for the correct entry term",
+   "Meet application deadline requirements",
+   "Fulfill general Pritzker School of Molecular Engineering admissions criteria"
   ],
   "official_url": "https://pme.uchicago.edu/admissions/phd-programs-admissions/deadlines",
   "source_url": "https://pme.uchicago.edu/admissions/phd-programs-admissions/deadlines",
   "verified_on": "2026-12-08",
   "added_on": "2026-12-08",
   "link_ok": true,
-  "id": "phd-in-quantum-science-and-engineering-fall-2027-entry-university-of-c"
+  "id": "phd-in-quantum-science-and-engineering-fall-2027-entry-university-of-c",
+  "full": {
+   "about": "The Pritzker School of Molecular Engineering at the University of Chicago offers a specialized doctoral program focused on quantum science and engineering. This program trains scholars to tackle major technological and scientific frontiers at the molecular and sub-atomic levels. Students engage in advanced coursework and cutting-edge research opportunities.\n\nProspective candidates should choose the regular application route designating the correct enrollment period, specifically selecting the 2027 regular cycle for autumn entry. The academic environment combines rigorous instruction with collaborative cross-disciplinary networks.\n\nApplicants must complete their submissions through the official university application portal before the closing date. Late submissions or incorrect term selections may impact review processes.",
+   "duties": [
+    "Conduct advanced research in quantum science and engineering",
+    "Complete required graduate coursework and core competencies",
+    "Participate in academic seminars and group meetings"
+   ],
+   "team": "The academic community brings together world-class faculty, researchers, and students working across diverse areas of modern engineering, materials science, and quantum information technology.",
+   "offer": [
+    "Not stated",
+    "Not stated",
+    "Autumn 2027",
+    "Not stated"
+   ],
+   "essential": [
+    "Adherence to application submission guidelines",
+    "Completion of the online application form"
+   ],
+   "desirable": [
+    "Background in physics, mathematics, engineering, or related technical fields"
+   ],
+   "how_to_apply": [
+    "Go to the official online application portal",
+    "Select the regular application for the intended year of enrollment, choosing 2027 Regular for Autumn 2027 entry",
+    "Complete and submit all required application sections by Monday, December 14, 2026, at 11:59 p.m. US Central Time"
+   ],
+   "contact": "Consult the official admissions web pages or reach out to the Pritzker School of Molecular Engineering admissions office at 773.834.2943 for questions.",
+   "notes": [
+    "International applicant eligibility and language proficiency criteria are detailed on the official admissions site.",
+    "The official page serves as the ultimate authority for any updates or modifications.",
+    "Visa regulations and official immigration requirements must be verified directly through official university documentation."
+   ]
+  },
+  "enriched": true,
+  "written_by": "gemini:gemini-flash-lite-latest"
  },
  {
   "title": "PhD in Computer Science (Fall 2027 entry)",
@@ -6222,7 +6261,8 @@
   "link_ok": true,
   "needs_summary": true,
   "id": "research-associate-ss14075-university-of-bath",
-  "gemini_failed": true
+  "gemini_failed": true,
+  "write_tries": 1
  },
  {
   "title": "Research Associate (ED14082)",
@@ -6246,7 +6286,8 @@
   "added_on": "2026-12-08",
   "link_ok": true,
   "needs_summary": true,
-  "id": "research-associate-ed14082-university-of-bath"
+  "id": "research-associate-ed14082-university-of-bath",
+  "write_tries": 1
  },
  {
   "title": "Postdoc on organic thin films for lubrication",
@@ -6273,7 +6314,8 @@
   "added_on": "2026-12-08",
   "link_ok": true,
   "enriched": true,
-  "id": "research-fellow-in-organic-thin-films-3561926da-r-university-of-southa"
+  "id": "research-fellow-in-organic-thin-films-3561926da-r-university-of-southa",
+  "write_tries": 1
  },
  {
   "title": "Postdoc in microbiology of methane-eating bacteria in Arctic soils",
@@ -6822,31 +6864,77 @@
   "added_on": "2026-12-08",
   "link_ok": true,
   "needs_summary": true,
-  "id": "research-fellow-in-spinal-cord-injury-research-fbsbm1242-university-of"
+  "id": "research-fellow-in-spinal-cord-injury-research-fbsbm1242-university-of",
+  "write_tries": 1
  },
  {
-  "title": "Research Fellow in Geo-Foundation Models (ENVGE1288)",
+  "title": "Research Fellow in Geo-Foundation Models",
   "type": "Postdoc",
   "institution": "University of Leeds",
-  "department": "",
+  "department": "School of Geography, Institute for Spatial Data Science, Mobility Science Lab",
   "city": "Leeds",
   "country": "UK",
   "region": "Europe",
-  "field": "Computer Science & AI",
-  "funding": "See official announcement",
+  "field": "Earth & Environment",
+  "funding": "£41,885 to £49,798 per annum",
   "duration": "Not stated",
   "deadline": "2026-12-20",
   "posted": "2026-11-23",
-  "summary": "A postdoctoral research role at University of Leeds working on \"Research Fellow in Geo-Foundation Models\". Funding, eligibility and how to apply are set out in the official announcement, so read it in full before applying.",
-  "requirements": [],
+  "summary": "A research fellow position is available at the University of Leeds to build new geographic foundation models based on human spatial cognition. The role is part of the five-year, €2m ERC-funded ReCoGNiSe research programme. The successful candidate will develop multimodal representations of urban cognitive features using deep learning and AI.",
+  "requirements": [
+   "Expertise in deep learning and foundation models",
+   "Experience ideally applied to geospatial or human-generated data",
+   "Interest in working across GeoAI, geography, and neuroscience",
+   "Commitment to open and responsible AI"
+  ],
   "official_url": "https://jobs.leeds.ac.uk/Vacancy.aspx?ref=ENVGE1288",
   "source_url": "https://jobs.leeds.ac.uk/RSS/rss.aspx",
   "verified_on": "2026-12-08",
   "auto": true,
   "added_on": "2026-12-08",
   "link_ok": true,
-  "needs_summary": true,
-  "id": "research-fellow-in-geo-foundation-models-envge1288-university-of-leeds"
+  "id": "research-fellow-in-geo-foundation-models-envge1288-university-of-leeds",
+  "full": {
+   "about": "This position is part of ReCoGNiSe, a five-year and €2 million research programme supported by a European Research Council Consolidator Grant. The project addresses the gap between digital spatial data and how humans actually perceive and remember places. It aims to transform geographic space representation by combining spatial cognition and computational neuroscience.\n\nThe role sits within the Mobility Science Lab at the Institute for Spatial Data Science within the School of Geography at the University of Leeds. The researcher will lead the work on cognitive feature representations using foundation models, utilizing diverse datasets to build rich, multimodal representations of urban features such as visual salience and cultural significance.\n\nThe selected candidate will work alongside general-purpose language, vision-language, multimodal, and geospatial foundation models. These representations will support the project's broader cognitive map models, open-source releases, and integration with newly collected data on spatial perception across populations.",
+   "duties": [
+    "Lead work on cognitive feature representations using foundation models",
+    "Build rich, multimodal representations of urban cognitive features using diverse datasets",
+    "Work with language, vision-language, multimodal, and geospatial foundation models",
+    "Adapt machine learning approaches based on newly collected perception data",
+    "Collaborate with the wider project team to build models of spatial learning and contribute to open-source software releases"
+   ],
+   "team": "You will be hosted in the Mobility Science Lab inside the Institute for Spatial Data Science at the School of Geography. You will work closely with Professor Ed Manley and the ReCoGNiSe research team, which includes three Research Fellows and two PhD students. Collaborators include Dr Weiming Huang at the University of Leeds and Professor Hugo Spiers at UCL, alongside an international network of researchers in GeoAI, urban science, and spatial cognition.",
+   "offer": [
+    "Salary between £41,885 and £49,798 per annum",
+    "Contract type not explicitly detailed beyond the five-year scope of the project",
+    "Start date not stated",
+    "Benefits not explicitly listed in the ad text"
+   ],
+   "essential": [
+    "Expertise in deep learning and foundation models",
+    "Experience applying these techniques to geospatial or human-generated data",
+    "Keenness to work across disciplinary boundaries including GeoAI, geography, and neuroscience",
+    "Commitment to open and responsible AI",
+    "Interest in engaging with theory from geography and spatial cognition"
+   ],
+   "desirable": [
+    "Not stated"
+   ],
+   "how_to_apply": [
+    "Review the job details and prepare your application materials",
+    "Submit your application through the official University of Leeds vacancy portal by the closing date",
+    "Deadline: 20 Dec 2026"
+   ],
+   "contact": "For questions or to discuss the position further, contact Professor Ed Manley, Professor of Urban Analytics, via email at E.J.Manley@Leeds.ac.uk",
+   "notes": [
+    "Eligibility and specific visa requirements are not detailed in the ad text; please check official university guidelines for international applicants.",
+    "Language requirements are not explicitly mentioned in the text.",
+    "Always verify all details and application instructions on the official University of Leeds jobs page as it is the final authority.",
+    "Never guess visa rules; consult official UK immigration resources if moving from abroad."
+   ]
+  },
+  "enriched": true,
+  "written_by": "gemini:gemini-flash-lite-latest"
  },
  {
   "title": "Dual PhD Fellowship in Inclusive Mobility and Emerging Technologies",
@@ -6940,7 +7028,8 @@
   "link_ok": true,
   "needs_summary": true,
   "id": "marie-sklodowska-curie-dual-doctoral-network-phd-fellow-in-pedestrian",
-  "gemini_failed": true
+  "gemini_failed": true,
+  "write_tries": 1
  },
  {
   "title": "Research Fellow in Quantum Criticality and Conformal Field Theory (EPSPA1140)",
@@ -6964,7 +7053,8 @@
   "added_on": "2026-12-08",
   "link_ok": true,
   "needs_summary": true,
-  "id": "research-fellow-in-quantum-criticality-and-conformal-field-theory-epsp"
+  "id": "research-fellow-in-quantum-criticality-and-conformal-field-theory-epsp",
+  "write_tries": 1
  },
  {
   "title": "Research Fellow in Topological Quantum Matter (EPSPA1142)",
@@ -6988,7 +7078,8 @@
   "added_on": "2026-12-08",
   "link_ok": true,
   "needs_summary": true,
-  "id": "research-fellow-in-topological-quantum-matter-epspa1142-university-of"
+  "id": "research-fellow-in-topological-quantum-matter-epspa1142-university-of",
+  "write_tries": 1
  },
  {
   "title": "Research Fellow in Quantum Simulations of Gauge Theories (EPSPA1143)",
@@ -7012,7 +7103,8 @@
   "added_on": "2026-12-08",
   "link_ok": true,
   "needs_summary": true,
-  "id": "research-fellow-in-quantum-simulations-of-gauge-theories-epspa1143-uni"
+  "id": "research-fellow-in-quantum-simulations-of-gauge-theories-epspa1143-uni",
+  "write_tries": 1
  },
  {
   "title": "Research fellow building an online learning programme on coeliac disease",
@@ -7205,7 +7297,8 @@
   "added_on": "2026-12-08",
   "link_ok": true,
   "needs_summary": true,
-  "id": "research-fellow-a-b-in-neuromorphic-and-quantum-inspired-computing-fou"
+  "id": "research-fellow-a-b-in-neuromorphic-and-quantum-inspired-computing-fou",
+  "write_tries": 1
  },
  {
   "title": "Research Fellow A / B in Advanced Signal Processing for Future Communications Systems (055826)",
@@ -7229,7 +7322,8 @@
   "added_on": "2026-12-08",
   "link_ok": true,
   "needs_summary": true,
-  "id": "research-fellow-a-b-in-advanced-signal-processing-for-future-communica"
+  "id": "research-fellow-a-b-in-advanced-signal-processing-for-future-communica",
+  "write_tries": 1
  },
  {
   "title": "Senior research associate on protecting people from deepfakes",
@@ -7317,23 +7411,24 @@
   "id": "postdoctoral-research-associate-in-mathematical-physics-senior-researc"
  },
  {
-  "title": "Senior research fellow on gene therapy for neurofibromatosis type 1",
+  "title": "Senior Research Fellow in Gene Therapy for Neurofibromatosis Type 1",
   "type": "Postdoc",
   "institution": "Royal Holloway, University of London",
-  "department": "Department of Biological Sciences, Royal Holloway",
+  "department": "Department of Biological Sciences",
   "city": "Egham",
   "country": "UK",
   "region": "Europe",
   "field": "Life Sciences & Medicine",
-  "funding": "£50,927 to £57,666 per year, pro rata, including London Allowance",
-  "duration": "5 months, with possible extension",
+  "funding": "£50,927 to £57,666 per annum pro rata (inclusive of London Allowance)",
+  "duration": "5 months (with potential for extension)",
   "deadline": "2026-12-11",
   "posted": "2026-11-27",
-  "summary": "You would improve a replacement NF1 gene so it is switched on in the right cells and responds properly, to support gene addition therapy. You would lead the project and supervise a graduate researcher.",
+  "summary": "Royal Holloway, University of London is seeking a Senior Research Fellow to lead laboratory research developing gene addition therapies for Neurofibromatosis type 1. The position is based in the Department of Biological Sciences within the Popplewell research group in Egham, Surrey. The appointment is full-time for an initial duration of five months, with the possibility of being extended.",
   "requirements": [
-   "Proven experience designing transgenes",
-   "Experience with packaging and in vitro expression analysis",
-   "Ability to lead a project and supervise"
+   "Proven track record working on similar gene therapy research projects",
+   "Demonstrated practical expertise in transgene design, packaging, and in vitro expression analysis",
+   "Experience or ability to lead research projects and supervise junior researchers",
+   "Strong communication skills to collaborate with internal team members and international partners"
   ],
   "official_url": "https://jobs.royalholloway.ac.uk/Vacancy.aspx?ref=1126-386",
   "source_url": "https://jobs.royalholloway.ac.uk/RSS/rss.aspx",
@@ -7343,6 +7438,46 @@
   "link_ok": true,
   "enriched": true,
   "id": "senior-research-fellow-1126-386-royal-holloway-university-of-london",
-  "gemini_failed": true
+  "gemini_failed": true,
+  "full": {
+   "about": "This position offers an opportunity to join the Department of Biological Sciences at Royal Holloway, University of London as a Senior Research Fellow. The successful applicant will join the research group led by Professor Linda Popplewell during an active period of expansion and investment.\n\nThe project focuses on advancing gene addition therapies for Neurofibromatosis type 1 (NF1), a childhood disorder triggered by the deficiency of neurofibromin that leads to the uncontrolled proliferation of Schwann cells and the development of neurofibromas in the peripheral and central nervous systems. Building upon promising preliminary findings generated in the laboratory, the researcher will refine and optimise replacement NF1 cDNA constructs to achieve cell-specific and responsive neurofibromin expression.\n\nThe role involves leading the overall experimental project, mentoring a graduate researcher recruited to the same study, and working in close coordination with international research partners and colleagues across the institution.",
+   "duties": [
+    "Direct and manage the experimental workflow developing gene addition approaches for Neurofibromatosis type 1",
+    "Optimise replacement NF1 cDNA vectors to secure targeted and responsive neurofibromin expression in relevant cell types",
+    "Design transgenes, conduct vector packaging, and carry out extensive in vitro expression testing and analyses",
+    "Supervise and mentor a graduate research project assistant employed on the study",
+    "Collaborate effectively with the wider Popplewell research group and external international scientific partners"
+   ],
+   "team": "The appointee will join the laboratory of Professor Linda Popplewell within the Department of Biological Sciences. The team is experiencing a phase of growth and works at the forefront of genetic medicine and translational research.",
+   "offer": [
+    "Annual salary between £50,927 and £57,666 pro rata, including the London Allowance (higher placement possible for exceptional expertise)",
+    "Full-time, fixed-term contract for 5 months initially, with the possibility of extension",
+    "Comprehensive benefits including a generous annual leave allowance and access to an attractive pension scheme with strong employer contributions",
+    "Additional perks such as free on-site parking, staff training and development programmes, Cycle to Work scheme, season ticket loans, and support for eye care costs",
+    "Pleasant campus environment situated in Egham, Surrey, near Windsor Great Park and within easy commuting distance of London"
+   ],
+   "essential": [
+    "Demonstrated research experience in comparable projects in the biological or biomedical sciences",
+    "Documented technical competence in transgene engineering and vector design",
+    "Practical experience in vector packaging and conducting in vitro expression assays",
+    "Ability to direct research streams independently and provide guidance to a graduate research worker",
+    "Strong collaborative and interpersonal abilities to liaise with international scientific teams"
+   ],
+   "desirable": [
+    "Prior experience in gene therapy vector optimisation or nervous system disease models"
+   ],
+   "how_to_apply": [
+    "Submit an online application through the official Royal Holloway recruitment portal before the stated deadline",
+    "Reference vacancy number 1126-386 in your correspondence and application forms",
+    "Ensure all required supporting documents and employment history are fully uploaded before 23:59 on 11 December 2026"
+   ],
+   "contact": "For informal questions about the research post, email Professor Linda Popplewell at linda.popplewell@rhul.ac.uk. For queries regarding the submission process, contact the Human Resources Department at recruitment@rhul.ac.uk quoting reference 1126-386.",
+   "notes": [
+    "The contract length is five months in the first instance, though an extension may be possible depending on funding and project needs.",
+    "The university has not listed specific visa sponsorship details in the advert text, so international candidates should verify their right to work and visa eligibility directly with Human Resources.",
+    "Always rely on the official Royal Holloway job listing page for final updates on deadlines, document requirements, and interview schedules."
+   ]
+  },
+  "written_by": "gemini:gemini-flash-latest"
  }
 ]
