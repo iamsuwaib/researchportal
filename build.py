@@ -170,12 +170,19 @@ def foot():
       <a href="{{R}}china.html">China postdocs</a>
       <a href="{{R}}archive.html">Closed positions</a>
       <a href="{{R}}services.html">Application help</a>
-      <a href="{{R}}about.html">About and disclaimer</a>
+      <a href="{{R}}about.html">About</a>
+      <a href="{{R}}contact.html">Contact</a>
+      <a href="{{R}}privacy.html">Privacy policy</a>
+      <a href="{{R}}terms.html">Terms and refunds</a>
       <a href="{{R}}feed.xml">RSS feed</a>
     </nav>
     <p class="muted small">Every listing is a summary written by us. Details can change, so always check the official announcement before applying. &copy; {yr} {e(SITE)}</p>
   </div>
 </footer>
+<div class="cookie" id="cookie" hidden role="region" aria-label="Cookie notice">
+  <p>We use only essential browser storage. If ads are shown, Google may use cookies, and visitors in Europe are asked for consent first. <a href="{{R}}privacy.html">Privacy policy</a></p>
+  <button type="button" id="cookie-ok">OK</button>
+</div>
 <script src="{{R}}assets/app.js" defer></script>
 </body>
 </html>"""
@@ -472,6 +479,8 @@ def build_services(pos):
 <div class="wrap prose-page">
 <h2>What we do</h2>
 <p>Academic job ads are scattered across thousands of university websites, written in many languages and full of jargon. We collect open PhD and postdoc positions, check each announcement, and write a short summary in plain English: the topic, the requirements, the funding and the deadline.</p>
+<h2>Who runs this site</h2>
+<p>{e(SITE)} is run by a postdoctoral researcher with a PhD in the life sciences and a record of peer-reviewed publications, who has applied for research positions in Europe and China and knows how confusing the process can be. The application services are delivered by the same researcher, not by an anonymous agency.</p>
 <h2>How listings are written</h2>
 <p>Summaries are written in our own words. Facts such as the institution, salary and deadline are taken from the announcement. Every listing links to the official page, and that page is always the final word. We remove positions from the main list automatically when the deadline passes.</p>
 <h2>Positions in China</h2>
@@ -480,15 +489,25 @@ def build_services(pos):
 <p>We are not the employer and we do not take part in any hiring decision. Details can change after we publish them, so check the official announcement before applying. If you see a mistake, or you are an institution and want a listing changed or removed, email <a href="mailto:{e(contact)}">{e(contact)}</a> and we will act within two working days.</p>
 </div>"""
     page("about.html", f"About and disclaimer | {SITE}", "How ResearchPortal finds and writes PhD and postdoc listings.", about)
+    import legal
+    page("privacy.html", f"Privacy policy | {SITE}", "How ResearchScholarships handles personal data, cookies and advertising.",
+         legal.privacy(SITE, BASE, contact))
+    page("terms.html", f"Terms of use and refund policy | {SITE}", "Terms of use, service terms and refund policy.",
+         legal.terms(SITE, BASE, contact, CUR))
+    page("contact.html", f"Contact | {SITE}", "Contact ResearchScholarships about listings, services, corrections or partnerships.",
+         legal.contact(SITE, contact, CFG.get("order_form_action", ""), re.sub(r"[^0-9]", "", CFG.get("whatsapp_number", ""))))
     page("404.html", f"Page not found | {SITE}", "Page not found.",
          '<section class="subhero"><div class="wrap"><h1>This page does not exist</h1><p class="lead">The position may have been removed. <a href="index.html">See all open positions</a>.</p></div></section>')
 
 
 def build_feeds(pos, live):
-    urls = ["", "phd.html", "postdoc.html", "china.html", "services.html", "about.html", "archive.html"]
+    urls = ["", "phd.html", "postdoc.html", "china.html", "services.html", "about.html", "contact.html", "privacy.html", "terms.html", "archive.html"]
     urls += [f"positions/{p['id']}.html" for p in pos]
     sm = "".join(f"<url><loc>{BASE}/{u}</loc><lastmod>{TODAY.isoformat()}</lastmod></url>" for u in urls)
     (OUT / "sitemap.xml").write_text(f'<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">{sm}</urlset>', encoding="utf-8")
+    if CFG.get("adsense_client"):  # required by AdSense
+        pub = CFG["adsense_client"].replace("ca-", "")
+        (OUT / "ads.txt").write_text(f"google.com, {pub}, DIRECT, f08c47fec0942fa0\n", encoding="utf-8")
     (OUT / "robots.txt").write_text(f"User-agent: *\nAllow: /\nSitemap: {BASE}/sitemap.xml\n", encoding="utf-8")
     newest = sorted(live, key=lambda p: p.get("verified_on") or "", reverse=True)[:50]
     items = "".join(

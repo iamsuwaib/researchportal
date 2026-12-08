@@ -171,3 +171,8 @@ input[type=checkbox]{accent-color:var(--teal);width:17px;height:17px}
   .nav a{padding:6px 8px}
   .soon li{grid-template-columns:1fr}
 }
+
+.cookie{position:fixed;left:16px;right:16px;bottom:16px;z-index:20;max-width:640px;margin:0 auto;background:var(--ink);color:#fff;border-radius:var(--r-lg);padding:14px 18px;display:flex;gap:16px;align-items:center;box-shadow:0 8px 30px rgba(23,32,51,.25)}
+.cookie p{margin:0;font-size:.92rem}.cookie a{color:var(--sun)}
+.cookie button{border:0;background:var(--sun);color:var(--ink);font:700 .95rem var(--body);padding:8px 18px;border-radius:999px;cursor:pointer}
+.prose-page ul{padding-left:1.2em}.prose-page li{margin-bottom:6px}

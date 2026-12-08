@@ -84,6 +84,18 @@
     apply(false);
   }
 
+  // Cookie notice: show once, remember the choice in this browser only
+  var ck = document.getElementById("cookie");
+  if (ck) {
+    var seen = false;
+    try { seen = localStorage.getItem("rs-cookie-ok") === "1"; } catch (e) {}
+    if (!seen) ck.hidden = false;
+    document.getElementById("cookie-ok").addEventListener("click", function () {
+      ck.hidden = true;
+      try { localStorage.setItem("rs-cookie-ok", "1"); } catch (e) {}
+    });
+  }
+
   // Services page: preselect a service / position
   var sel = document.getElementById("svc-select");
   if (sel) {

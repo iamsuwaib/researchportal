@@ -1,0 +1,137 @@
+"""Privacy policy, terms of use, contact page. Imported by build.py.
+Edit the text here; dates update when you change LAST_UPDATED."""
+
+LAST_UPDATED = "8 December 2026"
+
+
+def privacy(site, base, email):
+    return f"""<section class="subhero"><div class="wrap"><h1>Privacy policy</h1><p class="lead">Last updated {LAST_UPDATED}</p></div></section>
+<div class="wrap prose-page">
+<p>This policy explains what information {site} ({base}) collects, why, and the choices you have. We keep data collection to the minimum needed to run the site.</p>
+
+<h2>Who is responsible</h2>
+<p>{site} is run by an independent researcher. For any privacy question or request, email <a href="mailto:{email}">{email}</a>.</p>
+
+<h2>Information we collect</h2>
+<ul>
+<li><strong>When you browse:</strong> our hosting provider, Cloudflare, processes technical data such as your IP address, browser type and the pages you request, to deliver the site and protect it from attacks. We see only anonymous, aggregated statistics (for example, the number of visits per page). We do not use this data to identify you.</li>
+<li><strong>When you subscribe to our newsletter:</strong> your email address, used only to send you new positions. Every email has an unsubscribe link.</li>
+<li><strong>When you order a service or contact us:</strong> your name, email address, the documents you choose to share (such as your CV) and your message. We use them only to deliver the service you asked for and to reply to you.</li>
+<li><strong>Payments:</strong> handled by our payment provider (Stripe). We never see or store your card details.</li>
+</ul>
+<p>We do not ask for, and you should not send us, sensitive information such as passport numbers or health data.</p>
+
+<h2>Cookies and advertising</h2>
+<p>The site itself works without tracking cookies. Your filter choices and whether you closed the cookie notice are stored in your own browser only.</p>
+<p>We use or may use Google AdSense to show advertisements. When ads are shown:</p>
+<ul>
+<li>Third-party vendors, including Google, use cookies to serve ads based on your previous visits to this website or other websites.</li>
+<li>Google's use of advertising cookies enables it and its partners to serve ads to you based on your visits to this site and/or other sites on the internet.</li>
+<li>You may opt out of personalised advertising by visiting <a href="https://adssettings.google.com" rel="noopener" target="_blank">Google Ads Settings</a>. You can also opt out of some third-party vendors' use of cookies for personalised advertising at <a href="https://www.aboutads.info/choices/" rel="noopener" target="_blank">www.aboutads.info</a>.</li>
+<li>Visitors in the European Economic Area, the United Kingdom and Switzerland are asked for consent before personalised ads or advertising cookies are used, through a consent message that lets you accept, reject or manage your choices.</li>
+</ul>
+<p>Learn more in <a href="https://policies.google.com/technologies/partner-sites" rel="noopener" target="_blank">how Google uses information from sites that use its services</a>.</p>
+
+<h2>Other services we use</h2>
+<ul>
+<li><strong>Cloudflare</strong> (hosting, security, privacy-friendly visitor statistics)</li>
+<li><strong>Google Fonts</strong> (text fonts loaded from Google's servers)</li>
+<li><strong>Google AdSense</strong> (advertising, once active)</li>
+<li><strong>Stripe</strong> (payments for services)</li>
+<li>An email newsletter and form provider, if you subscribe or use our forms</li>
+</ul>
+<p>Each provider handles data under its own privacy policy. Some are based outside the European Union and use legally recognised safeguards for international transfers.</p>
+
+<h2>Why we may use your data (legal basis)</h2>
+<p>We process your data to deliver a service you requested (contract), to run and secure the site (legitimate interest), and for newsletters and personalised ads only with your consent, which you can withdraw at any time.</p>
+
+<h2>How long we keep it</h2>
+<p>Service documents are deleted within 90 days after delivery unless you ask us to keep them. Order and payment records are kept as long as tax law requires. Newsletter addresses are kept until you unsubscribe.</p>
+
+<h2>Your rights</h2>
+<p>You can ask to see, correct, delete or receive a copy of your personal data, object to its use, or withdraw consent. Email <a href="mailto:{email}">{email}</a> and we will reply within 30 days. If you are in the EU, you also have the right to complain to your national data protection authority.</p>
+
+<h2>Children</h2>
+<p>This site is intended for university graduates and researchers. It is not directed at children under 16, and we do not knowingly collect their data.</p>
+
+<h2>Changes</h2>
+<p>We will update this page if our practices change, and show the new date at the top.</p>
+</div>"""
+
+
+def terms(site, base, email, cur):
+    return f"""<section class="subhero"><div class="wrap"><h1>Terms of use</h1><p class="lead">Last updated {LAST_UPDATED}</p></div></section>
+<div class="wrap prose-page">
+<p>By using {site} ({base}) you agree to these terms. If you do not agree, please do not use the site.</p>
+
+<h2>About the listings</h2>
+<ul>
+<li>We summarise publicly advertised PhD and postdoctoral positions in our own words and link to the official announcement. We are not the employer and take no part in any selection or hiring decision.</li>
+<li>We check listings carefully, but details such as deadlines, salaries and eligibility can change or contain errors. The official announcement is always the final word. Always confirm details there before applying.</li>
+<li>We do not charge applicants for listings and never ask for payment to apply for a position. If anyone claiming to be us asks for money to secure a position, it is a scam. Please report it to us.</li>
+</ul>
+
+<h2>Paid application services</h2>
+<ul>
+<li>Our CV review, cover letter, research proposal and application package services give feedback and writing help. They do not guarantee admission, an interview, funding or a job offer.</li>
+<li>Delivery times start once payment is received and we have all the documents we need. If we expect a delay, we will tell you before the deadline.</li>
+<li>Each service includes the number of revisions stated on the <a href="services.html">services page</a>.</li>
+<li>You are responsible for the accuracy of the information in your documents. We will not invent qualifications, publications or experience.</li>
+</ul>
+
+<h2>Refund policy</h2>
+<ul>
+<li><strong>Before work starts:</strong> full refund on request.</li>
+<li><strong>If we miss the promised delivery time</strong> without agreeing a new date with you: full refund on request.</li>
+<li><strong>After delivery:</strong> if you are not satisfied, tell us within 7 days. We will revise the work once more free of charge; if that does not resolve it, we will offer a partial refund.</li>
+<li>Refunds go back to the original payment method, normally within 10 working days. Prices are shown in euros ({cur}) and include any fees.</li>
+</ul>
+<p>To request a refund, email <a href="mailto:{email}">{email}</a> with your order details.</p>
+
+<h2>Acceptable use</h2>
+<p>Do not copy the site's content in bulk, scrape it automatically at a harmful rate, attempt to break its security, or use it for anything unlawful.</p>
+
+<h2>Content and copyright</h2>
+<p>Our summaries, guides and design belong to {site}. Facts about positions and the original announcements belong to the institutions that published them. If you represent an institution and want a listing corrected or removed, email us and we will act within two working days.</p>
+
+<h2>Links to other websites</h2>
+<p>We link to university and institute websites and other external pages. We are not responsible for their content, availability or privacy practices.</p>
+
+<h2>Liability</h2>
+<p>The site is provided as it is. To the extent the law allows, we are not liable for losses arising from reliance on listing information, missed deadlines or decisions made by institutions. Nothing in these terms limits rights you have under consumer law.</p>
+
+<h2>Changes</h2>
+<p>We may update these terms and will show the date of the latest version at the top of this page.</p>
+
+<h2>Contact</h2>
+<p><a href="mailto:{email}">{email}</a></p>
+</div>"""
+
+
+def contact(site, email, form_action, whatsapp):
+    action = f'action="{form_action}" method="post"' if form_action else f'action="mailto:{email}" method="post" enctype="text/plain"'
+    wa = f'<li>WhatsApp: <a href="https://wa.me/{whatsapp}">message us</a></li>' if whatsapp else ""
+    return f"""<section class="subhero"><div class="wrap"><h1>Contact us</h1><p class="lead">Questions about a listing, a service order, a correction or a takedown request. We usually reply within one working day.</p></div></section>
+<div class="wrap">
+  <section class="order">
+    <div>
+      <h2>Ways to reach us</h2>
+      <ul>
+        <li>Email: <a href="mailto:{email}">{email}</a></li>
+        {wa}
+      </ul>
+      <h3>Institutions</h3>
+      <p>If you published a position and want it corrected or removed, send us the listing link. We act within two working days.</p>
+      <h3>Applicants</h3>
+      <p>We cannot answer questions on behalf of universities. For questions about a specific position, contact the person named in the official announcement.</p>
+    </div>
+    <form class="order-form" {action}>
+      <label>Your name<input name="name" required autocomplete="name"></label>
+      <label>Email<input name="email" type="email" required autocomplete="email"></label>
+      <label>Subject<select name="subject"><option>Question about a listing</option><option>Service order</option><option>Correction or takedown</option><option>Partnership or advertising</option><option>Other</option></select></label>
+      <label>Message<textarea name="message" rows="6" required></textarea></label>
+      <button class="btn btn-sun" type="submit">Send message</button>
+      <p class="muted small">By sending this form you agree that we use your details to reply to you, as described in our <a href="privacy.html">privacy policy</a>.</p>
+    </form>
+  </section>
+</div>"""
