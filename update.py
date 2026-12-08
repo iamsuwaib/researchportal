@@ -77,17 +77,23 @@ def main():
         shutil.move(str(f), dest / f"{TODAY}-{f.name}")
 
     if "--check-links" in sys.argv:
-        for p in db:
+        from concurrent.futures import ThreadPoolExecutor
+
+        def check(p):
             url = p.get("official_url") or p.get("source_url")
             try:
-                req = urllib.request.Request(url, method="GET", headers={"User-Agent": "Mozilla/5.0 ResearchPortal link check"})
-                with urllib.request.urlopen(req, timeout=20) as r:
-                    p["link_ok"] = r.status < 400
-            except Exception as exc:  # network errors are reported, not fatal
+                req = urllib.request.Request(url, method="GET", headers={"User-Agent": "Mozilla/5.0 ResearchScholarships link check"})
+                with urllib.request.urlopen(req, timeout=12) as r:
+                    return p, r.status < 400
+            except Exception as exc:  # only a definite 404/410 retires a listing
                 code = getattr(exc, "code", None)
-                p["link_ok"] = False if code in (404, 410) else p.get("link_ok", True)
-            if p["link_ok"] is False:
-                print(f"  dead link: {url}")
+                return p, (False if code in (404, 410) else p.get("link_ok", True))
+
+        with ThreadPoolExecutor(max_workers=16) as pool:
+            for p, ok in pool.map(check, db):
+                p["link_ok"] = ok
+                if ok is False:
+                    print(f"  dead link: {p.get('official_url') or p.get('source_url')}")
 
     DB.write_text(json.dumps(db, ensure_ascii=False, indent=1), encoding="utf-8")
     print(f"{len(files)} file(s): {added} added, {updated} updated, {rejected} rejected. Database now has {len(db)} positions.")
