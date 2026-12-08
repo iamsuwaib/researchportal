@@ -18,7 +18,7 @@ OPENAI_STYLE = {  # name: (endpoint, key env, default models in order of prefere
     "mistral": ("https://api.mistral.ai/v1/chat/completions", "MISTRAL_API_KEY",
                 M.get("mistral", ["mistral-medium-latest", "mistral-small-latest"])),
     "cloudflare": ("https://api.cloudflare.com/client/v4/accounts/{acct}/ai/v1/chat/completions", "CLOUDFLARE_API_TOKEN",
-                   M.get("cloudflare", ["@cf/meta/llama-3.3-70b-instruct-fp8-fast"])),
+                   M.get("cloudflare", ["@cf/deepseek-ai/deepseek-v4-flash-0731", "@cf/meta/llama-3.3-70b-instruct-fp8-fast"])),
 }
 GEMINI_MODELS = M.get("gemini", CFG.get("gemini_models", ["gemini-flash-latest", "gemini-flash-lite-latest"]))
 WRITE_ORDER = CFG.get("ai_write_order", ["groq", "cerebras", "mistral", "cloudflare", "gemini"])
@@ -49,8 +49,14 @@ def _openai(name, prompt, max_tokens=4000):
     for model in models:
         try:
             body = {"model": model, "messages": [{"role": "user", "content": prompt}],
-                    "temperature": 0.4, "max_tokens": max_tokens}
-            data = _post(url, body, {"Authorization": f"Bearer {key}"})
+                    "temperature": 0.4, "max_tokens": max_tokens, "response_format": {"type": "json_object"}}
+            try:
+                data = _post(url, body, {"Authorization": f"Bearer {key}"})
+            except urllib.error.HTTPError as exc:
+                if exc.code != 400:
+                    raise
+                body.pop("response_format")  # this model has no strict JSON mode: ask without it
+                data = _post(url, body, {"Authorization": f"Bearer {key}"})
             return data["choices"][0]["message"]["content"], f"{name}:{model}"
         except urllib.error.HTTPError as exc:
             msg = exc.read().decode("utf-8", "replace")[:200].replace("\n", " ")
@@ -131,4 +137,10 @@ def parse_json(text):
     if start < 0:
         raise ValueError("no JSON")
     end = max(text.rfind("}"), text.rfind("]"))
-    return json.loads(text[start:end + 1])
+    chunk = text[start:end + 1]
+    try:
+        return json.loads(chunk)
+    except json.JSONDecodeError:
+        chunk = re.sub(r",\s*([}\]])", r"\1", chunk)          # trailing commas
+        chunk = re.sub(r"[\x00-\x08\x0b\x0c\x0e-\x1f]", " ", chunk)  # stray control characters
+        return json.loads(chunk, strict=False)

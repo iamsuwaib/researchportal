@@ -20,7 +20,8 @@ FIELDS = ["Life Sciences & Medicine", "Computer Science & AI", "Engineering", "P
 
 PROMPT = """You write long, detailed, easy-to-read write-ups of academic job ads for international PhD students and postdocs.
 Cover EVERY fact in the ad so a reader needs nothing else, but write entirely IN YOUR OWN WORDS in simple, friendly English
-for non-native speakers. Never copy sentences or phrases from the ad. Keep facts exact (numbers, names, dates, documents, emails).
+for non-native speakers. Never copy sentences or phrases from the ad: never reuse more than 8 words in a row from it
+(names of the institution, project, programme and documents are fine). Rephrase everything. Keep facts exact (numbers, names, dates, documents, emails).
 Translate non-English ads into English. Never invent anything; leave out what the ad does not say.
 If the ad is closed, expired, or not a PhD/postdoc/research position, return {{"status":"skip"}}.
 
