@@ -19,7 +19,7 @@ MIN_DAYS_LEFT = 3          # skip ads closing sooner than this
 ROLLING_MAX_AGE = 45       # feeds without deadlines: keep items this many days after posting
 
 PHD = re.compile(r"\b(phd|ph\.d|doctoral|studentship|doctorate|predoc|pre-doc|dphil|mphil/phd)\b", re.I)
-POSTDOC = re.compile(r"\b(post-?doc\w*|postdoctoral|research (fellow|associate)|research scientist)\b", re.I)
+POSTDOC = re.compile(r"\b(post[- ]?doc\w*|post[- ]doctoral|postdoctoral|research (fellow|associate)|research scientist)\b", re.I)
 SKIP = re.compile(r"\b(self-funded|self funded|technician|administrator|lecturer|professor|manager|assistant(?! professor)|officer)\b", re.I)
 
 FIELD_WORDS = [
@@ -98,7 +98,7 @@ def parse_feed(xml_text, feed):
         text = f"{title} {desc}"
         if not title or not link.startswith("http") or SKIP.search(title):
             continue
-        kind = feed.get("type") or ("PhD" if PHD.search(title) else "Postdoc" if POSTDOC.search(title) else None)  # title only, to avoid admin jobs that mention postdocs
+        kind = feed.get("type") or ("Postdoc" if POSTDOC.search(title) else "PhD" if PHD.search(title) else None)  # title only, to avoid admin jobs that mention postdocs
         if not kind:
             continue
         posted = ""
