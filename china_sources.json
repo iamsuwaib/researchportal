@@ -1,0 +1,6 @@
+[
+ {"name": "boshihoujob.com", "host": "boshihoujob.com", "enabled": true,
+  "list_pages": ["http://www.boshihoujob.com/", "http://www.boshihoujob.com/zhaopin/", "http://www.boshihoujob.com/news/"]},
+ {"name": "gaoxiaojob.com", "host": "gaoxiaojob.com", "enabled": true,
+  "list_pages": ["https://boshihou.gaoxiaojob.com/gonggao", "https://boshihou.gaoxiaojob.com/"]}
+]

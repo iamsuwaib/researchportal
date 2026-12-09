@@ -40,6 +40,9 @@ jobs:
         continue-on-error: true
         run: python china_boards.py
 
+      - name: Import China postdoc announcements (free, no AI)
+        run: python china_import.py
+
       - name: Discover new positions worldwide (Gemini + Google Search, verified)
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
