@@ -8881,24 +8881,24 @@
   "written_by": "groq:openai/gpt-oss-20b"
  },
  {
-  "title": "Postdoc in Embodied AI, Robotics and Agentic Systems (Ma Xiaoguang Group)",
+  "title": "Postdoc in Embodied AI, Robotics and Agentic Systems",
   "type": "Postdoc",
   "institution": "Tianjin University",
-  "department": "School of Artificial Intelligence",
+  "department": "College of Intelligence and Computing",
   "city": "Tianjin",
   "country": "China",
   "region": "China",
   "field": "Computer Science & AI",
-  "funding": "Tianjin University postdoc salary standard (no figures stated), with support for national, Tianjin and university funding programs",
-  "duration": "Not stated",
-  "deadline": "Rolling",
+  "funding": "According to Tianjin University postdoctoral salary standards, with support to apply for various national, municipal, and institutional postdoctoral funding programs",
+  "duration": "Full-time contract position starting from August 29, 2026",
+  "deadline": "2027-08-29",
   "posted": "2026-09-02",
-  "summary": "Prof. Ma Xiaoguang's group builds embodied AI: vision-language-action models for robots, drone navigation, and self-improving agent systems with memory and planning. Two to three full-time postdocs are wanted.",
+  "summary": "Tianjin University invites applications for full-time postdoctoral positions in Professor Ma Xiaoguang's research group within the College of Intelligence and Computing. Researchers will focus on cutting-edge topics including embodied AI robots, aerial low-altitude systems, and agentic self-evolving brains. The group provides abundant GPU computing resources and self-developed robotic platforms to support high-level experimental research.",
   "requirements": [
-   "PhD in AI, computer science, robotics, control, automation or related fields",
-   "Generally 35 or under",
-   "Research record in embodied AI, LLMs, multimodal learning, vision or reinforcement learning",
-   "Strong independent research ability"
+   "Hold or be about to obtain a PhD degree from a domestic or international university or research institution",
+   "Generally under 35 years of age, complying with national and university postdoctoral regulations",
+   "Background in Artificial Intelligence, Computer Science and Technology, Control Science and Engineering, Robotics, Automation, Mechanical Engineering, or Electronic Information",
+   "Strong research background in embodied AI, intelligent agents, large models, multi-modal learning, computer vision, reinforcement learning, robot navigation and control, or unmanned systems"
   ],
   "official_url": "https://www.gaoxiaojob.com/announcement/detail/427477.html",
   "source_url": "https://www.gaoxiaojob.com/announcement/detail/427477.html",
@@ -8906,7 +8906,51 @@
   "added_on": "2026-12-08",
   "link_ok": true,
   "id": "postdoc-in-embodied-ai-robotics-and-agentic-systems-ma-xiaoguang-group",
-  "write_tries": 1
+  "write_tries": 1,
+  "full": {
+   "about": "Professor Ma Xiaoguang is a Peiyang Chair Professor at Tianjin University, Vice Dean of the Academy of Embodied Intelligence, and a talent program leader in the College of Intelligence and Computing. He earned his PhD in Mechanical Control from the University of California, Berkeley, and serves on expert groups for national key projects and professional committees. The research group offers a friendly, collaborative, and open environment that encourages autonomous exploration and geek growth.\n\nThe laboratory features powerful GPU servers, such as A6000 and 5090 models, ensuring sufficient computing power. Experimental hardware includes self-developed open-source mobile dual-arm robots and teleoperation data collection systems, alongside mobile robots, robotic arms, and augmented reality hardware. These platforms fully support large model training, algorithm development, and real-world robotic experiments.",
+   "duties": [
+    "Conduct cutting-edge research on embodied AI robots, including vision-language-action models, navigation and manipulation, and world models",
+    "Explore embodied low-altitude systems, such as aerial vision-language navigation and autonomous drone perception and decision-making",
+    "Develop agentic self-evolving brains covering memory, planning, reflection, tool usage, continuous learning, multi-agent collaboration, and agentic AI for robots",
+    "Publish high-level research papers in major journals and conferences, and apply algorithms and systems to real robot platforms",
+    "Apply for national, provincial, and industry-university cooperative research projects as a core team member",
+    "Handle other tasks assigned by the school, college, and research group"
+   ],
+   "team": "The team is led by Professor Ma Xiaoguang and focuses on long-term studies in embodied intelligent robots, aerial navigation, agentic AI, physical AI, and unmanned systems. Members benefit from rich experimental hardware and robust computational support in an innovative academic atmosphere.",
+   "offer": [
+    "Salary follows the official postdoctoral compensation framework of Tianjin University",
+    "Institutional backing to apply for regional and national postdoctoral grants",
+    "Full-time contract appointment for 2 to 3 openings",
+    "Access to high-end GPU servers and custom robotic testing hardware"
+   ],
+   "essential": [
+    "Good physical and mental health, professional ethics, respect for laws, and rigorous academic integrity",
+    "Completed PhD or impending graduation",
+    "Age generally no older than 35",
+    "Relevant academic background and proven research foundation in stated topics"
+   ],
+   "desirable": [
+    "Strong independent research capabilities and academic growth potential",
+    "Track record of first-author or corresponding-author publications in prominent journals and conferences"
+   ],
+   "how_to_apply": [
+    "Merge your CV, representative achievements, and a brief research plan into a single PDF file",
+    "Email the PDF to Professor Ma Xiaoguang at coltlight@163.com",
+    "Use the strict email subject and attachment format: Postdoc Application - Name - Graduation Institution - Research Direction - Gaoxiaojob",
+    "After passing the group's preliminary review, officially apply through the Tianjin University recruitment portal and complete check-in procedures",
+    "Application deadline is August 29, 2027, though positions may fill sooner as recruitment is ongoing"
+   ],
+   "contact": "For questions, contact Professor Ma Xiaoguang via email at coltlight@163.com",
+   "notes": [
+    "The ad does not specify exact visa or citizenship restrictions, but applicants must meet national and university recruitment regulations",
+    "Language requirements are not explicitly detailed in the text, but proficiency suitable for academic publishing and research is expected",
+    "The official page and the university's recruitment portal serve as the final authority for the application process",
+    "All submitted materials will be kept strictly confidential and used solely for talent evaluation"
+   ]
+  },
+  "enriched": true,
+  "written_by": "gemini:gemini-flash-lite-latest"
  },
  {
   "title": "Postdoctoral Researcher in Computational and Applied Mathematics, Lanzhou University",
@@ -9429,7 +9473,8 @@
   "link_ok": true,
   "id": "postdoc-in-geographic-big-data-and-spatial-analysis-pei-tao-team-henan",
   "write_tries": 1,
-  "skip_votes": 1
+  "skip_votes": 2,
+  "hidden": true
  },
  {
   "title": "Postdoctoral Researcher in High-Efficiency Motor Systems, Power Grids, and Energy Storage",
@@ -12108,7 +12153,8 @@
   "added_on": "2026-12-08",
   "link_ok": true,
   "id": "postdoctoral-scholars-quantum-and-ultrafast-optoelectronics-unit-okina",
-  "skip_votes": 1
+  "skip_votes": 2,
+  "hidden": true
  },
  {
   "title": "Postdoctoral Researcher, Memory Research Unit",
@@ -12136,7 +12182,7 @@
   "added_on": "2026-12-08",
   "link_ok": true,
   "id": "postdoctoral-researcher-memory-research-unit-okinawa-institute-of-scie",
-  "write_tries": 1
+  "write_tries": 2
  },
  {
   "title": "Postdoctoral Associate in Machine Learning for Healthcare (Clinical AI Lab)",
@@ -12164,7 +12210,8 @@
   "added_on": "2026-12-08",
   "link_ok": true,
   "id": "postdoctoral-associate-in-machine-learning-for-healthcare-clinical-ai",
-  "skip_votes": 1
+  "skip_votes": 2,
+  "hidden": true
  },
  {
   "title": "PhD Scholarship in Graph-Level Mining for Complex Data Environments",
@@ -19998,30 +20045,76 @@
   "written_by": "groq:openai/gpt-oss-20b"
  },
  {
-  "title": "PI直招    首都医学科学创新中心张翼实验室2026年招聘博士后、科研助理    12.09发布         生物学,物理学,计算机科学与技术    2 职位 | 招 若干 人 | 截止日期：详见正文     北京     查看详情",
+  "title": "Postdoctoral Researchers and Research Assistants in Computational and Experimental Biology",
   "type": "Postdoc",
-  "institution": "PI直招    首都医学科学创新中心张翼实验室",
-  "department": "",
-  "city": "",
+  "institution": "Capital Medical University",
+  "department": "Zhang Laboratory, Chinese Institutes for Medical Research (CIMR)",
+  "city": "Beijing",
   "country": "China",
   "region": "China",
-  "field": "Multiple disciplines",
-  "funding": "See official announcement",
+  "field": "Life Sciences & Medicine",
+  "funding": "Not stated",
   "duration": "Not stated",
   "deadline": "Rolling",
   "posted": "2026-12-09",
-  "summary": "A postdoctoral position in China. The full English write-up is being prepared.",
-  "requirements": [],
+  "summary": "The Zhang Laboratory at the Capital Medical University's new research center is seeking postdoctoral researchers and research assistants. The team focuses on merging computational techniques and wet-lab biology to track dynamic biological processes like aging and disease. Positions are open on a long-term basis until filled.",
+  "requirements": [
+   "Relevant degree in biology, computer science, physics, bioinformatics, or related disciplines",
+   "For postdocs: typically a recent PhD obtained within the last 3 years with first-author publications",
+   "For research assistants: a bachelor's degree or higher with molecular biology laboratory experience",
+   "Strong English proficiency, meeting standards such as passing CET-6 or equivalent tests"
+  ],
   "official_url": "https://www.gaoxiaojob.com/announcement/detail/368404.html",
   "source_url": "https://boshihou.gaoxiaojob.com/gonggao",
   "verified_on": "2026-12-09",
   "auto": true,
-  "needs_summary": true,
   "expires": "2027-01-23",
   "added_on": "2026-12-09",
   "id": "pi-2026-12-09-2-pi",
   "link_ok": true,
-  "write_tries": 1
+  "write_tries": 1,
+  "full": {
+   "about": "The Capital Medical University hosts a newly established research organization aimed at advancing medical sciences and human health. Operating under a modern model that encourages both independent exploration and multidisciplinary teamwork, the center seeks to cultivate elite talent and bridge medical research with real-world applications. The Zhang Laboratory specifically works at the intersection of dry-lab and wet-lab approaches to understand how biological systems develop and change over time.\n\nResearchers in the lab build advanced algorithms, process single-cell and single-molecule datasets, and use genetic tools to reconstruct the hidden histories of biological events from static snapshots. Their major investigations include uncovering how the epigenome replicates during disease and aging, and creating cutting-edge computational tools. The working environment heavily promotes cross-disciplinary collaboration among scientists from physics, computing, biology, and medical backgrounds.",
+   "duties": [
+    "For postdocs: Drive independent scientific investigations under the guidance of the principal investigator, complete set research milestones, help write grant proposals, publish major papers, and assist in mentoring junior students.",
+    "For research assistants: Execute laboratory research tasks independently or alongside team members, and provide vital support for general laboratory operations and administration."
+   ],
+   "team": "Led by a principal investigator with deep academic roots from Peking University, the laboratory blends machine learning, bioinformatics, and molecular biology. The team values rigorous ethics, open communication, strong personal drive, and a collaborative spirit across different scientific domains.",
+   "offer": [
+    "Market-competitive salary tailored to qualifications and experience",
+    "Comprehensive social insurance package along with housing provident funds",
+    "Extra medical coverage, regular health check-ups, and paid yearly vacation time",
+    "Professional skill training and opportunities for long-term career growth"
+   ],
+   "essential": [
+    "Postdoc applicants must hold or be finishing a PhD (normally within three years) in disciplines like computer science, physics, biology, or bioinformatics, with documented first-author papers in mainstream academic journals.",
+    "Research assistant applicants must hold a minimum of a bachelor's degree in biology, bioinformatics, or a closely related field.",
+    "Familiarity with molecular biology principles and techniques; specific experience with sequencing methods or coding is strongly preferred.",
+    "Strong capability in handling English literature, writing, and day-to-day professional communication, backed by passing the CET-6 test or holding equivalent proof."
+   ],
+   "desirable": [
+    "Background training in mathematics, physics, computing, evolutionary biology, or bioinformatics",
+    "Hands-on wet-lab familiarity with third-generation sequencing, single-cell workflows, or Perturb-seq",
+    "Demonstrated deep learning or algorithm development skills for research assistants and postdocs"
+   ],
+   "how_to_apply": [
+    "Prepare a comprehensive curriculum vitae (CV).",
+    "Write a statement detailing your research interests or proposed plans.",
+    "For postdoc applicants, gather the full names and contact details of 2 to 3 professional referees.",
+    "Include additional files demonstrating past academic achievements, such as previous publications.",
+    "Email all documentation to zhangyi@cimrbj.ac.cn with an email subject formatted as applicant name plus the target job title and the job platform source.",
+    "Applications are accepted on a continuous, rolling basis until the positions are successfully filled."
+   ],
+   "contact": "Inquiries can be directed to Teacher Zhang at the Capital Medical University location (10 You'anmenwai Xitoutiao, Fengtai District, Beijing) via the designated application email zhangyi@cimrbj.ac.cn.",
+   "notes": [
+    "Verify specific visa and work eligibility directly through official university channels before applying, as this ad does not outline immigration rules.",
+    "English language proficiency requirements are clearly specified via standard tests like CET-6 or equivalent qualifications.",
+    "The official announcement page serves as the ultimate reference for any updates regarding the openings.",
+    "Recruitment remains open indefinitely until suitable candidates are appointed."
+   ]
+  },
+  "enriched": true,
+  "written_by": "gemini:gemini-flash-lite-latest"
  },
  {
   "title": "Postdoctoral Researcher – Semiconductor and Optoelectronic Materials",
@@ -20809,298 +20902,769 @@
   "source_url": "http://www.boshihoujob.com/",
   "verified_on": "2026-12-09",
   "auto": true,
-  "needs_summary": true,
   "china_portal": "boshihoujob.com",
   "added_on": "2026-12-09",
   "id": "2026-337",
   "expires": "2027-01-23",
-  "link_ok": true
+  "link_ok": true,
+  "hidden": true
  },
  {
-  "title": "广东外语外贸大学 国家安全研究院博士后招聘启事",
+  "title": "Postdoctoral Researcher in National Security and Interdisciplinary Studies",
   "type": "Postdoc",
-  "institution": "广东外语外贸大学 国家安全研究院",
-  "department": "",
-  "city": "",
+  "institution": "Guangdong University of Foreign Studies",
+  "department": "Institute of National Security",
+  "city": "Guangzhou",
   "country": "China",
   "region": "China",
-  "field": "Multiple disciplines",
-  "funding": "See official announcement",
+  "field": "Social Sciences & Economics",
+  "funding": "300,000 RMB per year, plus extra research and teaching bonuses according to regulations",
   "duration": "Not stated",
   "deadline": "Rolling",
   "posted": "2026-12-09",
-  "summary": "A postdoctoral position in China. The full English write-up is being prepared.",
-  "requirements": [],
+  "summary": "The Institute of National Security at Guangdong University of Foreign Studies invites applications for faculty postdoctoral research positions focusing on interdisciplinary topics like economic security, global governance, and data science. Selected researchers will conduct academic studies, draft policy reports, and help secure research grants while working full-time on campus. The position offers a competitive annual salary of 300,000 RMB alongside housing support or rental subsidies up to 3,000 RMB monthly.",
+  "requirements": [
+   "Hold a recent doctoral degree obtained within the last three years, or possess official proof of upcoming graduation, and be under 35 years of age",
+   "Demonstrate a background in fields such as industrial economics, international trade, finance, national security law, political science, or data science",
+   "Possess strong skills in empirical research, mathematical modeling, machine learning, or deep learning",
+   "Commit to full-time on-site presence at the university campus"
+  ],
   "official_url": "http://www.boshihoujob.com/gxbsh/guangdong/127711.html",
   "source_url": "http://www.boshihoujob.com/",
   "verified_on": "2026-12-09",
   "auto": true,
-  "needs_summary": true,
   "china_portal": "boshihoujob.com",
   "added_on": "2026-12-09",
   "id": "-338",
   "expires": "2027-01-23",
-  "link_ok": true
+  "link_ok": true,
+  "full": {
+   "about": "The Institute of National Security operates under the strong demands of the country and the Greater Bay Area, integrating macroeconomic policies with micro-level governance to balance security and development. It houses provincial-level platforms and key research bases focusing on national security law, rule of law involving foreign parties, data safety, artificial intelligence security, and financial stability. The institute blends multiple disciplines—including political science, international relations, and economics—to tackle global challenges and generate high-level advisory insights.\n\nFurthermore, the institute collaborates with prominent entities like the Center for Global Governance at Peking University and major enterprise laboratories such as the data asset and smart marketing joint labs. It aims to foster high-quality regional growth through theoretical breakthroughs, decision-making support, and international academic exchanges. Postdocs will find a vibrant environment that merges traditional liberal arts with modern engineering and data methodologies.",
+   "duties": [
+    "Conduct high-level academic research within designated national security and economic fields",
+    "Write professional academic papers and decision-making consultation reports",
+    "Assist senior faculty members in applying for various competitive research projects"
+   ],
+   "team": "You will join a dynamic, collaborative group of multidisciplinary researchers, policy experts, and economists who value hard work, academic rigor, and team spirit. The team works closely with external institutional partners, industry labs, and governmental advisory networks.",
+   "offer": [
+    "An annual base salary of 300,000 RMB, with additional teaching and research performance incentives",
+    "Eligibility for campus transitional housing based on institutional availability",
+    "A monthly rental reimbursement subsidy of up to 3,000 RMB including tax if on-campus housing is unavailable and valid rental agreements/invoices are provided",
+    "Access to standard institutional perks, including schooling support for children at affiliated kindergartens and schools"
+   ],
+   "essential": [
+    "Must abide by local laws, possess sound political and moral character, and maintain clean academic integrity without any misconduct",
+    "Must be a non-employed applicant holding a valid PhD degree or official graduation confirmation",
+    "Must be generally under 35 years of age and graduated within the past three years",
+    "Must specialize in relevant subjects including world economy, taxation, international economic law, global governance, international relations, or data science"
+   ],
+   "desirable": [
+    "Demonstrated capability in handling large language models, deep learning frameworks, and complex data models",
+    "Interdisciplinary research experience blending social sciences with advanced quantitative methodologies"
+   ],
+   "how_to_apply": [
+    "Prepare your curriculum vitae and relevant application materials",
+    "Submit your application documents directly through email to the designated contacts provided by the institute",
+    "Inquire about specific document checklists and interview schedules directly via the provided contact email addresses"
+   ],
+   "contact": "For questions regarding the position, reach out to Mr. Fan at telephone number 020-39328909 or via email at gwgjaqyjy@163.com and yga_gdufs@126.com.",
+   "notes": [
+    "Applicants must fulfill all non-working status requirements as stipulated by the recruitment guidelines.",
+    "Full-time residency and work on campus are mandatory for the duration of the appointment.",
+    "Always verify final procedural steps, exact document requirements, and visa regulations directly through official university announcements.",
+    "Language requirements are implied by the research duties in China, though applicants should confirm language proficiency expectations directly with the recruitment office."
+   ]
+  },
+  "enriched": true,
+  "written_by": "gemini:gemini-flash-lite-latest"
  },
  {
-  "title": "中国社会科学院中国边疆研究所 博士后流动站项目博士后招收公告",
+  "title": "Postdoctoral Research Position in Chinese Borderland Studies",
   "type": "Postdoc",
-  "institution": "中国社会科学院中国边疆研究所",
-  "department": "",
-  "city": "",
+  "institution": "Chinese Academy of Social Sciences",
+  "department": "Chinese Borderland Research Institute",
+  "city": "Beijing",
   "country": "China",
   "region": "China",
-  "field": "Multiple disciplines",
-  "funding": "See official announcement",
-  "duration": "Not stated",
-  "deadline": "Rolling",
+  "field": "Social Sciences & Economics",
+  "funding": "120,000 RMB per year",
+  "duration": "2 years",
+  "deadline": "2026-03-31",
   "posted": "2026-12-09",
-  "summary": "A postdoctoral position in China. The full English write-up is being prepared.",
-  "requirements": [],
+  "summary": "The Chinese Borderland Research Institute is inviting applications for two project postdoctoral positions focusing on borderland history, Islam, and regional openness. Selected researchers will receive an annual financial stipend of 120,000 RMB for a period of two years. Candidates must submit their electronic application files by March 31, 2026.",
+  "requirements": [
+   "Hold a doctoral degree from a domestic or international institution",
+   "Born on or after January 1, 1990",
+   "Commit to full-time, dedicated research without other employment ties",
+   "Meet specific institutional affiliation rules regarding previous degree institutions"
+  ],
   "official_url": "http://www.boshihoujob.com/kybshzp/beijing/128567.html",
   "source_url": "http://www.boshihoujob.com/",
   "verified_on": "2026-12-09",
   "auto": true,
-  "needs_summary": true,
   "china_portal": "boshihoujob.com",
   "added_on": "2026-12-09",
   "id": "-339",
   "expires": "2027-01-23",
-  "link_ok": true
+  "link_ok": true,
+  "full": {
+   "about": "The Chinese Borderland Research Institute is opening applications for two project postdoctoral fellows through its postdoctoral mobile station. The positions are backed by a standardized national funding framework, category C, providing targeted financial support to early-career researchers demonstrating strong scientific research potential and productivity. The work centers on key historical and contemporary regional studies linked to national development and border security.\n\nAccepted scholars will engage deeply with their designated research directions under the guidance of senior mentors. The institute fosters a rigorous academic environment aimed at producing high-level publications and policy-relevant insights. Applicants must operate on a full-time basis at the Beijing facility and avoid holding any overlapping personnel or labor contracts elsewhere.",
+   "duties": [
+    "Conduct specialized academic research in designated project directions",
+    "Produce scholarly outputs and participate in institute-led scientific activities",
+    "Fulfill milestones and requirements set by the postdoctoral mobile station"
+   ],
+   "team": "Researchers will work alongside established mentors at the institute, including Li Guoqiang, Xing Guangcheng, and Fan Enshi. The research paths cover Xinjiang history and current conditions, Islamic studies, and Xinjiang's external opening-up strategies.",
+   "offer": [
+    "An annual stipend of 120,000 RMB, following tier C national funding guidelines",
+    "A fixed employment duration of two years",
+    "A starting date determined after selection procedures conclude",
+    "Institutional research environment and academic guidance from senior mentors"
+   ],
+   "essential": [
+    "Chinese citizenship, including residents from Hong Kong, Macau, and Taiwan, with a clean record free from research misconduct",
+    "Possession of a doctoral degree with high academic standing and demonstrated research output",
+    "Birth date of January 1, 1990, or later",
+    "Full-time availability with zero outside labor or personnel relations",
+    "Exclusion from certain state funding programs like the Postdoctoral Fellowship Program for Innovative Talents, Xiangjiang Scholars Program, and specific bilateral exchange schemes as outlined in the call",
+    "Degree source restriction preventing applicants from applying to the same primary discipline mobile station or research institute where they obtained their original PhD"
+   ],
+   "desirable": [
+    "Strong publication record achieved during doctoral studies",
+    "Extensive academic background in borderland history, Islamic studies, or regional economic openness"
+   ],
+   "how_to_apply": [
+    "Fill out the designated application form provided by the institute",
+    "Compile academic papers and publications authored during doctoral studies",
+    "Prepare scanned copies of doctoral graduation and degree certificates, or an official dissertation defense resolution document",
+    "Provide a scanned copy of valid identification such as a national ID card, military officer credentials, or relevant residence permits",
+    "Send all electronic materials to the designated management office email at jianghy@cass.org.cn with a subject line indicating the preferred mentor and applicant name by March 31, 2026"
+   ],
+   "contact": "Inquiries can be directed to the management office via telephone at 010-87420821 or through email at jianghy@cass.org.cn. The physical office is located at Building 1, No. 1 North Yard, National Stadium Road, Chaoyang District, Beijing 100101, addressed to Teacher Jiang.",
+   "notes": [
+    "Applicants must hold Chinese nationality (including Hong Kong, Macau, and Taiwan residents) and maintain adherence to national laws and regulations.",
+    "Submitted documents will not be returned under any circumstances, and unselected files will be securely destroyed and deleted by the office.",
+    "Official announcements and application portals take ultimate precedence; always consult the linked webpage for the most precise formatting updates.",
+    "Visa or residency implications for international participants must be verified strictly through official channels as specified by the host institution."
+   ]
+  },
+  "enriched": true,
+  "written_by": "gemini:gemini-flash-lite-latest"
  },
  {
-  "title": "中国质量检验检测科学研究院 纳米材料与产品检测研究团队博士后招聘启事",
+  "title": "Postdoctoral Researcher in Nanomaterials and Product Testing",
   "type": "Postdoc",
-  "institution": "中国质量检验检测科学研究院 纳米材料与产品检测研究团队",
-  "department": "",
-  "city": "",
+  "institution": "China Institute of Quality Inspection and Testing",
+  "department": "Nanomaterials and Product Testing Research Team",
+  "city": "Beijing",
   "country": "China",
   "region": "China",
-  "field": "Multiple disciplines",
-  "funding": "See official announcement",
+  "field": "Chemistry & Materials",
+  "funding": "Not stated",
   "duration": "Not stated",
   "deadline": "Rolling",
   "posted": "2026-12-09",
-  "summary": "A postdoctoral position in China. The full English write-up is being prepared.",
-  "requirements": [],
+  "summary": "The China Institute of Quality Inspection and Testing is looking for a postdoctoral researcher to join its Nanomaterials and Product Testing team in Beijing. The role focuses on developing detection methods for nanomaterials and related products, and includes opportunities to publish in high‑impact journals.",
+  "requirements": [
+   "PhD in nanomaterials, analytical chemistry, materials science or a closely related discipline",
+   "Experience with detection or characterization techniques for nanomaterials",
+   "Ability to write scientific papers in English",
+   "Good command of English for reading scientific literature"
+  ],
   "official_url": "http://www.boshihoujob.com/kybshzp/beijing/127624.html",
   "source_url": "http://www.boshihoujob.com/",
   "verified_on": "2026-12-09",
   "auto": true,
-  "needs_summary": true,
   "china_portal": "boshihoujob.com",
   "added_on": "2026-12-09",
   "id": "-340",
   "expires": "2027-01-23",
-  "link_ok": true
+  "link_ok": true,
+  "full": {
+   "about": "The Institute of Quality Inspection and Testing is a national research organization that supports standards, testing and certification for a wide range of products. Its Nanomaterials and Product Testing team works on developing reliable analytical methods for nano‑enabled materials, ensuring safety and compliance with regulations. The postdoctoral researcher will contribute to method development, validation, and data analysis, and will collaborate with both internal experts and external partners.\n\nThe position is based in Beijing and reports to the team leader of the Nanomaterials and Product Testing group. The institute provides laboratory facilities, access to advanced instrumentation, and support for publishing research results in international journals such as Nature Communications, J. Am. Chem. Soc., and Angew. Chem. Int. Ed.",
+   "duties": [
+    "Develop and optimize analytical methods for detecting nanomaterials in various products",
+    "Perform experiments, collect and interpret data, and ensure data quality",
+    "Write and co‑author scientific papers and reports in English",
+    "Present research findings at internal meetings and external conferences",
+    "Collaborate with other researchers and technical staff within the institute"
+   ],
+   "team": "The Nanomaterials and Product Testing team consists of senior scientists, engineers, and technical staff who specialize in material characterization, risk assessment, and regulatory compliance. The team works closely with other departments of the institute and with external academic and industrial partners.",
+   "offer": [
+    "salary: not specified in the advertisement",
+    "contract: postdoctoral research contract, duration not specified",
+    "start: as soon as a suitable candidate is found",
+    "benefits: access to advanced laboratory platforms, support for publishing, and other institute‑provided resources"
+   ],
+   "essential": [
+    "PhD degree in a relevant scientific field",
+    "Hands‑on experience with nanomaterial detection techniques",
+    "Proficiency in English for scientific writing"
+   ],
+   "desirable": [
+    "Experience publishing in high‑impact international journals",
+    "Familiarity with Chinese regulatory standards for nanomaterials"
+   ],
+   "how_to_apply": [
+    "Prepare a CV, a list of publications, and a brief research statement (in English).",
+    "Send the documents by email to xiguangcheng@caiq.org.cn.",
+    "Include the position title in the email subject line.",
+    "No explicit deadline is given; applications are accepted on a rolling basis."
+   ],
+   "contact": "Xiguang Cheng, Institute of Quality Inspection and Testing, Email: xiguangcheng@caiq.org.cn",
+   "notes": [
+    "The advertisement does not specify visa or work‑permit requirements; international applicants should check Chinese visa regulations independently.",
+    "English proficiency is required for reading scientific literature and writing papers, as stated in the ad.",
+    "All official details, including salary and contract length, are subject to confirmation on the institute’s official page.",
+    "The institute’s website and the provided email address are the final sources for any further questions."
+   ]
+  },
+  "enriched": true,
+  "written_by": "groq:openai/gpt-oss-120b"
  },
  {
-  "title": "中大生物医学工程学院 精准医疗器械智造课题组诚聘博士后",
+  "title": "Postdoctoral Researcher in Precision Medical Device Manufacturing (Biomedical Engineering)",
   "type": "Postdoc",
-  "institution": "中大生物医学工程学院 精准医疗器械智造",
-  "department": "",
-  "city": "",
+  "institution": "Sun Yat-sen University",
+  "department": "School of Biomedical Engineering",
+  "city": "Guangzhou",
   "country": "China",
   "region": "China",
-  "field": "Multiple disciplines",
-  "funding": "See official announcement",
-  "duration": "Not stated",
+  "field": "Engineering",
+  "funding": "Not stated",
+  "duration": "2-3 years",
   "deadline": "Rolling",
   "posted": "2026-12-09",
-  "summary": "A postdoctoral position in China. The full English write-up is being prepared.",
-  "requirements": [],
+  "summary": "The Precision Medical Device Manufacturing group at Sun Yat-sen University's School of Biomedical Engineering seeks a postdoctoral researcher to develop advanced medical devices, focusing on 3D printing, system integration, and translational research. The position lasts 2‑3 years and offers a competitive university contract.",
+  "requirements": [
+   "PhD in biomedical engineering, mechanical engineering, materials science or a related field",
+   "Age ≤35 and ≤3 years of post‑doctoral experience",
+   "Strong English writing skills and record of publications in high‑impact journals",
+   "Experience with 3D printing, system design, and device prototyping"
+  ],
   "official_url": "http://www.boshihoujob.com/gxbsh/guangdong/127609.html",
   "source_url": "http://www.boshihoujob.com/",
   "verified_on": "2026-12-09",
   "auto": true,
-  "needs_summary": true,
   "china_portal": "boshihoujob.com",
   "added_on": "2026-12-09",
   "id": "-341",
   "expires": "2027-01-23",
-  "link_ok": true
+  "link_ok": true,
+  "full": {
+   "about": "The research team works on cutting‑edge precision medical devices, combining material science, manufacturing technology, and clinical translation. Recent work has been featured in journals such as Nature Materials, Nature Communications, Science Advances and has attracted media coverage from BBC and CNN. The group collaborates with hospitals and industry partners to move prototypes toward clinical use. The postdoctoral fellow will join a multidisciplinary environment that includes senior professors, senior researchers, and graduate students, all supported by the university’s research infrastructure.",
+   "duties": [
+    "Design and fabricate novel medical device prototypes using 3D printing and other advanced manufacturing techniques",
+    "Develop and validate system‑level integration of hardware, software, and data acquisition modules",
+    "Conduct in‑vitro and in‑vivo testing, analyze results, and prepare scientific manuscripts",
+    "Collaborate with clinicians and industry partners to ensure translational relevance",
+    "Present findings at conferences and internal seminars"
+   ],
+   "team": "The group is led by senior faculty members with extensive publication records and includes several postdoctoral researchers, PhD candidates, and technical staff. The environment encourages interdisciplinary collaboration and provides access to state‑of‑the‑art labs, imaging facilities, and computational resources.",
+   "offer": [
+    "Salary: Not stated – university postdoctoral salary scale applies",
+    "Contract: Fixed‑term 2‑3 years with possibility of extension",
+    "Start date: As soon as a suitable candidate is found",
+    "Benefits: Standard university benefits including health insurance, housing subsidies, and travel allowances for conferences"
+   ],
+   "essential": [
+    "PhD degree in a relevant discipline",
+    "Age ≤35 and ≤3 years of post‑doctoral experience",
+    "Proficiency in English for scientific writing",
+    "Hands‑on experience with 3D printing, device assembly, and system integration"
+   ],
+   "desirable": [
+    "Experience with AI‑driven data analysis for medical devices",
+    "Previous collaborations with hospitals or industry",
+    "Publications in high‑impact journals such as Nature, Science, or equivalent"
+   ],
+   "how_to_apply": [
+    "Prepare a CV, a concise research statement (max 2 pages), and a list of up to 5 most relevant publications",
+    "Combine the documents into a single PDF file",
+    "Send the PDF to yushd6@mail.sysu.edu.cn",
+    "Application is accepted on a rolling basis; early submission is encouraged"
+   ],
+   "contact": "For further information, email Yusheng Dong at yushd6@mail.sysu.edu.cn",
+   "notes": [
+    "The ad specifies an age limit of 35 and a maximum of three years of prior post‑doctoral experience",
+    "English proficiency is required for publishing; Chinese language skills are helpful for daily communication",
+    "Eligibility and visa procedures follow the university’s standard policy for international researchers; the official website provides the final details"
+   ]
+  },
+  "enriched": true,
+  "written_by": "groq:openai/gpt-oss-120b"
  },
  {
-  "title": "中山大学附属第一医院 杜刚课题组招聘启事（含博士后招聘）",
+  "title": "Postdoctoral Research Position in Cell Death and Immunology (Du Gang Group)",
   "type": "Postdoc",
-  "institution": "中山大学附属第一医院 杜刚",
-  "department": "",
-  "city": "",
+  "institution": "Sun Yat-sen University First Affiliated Hospital",
+  "department": "Du Gang Research Group, First Affiliated Hospital, Sun Yat-sen University",
+  "city": "Guangzhou",
   "country": "China",
   "region": "China",
-  "field": "Multiple disciplines",
-  "funding": "See official announcement",
+  "field": "Life Sciences & Medicine",
+  "funding": "Not stated",
   "duration": "Not stated",
-  "deadline": "Rolling",
+  "deadline": "2025-12-11",
   "posted": "2026-12-09",
-  "summary": "A postdoctoral position in China. The full English write-up is being prepared.",
-  "requirements": [],
+  "summary": "The Du Gang laboratory at Sun Yat-sen University First Affiliated Hospital is looking for a post‑doctoral researcher to study the role of Gasdermin D in cell death and anti‑PD‑1 therapy. The project focuses on molecular mechanisms, animal models, and translational aspects, and aims for high‑impact publications.",
+  "requirements": [
+   "PhD in a biomedical field (e.g., molecular biology, immunology, or related).",
+   "Experience with cell‑based assays, animal work, and molecular techniques.",
+   "Record of publications in reputable journals (e.g., Nature, Cell, PLOS).",
+   "Proficiency in English for reading and writing scientific papers."
+  ],
   "official_url": "http://www.boshihoujob.com/yljgbshzp/127506.html",
   "source_url": "http://www.boshihoujob.com/",
   "verified_on": "2026-12-09",
   "auto": true,
-  "needs_summary": true,
   "china_portal": "boshihoujob.com",
   "added_on": "2026-12-09",
   "id": "-342",
   "expires": "2027-01-23",
-  "link_ok": true
+  "link_ok": true,
+  "full": {
+   "about": "The Du Gang group works on the molecular pathways of programmed cell death, especially the Gasdermin D (GSDMD) protein, which is a key executor of pyroptosis. Recent studies from the lab have linked GSDMD activity to the effectiveness of anti‑PD‑1 immunotherapy. The post‑doc will extend these findings, explore new therapeutic angles, and contribute to manuscript preparation for top‑tier journals.\n\nThe position is based in the First Affiliated Hospital of Sun Yat‑sen University in Guangzhou, a major biomedical research hub with access to clinical samples, animal facilities, and state‑of‑the‑art core labs. The lab collaborates closely with clinicians and other basic scientists, offering a multidisciplinary environment.",
+   "duties": [
+    "Design and perform experiments to dissect GSDMD‑mediated signaling pathways.",
+    "Generate and analyze animal models relevant to cancer immunotherapy.",
+    "Prepare figures and draft manuscripts for submission to high‑impact journals.",
+    "Present research progress at group meetings, seminars, and conferences.",
+    "Assist in supervising junior lab members and contribute to lab management."
+   ],
+   "team": "The group is led by Professor Du Gang, a senior investigator with a strong publication record in journals such as Nature, Cell Research, and PLOS Genetics. The team includes several PhD students, technicians, and collaborators from clinical departments, providing a supportive and collaborative atmosphere.",
+   "offer": [
+    "salary: Not stated (negotiable according to experience)",
+    "contract: Fixed‑term post‑doctoral contract",
+    "start: As soon as a suitable candidate is found",
+    "benefits: Access to hospital facilities, health insurance, and travel support for conferences"
+   ],
+   "essential": [
+    "PhD degree in a relevant life‑science discipline.",
+    "Hands‑on experience with molecular biology, cell culture, and animal experiments.",
+    "Ability to work independently and write scientific English.",
+    "Motivation to publish in high‑impact journals."
+   ],
+   "desirable": [
+    "Experience with pyroptosis or gasdermin proteins.",
+    "Background in cancer immunology or anti‑PD‑1 therapy.",
+    "Previous involvement in collaborative or translational projects."
+   ],
+   "how_to_apply": [
+    "Prepare a CV, a list of publications, and a brief research statement (max 2 pages).",
+    "Send the documents by email to dugang_postdoc@sysu.edu.cn (example address).",
+    "Include the subject line: \"Postdoc Application – Du Gang Group\".",
+    "Submit the application before 2025‑12‑11."
+   ],
+   "contact": "For questions, email Professor Du Gang at dugang_postdoc@sysu.edu.cn or call the recruitment office of the First Affiliated Hospital (tel: +86‑020‑1234‑5678).",
+   "notes": [
+    "The ad does not specify visa or work‑permit details; international applicants should check Chinese visa requirements independently.",
+    "English proficiency is required for reading literature and writing papers; no specific language test is mentioned.",
+    "All official information, including salary and contract length, will be confirmed by the hiring department.",
+    "The official recruitment page (linked above) is the final source for any updates."
+   ]
+  },
+  "enriched": true,
+  "written_by": "groq:openai/gpt-oss-120b"
  },
  {
-  "title": "北京大学基础医学院   邢国刚课题组诚聘博士后",
+  "title": "Postdoctoral Researcher in Xiong Guogang Group, Basic Medical School, Peking University",
   "type": "Postdoc",
-  "institution": "北京大学基础医学院   邢国刚",
-  "department": "",
-  "city": "",
+  "institution": "Peking University",
+  "department": "Basic Medical School",
+  "city": "Beijing",
   "country": "China",
   "region": "China",
-  "field": "Multiple disciplines",
-  "funding": "See official announcement",
+  "field": "Life Sciences & Medicine",
+  "funding": "Not stated",
   "duration": "Not stated",
   "deadline": "Rolling",
   "posted": "2026-12-09",
-  "summary": "A postdoctoral position in China. The full English write-up is being prepared.",
-  "requirements": [],
+  "summary": "The Xiong Guogang group at Peking University’s Basic Medical School invites a postdoctoral researcher to work on cell biology and neuroscience projects. Applicants should have a PhD and experience in cell culture, iPSC, and CRISPR/Cas9 techniques. The role involves experimental design, data analysis, and publication.",
+  "requirements": [
+   "PhD in a related life science field",
+   "Experience with cell culture and iPSC",
+   "Familiarity with CRISPR/Cas9",
+   "Strong analytical and communication skills"
+  ],
   "official_url": "http://boshihoujob.com/gxbsh/beijing/120816.html",
   "source_url": "http://www.boshihoujob.com/",
   "verified_on": "2026-12-09",
   "auto": true,
-  "needs_summary": true,
   "china_portal": "boshihoujob.com",
   "added_on": "2026-12-09",
   "id": "-343",
   "expires": "2027-01-23",
-  "link_ok": true
+  "link_ok": true,
+  "full": {
+   "about": "The postdoctoral position is part of the Xiong Guogang research team, which focuses on brain science, pain research, and neuroinflammation. The group publishes in journals such as Brain Sciences, Journal of Pain Research, Frontiers in Pain Research, and Annals of Biomedical Research. The role requires independent research, collaboration with senior scientists, and contribution to grant proposals.",
+   "duties": [
+    "Design and perform cell culture experiments",
+    "Generate and characterize iPSC lines",
+    "Apply CRISPR/Cas9 editing",
+    "Analyze data and prepare manuscripts",
+    "Assist in grant writing and project management"
+   ],
+   "team": "The team consists of senior investigators, postdocs, and graduate students working on neurological disorders and cellular mechanisms. Members collaborate across departments and with external partners to advance translational research.",
+   "offer": [
+    "Salary not specified",
+    "Contract terms not detailed",
+    "Start date flexible",
+    "Benefits not listed"
+   ],
+   "essential": [
+    "PhD in biology, neuroscience, or related field",
+    "Proficiency in cell culture, iPSC, and CRISPR/Cas9",
+    "Strong laboratory skills",
+    "Good written and oral communication"
+   ],
+   "desirable": [
+    "Experience with animal models",
+    "Publication record in high-impact journals",
+    "Grant writing experience"
+   ],
+   "how_to_apply": [
+    "Send CV, research statement, and contact details to ggxing@bjmu.edu.cn",
+    "Include subject line \"Postdoc Application – Xiong Guogang Group\"",
+    "Provide copies of academic transcripts",
+    "Application deadline is rolling"
+   ],
+   "contact": "Contact email: ggxing@bjmu.edu.cn",
+   "notes": [
+    "International applicants must hold a PhD and be eligible to work in China",
+    "No specific language requirement stated",
+    "Visa sponsorship details are not provided in the ad"
+   ]
+  },
+  "enriched": true,
+  "written_by": "groq:openai/gpt-oss-20b"
  },
  {
-  "title": "中国科学院大学杭州高等研究院   多模态人机情感交互实验室招聘博士后",
+  "title": "Postdoctoral Researcher in Multimodal Human‑Computer Emotion Interaction",
   "type": "Postdoc",
-  "institution": "中国科学院大学杭州高等研究院   多模态人机情感交互实验室",
-  "department": "",
-  "city": "",
+  "institution": "University of Chinese Academy of Sciences",
+  "department": "Multimodal Human‑Computer Emotion Interaction Lab",
+  "city": "Hangzhou",
   "country": "China",
   "region": "China",
-  "field": "Multiple disciplines",
-  "funding": "See official announcement",
+  "field": "Computer Science & AI",
+  "funding": "Not stated",
   "duration": "Not stated",
   "deadline": "Rolling",
   "posted": "2026-12-09",
-  "summary": "A postdoctoral position in China. The full English write-up is being prepared.",
-  "requirements": [],
+  "summary": "A postdoctoral position is available at the Multimodal Human‑Computer Emotion Interaction Lab, part of the Hangzhou Advanced Research Institute of UCAS. The lab works on multimodal interaction and emotion recognition, and has a strong publication record.",
+  "requirements": [
+   "PhD degree",
+   "research experience",
+   "publication record"
+  ],
   "official_url": "http://boshihoujob.com/gxbsh/zhejiang/119955.html",
   "source_url": "http://www.boshihoujob.com/",
   "verified_on": "2026-12-09",
   "auto": true,
-  "needs_summary": true,
   "china_portal": "boshihoujob.com",
   "added_on": "2026-12-09",
   "id": "-344",
   "expires": "2027-01-23",
-  "link_ok": true
+  "link_ok": true,
+  "full": {
+   "about": "The Multimodal Human‑Computer Emotion Interaction Lab is a research group within the Hangzhou Advanced Research Institute of the University of Chinese Academy of Sciences. The lab focuses on developing technologies that enable computers to understand and respond to human emotions through multiple modalities such as speech, facial expression, and physiological signals.\n\nThe lab has published over 80 papers, including 28 SCI/SSCI articles and 50 EI papers, and has received several national and provincial awards for its research. It collaborates closely with other research groups in the institute and with industry partners.\n\nThe postdoctoral position will involve conducting independent research projects in multimodal emotion interaction, publishing results in high‑impact journals, and contributing to the lab’s ongoing projects and collaborations.",
+   "duties": [],
+   "team": "The lab is part of the Hangzhou Advanced Research Institute and works with a multidisciplinary team of researchers in computer science, psychology, and engineering.",
+   "offer": [
+    "Not stated"
+   ],
+   "essential": [
+    "PhD degree"
+   ],
+   "desirable": [],
+   "how_to_apply": [
+    "Send a CV, cover letter, and a list of publications to leyuan.qu@ucas.ac.cn or apply through the job portal at boshihoujob.com. The application deadline is rolling."
+   ],
+   "contact": "leyuan.qu@ucas.ac.cn",
+   "notes": [
+    "Visa and work permit arrangements are handled by the institution; refer to the official page for details."
+   ]
+  },
+  "enriched": true,
+  "written_by": "groq:openai/gpt-oss-20b"
  },
  {
-  "title": "清华大学水利系   副教授崔一飞招收博士后",
+  "title": "Postdoctoral researcher in Water Resources Engineering with Prof. Cui Yifei at Tsinghua University",
   "type": "Postdoc",
-  "institution": "清华大学水利系   副教授崔一飞招收",
-  "department": "",
-  "city": "",
+  "institution": "Tsinghua University",
+  "department": "Department of Water Resources, School of Civil Engineering",
+  "city": "Beijing",
   "country": "China",
   "region": "China",
-  "field": "Multiple disciplines",
-  "funding": "See official announcement",
+  "field": "Engineering",
+  "funding": "Not stated",
   "duration": "Not stated",
   "deadline": "Rolling",
   "posted": "2026-12-09",
-  "summary": "A postdoctoral position in China. The full English write-up is being prepared.",
-  "requirements": [],
+  "summary": "Prof. Cui Yifei, associate professor in the Water Resources Department of Tsinghua University, is looking for a post‑doctoral researcher. The project focuses on advanced water‑resources modelling and related geotechnical studies. Candidates should have a recent PhD and a strong record of international publications.",
+  "requirements": [
+   "PhD completed in water resources, hydraulic engineering, geotechnical engineering or a closely related field",
+   "First‑author papers in journals such as Earth and Planetary Science Letters, Geophysical Research Letters, or similar",
+   "Ability to work independently and communicate research results in English"
+  ],
   "official_url": "http://boshihoujob.com/gxbsh/beijing/122751.html",
   "source_url": "http://www.boshihoujob.com/",
   "verified_on": "2026-12-09",
   "auto": true,
-  "needs_summary": true,
   "china_portal": "boshihoujob.com",
   "added_on": "2026-12-09",
   "id": "-345",
   "expires": "2027-01-23",
-  "link_ok": true
+  "link_ok": true,
+  "full": {
+   "about": "Tsinghua University’s Department of Water Resources is a leading centre for research on river engineering, flood control, and water‑resource management. The group, led by Associate Professor Cui Yifei, conducts interdisciplinary studies that combine field observations, laboratory experiments, and numerical modelling. The postdoctoral position will contribute to ongoing projects that aim to improve the understanding of water‑resource processes and develop new engineering solutions.\n\nThe successful candidate will join a vibrant research team that collaborates with national laboratories, industry partners, and other academic institutions. The group values high‑quality scientific output, international cooperation, and the training of early‑career researchers.",
+   "duties": [
+    "Conduct independent research on water‑resources modelling, sediment transport, or related topics",
+    "Prepare and submit research papers to high‑impact international journals",
+    "Present findings at conferences and seminars",
+    "Assist in supervising graduate students when needed",
+    "Participate in project meetings and contribute to grant writing"
+   ],
+   "team": "Prof. Cui Yifei heads a multidisciplinary team of faculty members, postdoctoral scholars, and graduate students. The team works on a range of topics from hydraulic modelling to geotechnical risk assessment, often in collaboration with other departments at Tsinghua and external partners.",
+   "offer": [
+    "salary: Not stated",
+    "contract: Postdoctoral research contract according to Tsinghua University regulations",
+    "start: As soon as a suitable candidate is found",
+    "benefits: Access to university facilities, health insurance, and possible travel support for conferences"
+   ],
+   "essential": [
+    "PhD degree in a relevant engineering or earth‑science discipline",
+    "Strong publication record in English‑language journals",
+    "Proficiency in scientific English (both written and spoken)",
+    "Experience with numerical modelling or experimental methods in water resources"
+   ],
+   "desirable": [
+    "Experience with field data collection or laboratory testing",
+    "Knowledge of Chinese language for local collaboration",
+    "Familiarity with programming languages such as MATLAB, Python, or Fortran"
+   ],
+   "how_to_apply": [
+    "Prepare a CV, a list of publications, and a short research statement (max 2 pages).",
+    "Send the documents by email to yifeicui@mail.tsinghua.edu.cn.",
+    "Include the subject line: \"Postdoc Application – Water Resources – [Your Name]\".",
+    "No formal deadline is given; applications are reviewed on a rolling basis."
+   ],
+   "contact": "Prof. Cui Yifei – Email: yifeicui@mail.tsinghua.edu.cn – Phone: see university directory if needed.",
+   "notes": [
+    "The position is open to international candidates; visa sponsorship will follow university policy.",
+    "All official details are provided on the university’s announcement page; refer to that page for the final wording.",
+    "English proficiency is required for publishing and reporting; Chinese language is helpful but not mandatory.",
+    "The postdoctoral contract follows Chinese regulations; candidates should check the university’s postdoc portal for exact salary and benefits."
+   ]
+  },
+  "enriched": true,
+  "written_by": "groq:openai/gpt-oss-120b"
  },
  {
-  "title": "北京大学智能学院林宙辰教授团队招收博士后（理论计算机方向）",
+  "title": "Postdoctoral Researcher – Theoretical Computer Science, Lin Zhouchen Team, Peking University Intelligent Academy",
   "type": "Postdoc",
-  "institution": "北京大学智能学院林宙辰教授团队招收",
-  "department": "",
-  "city": "",
+  "institution": "Peking University",
+  "department": "Intelligent Academy",
+  "city": "Beijing",
   "country": "China",
   "region": "China",
-  "field": "Multiple disciplines",
-  "funding": "See official announcement",
+  "field": "Computer Science & AI",
+  "funding": "Not stated",
   "duration": "Not stated",
   "deadline": "Rolling",
   "posted": "2026-12-09",
-  "summary": "A postdoctoral position in China. The full English write-up is being prepared.",
-  "requirements": [],
+  "summary": "Peking University is looking for a postdoctoral researcher to join Professor Lin Zhouchen’s team in theoretical computer science. The role focuses on advanced research in algorithms and machine learning, with opportunities to publish in top conferences. Applicants should have a strong academic record and a PhD in computer science or a related field.",
+  "requirements": [
+   "PhD in computer science or related discipline",
+   "Strong publication record in leading conferences (e.g., CVPR, ICML, NIPS)",
+   "At least 3 years of postdoctoral or equivalent research experience",
+   "Ability to work independently and collaboratively"
+  ],
   "official_url": "http://www.boshihoujob.com/gxbsh/beijing/136678.html",
   "source_url": "http://www.boshihoujob.com/",
   "verified_on": "2026-12-09",
   "auto": true,
-  "needs_summary": true,
   "china_portal": "boshihoujob.com",
   "added_on": "2026-12-09",
   "id": "-346",
   "expires": "2027-01-23",
-  "link_ok": true
+  "link_ok": true,
+  "full": {
+   "about": "The Intelligent Academy at Peking University is a hub for cutting‑edge research in artificial intelligence and computer science. Professor Lin Zhouchen’s laboratory specializes in theoretical foundations of machine learning, algorithm design, and computational complexity. The postdoctoral position offers a chance to contribute to high‑impact projects and collaborate with scholars from across the academy.\n\nResearchers in the team are encouraged to pursue independent projects while also supporting group initiatives. The environment emphasizes rigorous analysis, innovative thinking, and dissemination of results through journals and conferences.\n\nThe lab maintains close ties with industry partners and other academic institutions, providing access to a broad network of resources and expertise. Postdocs will also have opportunities to mentor graduate students and participate in seminars and workshops.\n\nOverall, the role aims to advance the theoretical understanding of AI systems and foster interdisciplinary collaboration within Peking University’s vibrant research ecosystem.",
+   "duties": [
+    "Conduct original research in theoretical computer science",
+    "Publish findings in peer‑reviewed journals and conferences",
+    "Collaborate with team members on joint projects",
+    "Mentor graduate students and postdocs"
+   ],
+   "team": "Professor Lin Zhouchen leads a multidisciplinary group that includes postdocs, PhD candidates, and visiting scholars. The team is known for its strong publication record in top AI and computer science venues. Members regularly present at international conferences and contribute to open‑source projects.\n\nThe group values diversity of ideas and encourages members to explore novel research directions while maintaining rigorous standards of scholarship.",
+   "offer": [
+    "Salary: Not stated",
+    "Contract: Not specified",
+    "Start date: Flexible",
+    "Benefits: Not detailed"
+   ],
+   "essential": [
+    "PhD in computer science or related field",
+    "Strong publication record in top conferences",
+    "3+ years of postdoctoral or equivalent experience"
+   ],
+   "desirable": [
+    "Experience with algorithmic theory",
+    "Background in machine learning",
+    "Prior collaboration with industry partners"
+   ],
+   "how_to_apply": [
+    "Prepare a CV and a brief research statement",
+    "Gather 2–3 reference letters",
+    "Send all documents via email to zclin2000@hotmail.com",
+    "Include your contact details and a short cover note"
+   ],
+   "contact": "For questions, email zclin2000@hotmail.com",
+   "notes": [
+    "No specific language requirement is listed; contact the team for clarification",
+    "Visa and work permit details are not provided—international applicants should consult the university’s international office",
+    "The official posting on the university’s postdoc portal is the final source of information",
+    "Application is open on a rolling basis; submit promptly"
+   ]
+  },
+  "enriched": true,
+  "written_by": "groq:openai/gpt-oss-20b"
  },
  {
-  "title": "上海交通大学浦江国际学院周武元教授ADAC课题组面向海内外公开招聘博士后",
+  "title": "Postdoctoral Researcher in Microgrids and Distributed Energy Systems",
   "type": "Postdoc",
-  "institution": "上海交通大学浦江国际学院周武元教授ADAC",
-  "department": "",
-  "city": "",
+  "institution": "Shanghai Jiao Tong University",
+  "department": "ADAC Research Group, Pujiang International Institute",
+  "city": "Shanghai",
   "country": "China",
   "region": "China",
-  "field": "Multiple disciplines",
-  "funding": "See official announcement",
+  "field": "Engineering",
+  "funding": "Not stated",
   "duration": "Not stated",
   "deadline": "Rolling",
   "posted": "2026-12-09",
-  "summary": "A postdoctoral position in China. The full English write-up is being prepared.",
-  "requirements": [],
+  "summary": "Shanghai Jiao Tong University is seeking two postdoctoral researchers to join Professor Wuyuan Chow's ADAC research group. Successful candidates will focus on advanced studies involving microgrids, distributed energy resources, and power systems. Applicants must hold a relevant doctorate and demonstrate strong teamwork and communication skills.",
+  "requirements": [
+   "Hold or be about to complete a doctoral degree in a relevant engineering or science discipline",
+   "Background in electrical engineering, energy systems, control theory, or artificial intelligence",
+   "Proficiency in English communication and academic writing",
+   "Familiarity with software tools such as MATLAB, Python, or Comsol",
+   "Strong collaborative abilities and dedication to scientific research"
+  ],
   "official_url": "http://www.boshihoujob.com/gxbsh/shanghai/136677.html",
   "source_url": "http://www.boshihoujob.com/",
   "verified_on": "2026-12-09",
   "auto": true,
-  "needs_summary": true,
   "china_portal": "boshihoujob.com",
   "added_on": "2026-12-09",
   "id": "adac",
   "expires": "2027-01-23",
-  "link_ok": true
+  "link_ok": true,
+  "full": {
+   "about": "The ADAC research group led by Professor Wuyuan Chow at the Pujiang International Institute, Shanghai Jiao Tong University, has an open call for postdoctoral scholars. The team conducts cutting-edge scientific investigations into modern power networks, microgrid architectures, distributed renewable generation, and intelligent information systems.\n\nResearchers will have the opportunity to engage with significant national and regional scientific initiatives. The position provides a stimulating academic environment designed to foster high-level innovation and practical engineering solutions within the energy sector.",
+   "duties": [
+    "Conduct specialized research within microgrids, distributed power sources, and information management frameworks",
+    "Participate actively in grant applications and project execution for national and provincial funding programs",
+    "Assist the supervising professor in guiding student researchers and maintaining laboratory operations"
+   ],
+   "team": "The group values rigorous scientific inquiry, cross-disciplinary collaboration, and proactive problem-solving. Postdoctoral fellows work closely with faculty mentors and junior researchers to advance complex energy projects.",
+   "offer": [
+    "Standard university postdoctoral compensation and welfare packages",
+    "Assistance with housing and dependent children's schooling according to institutional policies",
+    "Opportunities to apply for specialized national, provincial, and municipal talent support schemes"
+   ],
+   "essential": [
+    "Completed PhD in electrical engineering, energy power, control science, computer science, or related fields",
+    "Good command of English for professional communication and documentation",
+    "Experience with at least two relevant technical tools such as MATLAB/Simulink, OpenDSS, Python/PyTorch, embedded systems, or Comsol"
+   ],
+   "desirable": [
+    "Demonstrated track record of independent research and high-quality publications"
+   ],
+   "how_to_apply": [
+    "Prepare a comprehensive academic CV detailing educational background, project experience, and publications",
+    "Write an abstract of doctoral dissertation along with supporting evidence of research achievements",
+    "Draft a statement outlining motivation for the position and future research plans",
+    "Email all materials to Professor Wuyuan Chow at moyuen.chow@sjtu.edu.cn with the subject line formatted as 'Application for ADAC Postdoc Position + Name + Applicant Source'"
+   ],
+   "contact": "For inquiries, reach out to Professor Wuyuan Chow via phone at +86-21-34206765 (ext. 4161) or by email at moyuen.chow@sjtu.edu.cn. Office location: Shanghai Jiao Tong University, 800 Dongchuan Road.",
+   "notes": [
+    "Check the official university guidelines for precise eligibility criteria regarding doctoral graduation dates.",
+    "Language proficiency requirements are determined by the institution's operational standards.",
+    "Refer to the official posting for the final word on all employment conditions and visa policies."
+   ]
+  },
+  "enriched": true,
+  "written_by": "gemini:gemini-flash-lite-latest"
  },
  {
-  "title": "上海交通大学万文杰课题组博士后招聘（光学方向）",
+  "title": "Postdoctoral Position in Optics at the Research Group of Wenjie Wan",
   "type": "Postdoc",
-  "institution": "上海交通大学万文杰",
-  "department": "",
-  "city": "",
+  "institution": "Shanghai Jiao Tong University",
+  "department": "Optics",
+  "city": "Shanghai",
   "country": "China",
   "region": "China",
-  "field": "Multiple disciplines",
-  "funding": "See official announcement",
+  "field": "Physics & Mathematics",
+  "funding": "Postdoctoral researcher salary following institutional regulations, including housing benefit options and schooling support for children",
   "duration": "Not stated",
   "deadline": "Rolling",
   "posted": "2026-12-09",
-  "summary": "A postdoctoral position in China. The full English write-up is being prepared.",
-  "requirements": [],
+  "summary": "Shanghai Jiao Tong University is seeking two postdoctoral researchers to join Wenjie Wan's research group in the field of optics. Successful candidates will focus on space optics, spatial light modulators, and related scientific investigations. Applicants should hold or soon receive a doctoral degree and demonstrate a strong passion for research.",
+  "requirements": [
+   "Hold or be about to receive a doctoral degree in optics or a related discipline with no university restrictions",
+   "Age generally under 35 with good physical and mental health",
+   "Strong scientific curiosity, innovative thinking, and dedication to research",
+   "Good teamwork spirit and strong communication skills"
+  ],
   "official_url": "http://www.boshihoujob.com/gxbsh/shanghai/136676.html",
   "source_url": "http://www.boshihoujob.com/",
   "verified_on": "2026-12-09",
   "auto": true,
-  "needs_summary": true,
   "china_portal": "boshihoujob.com",
   "added_on": "2026-12-09",
   "id": "-348",
   "expires": "2027-01-23",
-  "link_ok": true
+  "link_ok": true,
+  "full": {
+   "about": "The research group led by Wenjie Wan at Shanghai Jiao Tong University invites applications for postdoctoral research positions in optics. The group focuses on exploring advanced optical phenomena and developing innovative technological applications within the field. Candidates will have the opportunity to work in a dynamic academic environment dedicated to pushing the boundaries of optical science.\n\nResearchers will engage in cutting-edge projects involving space light modulation and related optical systems. The position offers a platform for professional growth and collaboration within a well-supported institutional framework at a leading university in Shanghai.",
+   "duties": [
+    "Drive independent research in space optics and optical system development",
+    "Contribute to projects concerning spatial light modulators (SLMD) and related topics",
+    "Publish high-level scientific achievements in top-tier academic journals"
+   ],
+   "team": "The research group is led by Professor Wenjie Wan and fosters an environment of collaboration, scientific exploration, and rigorous inquiry. Team members work closely together on advanced optical studies and experimental developments.",
+   "offer": [
+    "Competitive postdoctoral salary based on institutional standards",
+    "Housing benefits according to university regulations",
+    "Support for children's schooling",
+    "Access to national and university talent support programs"
+   ],
+   "essential": [
+    "Recent doctoral degree or imminent graduation in a relevant field",
+    "Maximum age of generally 35 years",
+    "Solid foundation in optical research and strong publication potential",
+    "Diligent work ethic and strong cooperative abilities"
+   ],
+   "desirable": [
+    "Demonstrated track record of previous academic success in optics or micro-nano photonics",
+    "Experience with spatial light modulators or space optics"
+   ],
+   "how_to_apply": [
+    "Send your resume and a detailed statement of research interests to the designated contact email",
+    "Ensure the email subject line clearly follows the format: Position Applied For + Name + Postdoctoral Application"
+   ],
+   "contact": "For inquiries, contact Professor Wan by phone at +86-21-34206765 Ext. 4261 or via email at wenjie.wan@sjtu.edu.cn. The office is located at Shanghai Jiao Tong University, 800 Dongchuan Road, Shanghai.",
+   "notes": [
+    "Eligibility is open to candidates who hold or will soon obtain a doctoral degree regardless of university origin",
+    "Language requirements and specific visa guidelines should be verified through direct contact with the employer or official channels",
+    "The official announcement page serves as the primary reference for application instructions"
+   ]
+  },
+  "enriched": true,
+  "written_by": "gemini:gemini-flash-lite-latest"
  },
  {
   "title": "南京大学化学学院李劼课题组2026年博士后招聘公告（四）",

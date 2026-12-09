@@ -2,12 +2,12 @@
  "feeds_read": 69,
  "feed_items": 364,
  "discovered": 0,
- "finished": "2026-12-09 14:51 UTC",
- "written": 22,
- "failed": 3,
+ "finished": "2026-12-09 16:54 UTC",
+ "written": 13,
+ "failed": 1,
  "by_provider": {
-  "groq": 12,
-  "gemini": 4
+  "gemini": 5,
+  "groq": 7
  },
  "out_of_quota": [
   "cerebras",
