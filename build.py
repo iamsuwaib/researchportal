@@ -397,8 +397,10 @@ def full_sections(p):
     f = p.get("full")
     if not f:
         return ""
-    lst = lambda items: "<ul class=\"reqs\">" + "".join(f"<li>{e(i)}</li>" for i in items) + "</ul>" if items else ""
-    par = lambda t: "".join(f'<p class="prose">{e(x)}</p>' for x in t.split("\n\n") if x.strip()) if t else ""
+    as_list = lambda v: [v] if isinstance(v, str) else [x if isinstance(x, str) else json.dumps(x, ensure_ascii=False) for x in (v or [])]
+    as_text = lambda v: "\n\n".join(as_list(v)) if isinstance(v, list) else (v if isinstance(v, str) else "")
+    lst = lambda items: "<ul class=\"reqs\">" + "".join(f"<li>{e(i)}</li>" for i in as_list(items) if str(i).strip()) + "</ul>" if items else ""
+    par = lambda t: "".join(f'<p class="prose">{e(x)}</p>' for x in as_text(t).split("\n\n") if x.strip()) if t else ""
     parts = [
         ("About the project", par(f.get("about"))),
         ("What you will do", lst(f.get("duties"))),
