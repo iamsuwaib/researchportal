@@ -360,7 +360,7 @@
   "added_on": "2026-12-08",
   "link_ok": true,
   "id": "postdoc-in-de-novo-design-of-transmembrane-proteins-peilong-lu-lab-wes",
-  "hidden": true
+  "skip_votes": 1
  },
  {
   "title": "Joint Postdoc Position in Applied Economics",
@@ -460,7 +460,7 @@
   "added_on": "2026-12-08",
   "link_ok": true,
   "id": "postdoc-in-intelligent-social-governance-theory-and-methods-supervisor",
-  "hidden": true
+  "skip_votes": 1
  },
  {
   "title": "Postdoc in Standardization for an Intelligent Society (Supervisor: Su Jun)",
@@ -488,7 +488,7 @@
   "added_on": "2026-12-08",
   "link_ok": true,
   "id": "postdoc-in-standardization-for-an-intelligent-society-supervisor-su-ju",
-  "hidden": true
+  "skip_votes": 1
  },
  {
   "title": "Postdoc in Education Policy and AI-supported Teaching (2 positions)",
@@ -515,7 +515,7 @@
   "added_on": "2026-12-08",
   "link_ok": true,
   "id": "postdoc-in-education-policy-and-ai-supported-teaching-2-positions-shen",
-  "hidden": true
+  "skip_votes": 1
  },
  {
   "title": "Postdoctoral Researcher in Spatial Cognition, Navigation, and Brain Function",
@@ -3674,7 +3674,7 @@
   "added_on": "2026-12-08",
   "link_ok": true,
   "id": "postdoc-the-hydrodynamics-of-offshore-wind-turbines-delft-university-o",
-  "hidden": true
+  "skip_votes": 1
  },
  {
   "title": "Postdoctoral Researcher in Statistical Physics and Active Matter",
@@ -3841,7 +3841,7 @@
   "added_on": "2026-12-08",
   "link_ok": true,
   "id": "postdoc-f-m-d-organic-synthesis-of-radiolabeling-precursors-for-pd-l1",
-  "hidden": true
+  "skip_votes": 1
  },
  {
   "title": "Postdoctoral Researcher in Applied Microeconomics (f/m/d)",
@@ -3869,7 +3869,7 @@
   "added_on": "2026-12-08",
   "link_ok": true,
   "id": "postdoctoral-researcher-in-applied-microeconomics-f-m-d-university-of",
-  "hidden": true
+  "skip_votes": 1
  },
  {
   "title": "Postdoctoral Researcher in Superconducting Quantum Circuits",
@@ -4030,7 +4030,7 @@
   "added_on": "2026-12-08",
   "link_ok": true,
   "id": "postdoctoral-research-assistant-in-machine-learning-for-brain-computer",
-  "hidden": true
+  "skip_votes": 1
  },
  {
   "title": "Postdoctoral Research Associate in Theoretical Particle Physics",
@@ -4058,7 +4058,7 @@
   "added_on": "2026-12-08",
   "link_ok": true,
   "id": "postdoctoral-research-associate-in-theoretical-particle-physics-univer",
-  "hidden": true
+  "skip_votes": 1
  },
  {
   "title": "Research Fellow in Virtual Record Treasury",
@@ -4455,7 +4455,7 @@
   "added_on": "2026-12-08",
   "link_ok": true,
   "id": "postdoc-in-active-learning-and-experimental-design-for-consumer-accept",
-  "hidden": true
+  "skip_votes": 1
  },
  {
   "title": "Postdoctoral Researcher in Scientific AI and Digital Pathology",
@@ -4556,7 +4556,7 @@
   "added_on": "2026-12-08",
   "link_ok": true,
   "id": "postdoctoral-researcher-in-nutritional-epidemiology-university-of-bern",
-  "hidden": true
+  "skip_votes": 1
  },
  {
   "title": "University Assistant (postdoctoral) - Spatial Data Science and GeoAI for Climate Adaptation",
@@ -4584,7 +4584,7 @@
   "added_on": "2026-12-08",
   "link_ok": true,
   "id": "university-assistant-postdoctoral-spatial-data-science-and-geoai-for-c",
-  "hidden": true
+  "skip_votes": 1
  },
  {
   "title": "Postdoctoral Position in Cepheid Binary Systems and Astrophysics",
@@ -4738,7 +4738,7 @@
   "added_on": "2026-12-08",
   "link_ok": true,
   "id": "phd-scholarships-night-vision-in-the-late-ancient-mediterranean-austra",
-  "hidden": true
+  "skip_votes": 1
  },
  {
   "title": "Postdoctoral Fellowship in the History of Science",
@@ -4904,7 +4904,7 @@
   "added_on": "2026-12-08",
   "link_ok": true,
   "id": "postdoctoral-researcher-processor-research-team-26-1978-riken",
-  "hidden": true
+  "skip_votes": 1
  },
  {
   "title": "Researcher Positions in AI-driven Experimental Medicine",
@@ -5466,7 +5466,7 @@
   "added_on": "2026-12-08",
   "link_ok": true,
   "id": "phd-scholarship-carbonate-chemistry-and-alkalinity-dynamics-in-the-coa",
-  "hidden": true
+  "skip_votes": 1
  },
  {
   "title": "Postdoctoral Fellowship in Swine Behaviour and Welfare",
@@ -5821,7 +5821,7 @@
   "added_on": "2026-12-08",
   "link_ok": true,
   "id": "postdoctoral-associate-in-behavioral-and-experimental-social-science-n",
-  "hidden": true
+  "skip_votes": 1
  },
  {
   "title": "International Graduate Admission: PhD Programs (Fall 2027)",
@@ -5848,7 +5848,7 @@
   "added_on": "2026-12-08",
   "link_ok": true,
   "id": "international-graduate-admission-phd-programs-fall-2027-kaist",
-  "hidden": true
+  "skip_votes": 1
  },
  {
   "title": "PhD Scholarship in Cerebral Collateral Blood Flow and Acute Stroke at the University of Newcastle",
@@ -9535,7 +9535,7 @@
   "added_on": "2026-12-08",
   "link_ok": true,
   "id": "coleman-postdoctoral-fellowship-in-mathematics-and-statistics-queen-s",
-  "hidden": true
+  "skip_votes": 1
  },
  {
   "title": "Postdoctoral Scholar in Synchronous Ice Sheet and Earth System Modeling",
@@ -10364,7 +10364,7 @@
   "added_on": "2026-12-08",
   "link_ok": true,
   "id": "uvm-food-systems-graduate-fellows-phd-research-fellowships-2027-2028-u",
-  "hidden": true
+  "skip_votes": 1
  },
  {
   "title": "PhD in Neuroscience",
@@ -10529,7 +10529,7 @@
   "added_on": "2026-12-08",
   "link_ok": true,
   "id": "funded-phd-studentship-in-nursing-and-midwifery-research-trinity-colle",
-  "hidden": true
+  "skip_votes": 1
  },
  {
   "title": "Postdoc in Cancer Epigenomics and Tumor-Immune Crosstalk (Oricchio Lab)",
@@ -10584,7 +10584,7 @@
   "added_on": "2026-12-08",
   "link_ok": true,
   "id": "phd-in-economics-and-finance-43rd-cycle-2027-28-entry-bocconi-universi",
-  "hidden": true
+  "skip_votes": 1
  },
  {
   "title": "PhD Position in Semiconductor Nanophotonics for Neuromorphic Sensory Computing",
@@ -11673,8 +11673,8 @@
   "auto": true,
   "added_on": "2026-12-08",
   "link_ok": true,
-  "hidden": true,
-  "id": "current-harper-adams-staff-only-part-time-phd-phd-staff-2026-2027-r-ha"
+  "id": "current-harper-adams-staff-only-part-time-phd-phd-staff-2026-2027-r-ha",
+  "skip_votes": 1
  },
  {
   "title": "Fully Funded PhD in Creative and Caring Communities",

@@ -14,6 +14,7 @@ DB = ROOT / "data" / "positions.json"
 CACHE = ROOT / "cache" / "ads"
 CFG = llm.CFG
 PER_NIGHT = int(os.environ.get("GEMINI_LIMIT") or CFG.get("writes_per_night", 80))
+TODAY_ISO = __import__("datetime").date.today().isoformat()
 FIELDS = ["Life Sciences & Medicine", "Computer Science & AI", "Engineering", "Physics & Mathematics",
           "Chemistry & Materials", "Earth & Environment", "Social Sciences & Economics", "Humanities & Arts",
           "Agriculture & Food", "Multiple disciplines"]
@@ -125,6 +126,13 @@ def main():
             failed += 1
             continue
         if o.get("status") == "skip":
+            # a published listing with a future deadline needs two "skip" answers before it disappears:
+            # one answer is often a misread or a page that failed to load
+            if not p.get("needs_summary") and (p.get("deadline") or "9999") >= TODAY_ISO:
+                p["skip_votes"] = p.get("skip_votes", 0) + 1
+                if p["skip_votes"] < 2:
+                    print(f"  {p.get('id')}: writer said skip once, kept on the site ({who})")
+                    continue
             p["hidden"] = True
             p.pop("needs_summary", None)
             continue
