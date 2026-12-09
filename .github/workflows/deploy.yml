@@ -36,6 +36,10 @@ jobs:
       - name: Import new positions from university RSS feeds (free, no AI)
         run: python import_feeds.py
 
+      - name: Read the two China postdoc boards (free, no AI)
+        continue-on-error: true
+        run: python china_boards.py
+
       - name: Discover new positions worldwide (Gemini + Google Search, verified)
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
