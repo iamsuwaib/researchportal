@@ -13,7 +13,7 @@ ROOT = Path(__file__).resolve().parent
 DB = ROOT / "data" / "positions.json"
 SOURCES = ROOT / "china_sources.json"
 TODAY = dt.date.today()
-MAX_NEW = 40          # new announcements per run (the writers' free quota is the real limit)
+MAX_NEW = 30          # new announcements per source per run (the writers' free quota is the real limit)
 UA = {"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124 Safari/537.36"}
 POSTDOC = re.compile(r"博士后|博士後|postdoc", re.I)
 
@@ -68,7 +68,7 @@ def main():
             links = ad_links(base, page, s["host"])
             print(f"  {s['name']}: {len(links)} postdoc links on {list_url}")
             for url, label in links:
-                if url in known or len(new) >= MAX_NEW:
+                if url in known or seen >= MAX_NEW:
                     continue
                 _, ad_page = get(url)
                 body = text_of(ad_page)

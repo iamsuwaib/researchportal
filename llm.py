@@ -12,7 +12,9 @@ M = CFG.get("ai_models", {})
 
 OPENAI_STYLE = {  # name: (endpoint, key env, default models in order of preference)
     "groq": ("https://api.groq.com/openai/v1/chat/completions", "GROQ_API_KEY",
-             M.get("groq", ["openai/gpt-oss-120b", "qwen/qwen3-32b", "meta-llama/llama-4-scout-17b-16e-instruct"])),
+             M.get("groq", ["openai/gpt-oss-120b", "openai/gpt-oss-20b", "qwen/qwen3-32b",
+                            "meta-llama/llama-4-maverick-17b-128e-instruct", "meta-llama/llama-4-scout-17b-16e-instruct",
+                            "moonshotai/kimi-k2-instruct"])),
     "cerebras": ("https://api.cerebras.ai/v1/chat/completions", "CEREBRAS_API_KEY",
                  M.get("cerebras", ["gpt-oss-120b", "llama-3.3-70b", "qwen-3-235b-a22b-instruct-2507"])),
     "mistral": ("https://api.mistral.ai/v1/chat/completions", "MISTRAL_API_KEY",
@@ -70,8 +72,11 @@ def _openai(name, prompt, max_tokens=4000):
                         return data["choices"][0]["message"]["content"], f"{name}:{model}"
                     except Exception:
                         pass
-                raise Busy("quota")
+                quota_models = locals().get("quota_models", 0) + 1
+                continue  # this model's free quota is used up: each model has its own, try the next
             continue  # model missing or rejected: try the next model
+    if last is not None and getattr(last, "code", None) == 429:
+        raise Busy("quota")
     raise Busy(f"all models failed ({last})")
 
 
