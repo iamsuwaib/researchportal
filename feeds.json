@@ -760,5 +760,32 @@
   "url": "https://du.varbi.com/what:rssfeed/",
   "enabled": true,
   "found_by": "pattern"
+ },
+ {
+  "institution": "University of Rajshahi",
+  "city": "",
+  "country": "Bangladesh",
+  "region": "Other",
+  "url": "https://ru.varbi.com/what:rssfeed/",
+  "enabled": true,
+  "found_by": "probe"
+ },
+ {
+  "institution": "Université Shalom de Bunia",
+  "city": "",
+  "country": "Congo, the Democratic Republic of the",
+  "region": "Other",
+  "url": "https://jobs.unishabunia.org/rss",
+  "enabled": true,
+  "found_by": "probe"
+ },
+ {
+  "institution": "Southern Denmark Business School",
+  "city": "",
+  "country": "Denmark",
+  "region": "Europe",
+  "url": "https://hhs.varbi.com/what:rssfeed/",
+  "enabled": true,
+  "found_by": "probe"
  }
 ]
