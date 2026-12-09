@@ -28,7 +28,8 @@ def key_title(p):
 
 
 def valid(p):
-    missing = [k for k in REQUIRED if not str(p.get(k, "")).strip()]
+    need = [k for k in REQUIRED if not (p.get("auto") and k in ("country", "summary"))]  # writer fills these for feed items
+    missing = [k for k in need if not str(p.get(k, "")).strip()]
     if missing:
         return f"missing {', '.join(missing)}"
     if p["type"] not in ("PhD", "Postdoc"):
