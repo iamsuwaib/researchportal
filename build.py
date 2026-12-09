@@ -170,6 +170,7 @@ def foot():
       <a href="{{R}}archive.html">Closed positions</a>
       <a href="{{R}}services.html">Application help</a>
       <a href="{{R}}about.html">About</a>
+      <a href="{{R}}author.html">Founder</a>
       <a href="{{R}}contact.html">Contact</a>
       <a href="{{R}}advertise.html">Advertise with us</a>
       <a href="{{R}}privacy.html">Privacy policy</a>
@@ -485,7 +486,7 @@ def build_services(pos):
     form_attr = f'action="{e(action)}" method="post"' if action else f'action="mailto:{e(contact)}" method="post" enctype="text/plain"'
     wa_html = f' or message us on <a href="https://wa.me/{e(re.sub(r"[^0-9]", "", wa))}">WhatsApp</a>' if wa else ""
     body = f"""<section class="subhero"><div class="wrap"><h1>Application help from a working researcher</h1>
-<p class="lead">Your documents are reviewed by a postdoctoral researcher with a PhD (with honours) and peer-reviewed publications, who has applied for positions in Europe and China. You get specific comments for the position you are targeting, not a generic template.</p></div></section>
+<p class="lead">Your documents are reviewed personally by <a href="author.html">Dr. Sohaib Khan</a>, a postdoctoral researcher with a PhD (with honours) and 12 peer-reviewed publications, who has applied for positions in China, Italy and Poland. You get specific comments for the position you are targeting, not a generic template.</p></div></section>
 <div class="wrap">
   <div class="svc-grid">{cards}</div>
   <section class="order" id="order">
@@ -513,9 +514,9 @@ def build_services(pos):
 <h2>What we do</h2>
 <p>Academic job ads are scattered across thousands of university websites, written in many languages and full of jargon. We collect open PhD and postdoc positions, check each announcement, and write a short summary in plain English: the topic, the requirements, the funding and the deadline.</p>
 <h2>Who runs this site</h2>
-<p>{e(SITE)} is run by a postdoctoral researcher with a PhD in the life sciences and a record of peer-reviewed publications, who has applied for research positions in Europe and China and knows how confusing the process can be. The application services are delivered by the same researcher, not by an anonymous agency.</p>
+<p>{e(SITE)} was founded and is run by <a href="author.html">Dr. Sohaib Khan</a>, a postdoctoral researcher at the University of Gdańsk with a PhD (with honours) from the University of Rome Tor Vergata and 12 peer-reviewed publications. He has studied and worked in Pakistan, China, Italy and Poland, and knows first-hand how confusing international applications can be. The application services are delivered by him personally, not by an anonymous agency.</p>
 <h2>How listings are written</h2>
-<p>Summaries are written in our own words. Facts such as the institution, salary and deadline are taken from the announcement. Every listing links to the official page, and that page is always the final word. We remove positions from the main list automatically when the deadline passes.</p>
+<p>Listings are written with the help of AI tools, which turn each official announcement into a structured, plain-English write-up. Every write-up is checked automatically for completeness and against copying the original wording. Facts such as the institution, salary and deadline come from the announcement, every listing links to the official page, and that page is always the final word. Positions leave the main list automatically when the deadline passes.</p>
 <h2>Positions in China</h2>
 <p>We follow Chinese university and institute announcements, including those listed on Chinese postdoc recruitment portals, and translate the key information into English. Where we can, we link to the university's own announcement rather than a third-party site.</p>
 <h2>Disclaimer</h2>
@@ -529,6 +530,8 @@ def build_services(pos):
          legal.terms(SITE, BASE, contact, CUR))
     page("contact.html", f"Contact | {SITE}", "Contact ResearchScholarships about listings, services, corrections or partnerships.",
          legal.contact(SITE, contact, CFG.get("order_form_action", ""), re.sub(r"[^0-9]", "", CFG.get("whatsapp_number", ""))))
+    a_body, a_ld = legal.author(SITE, contact)
+    page("author.html", f"Dr. Sohaib Khan, founder | {SITE}", "Dr. Sohaib Khan, postdoctoral researcher and founder of ResearchScholarships: research background and why he built the site.", a_body, a_ld)
     page("advertise.html", f"Advertise with us | {SITE}", "Feature your PhD or postdoc vacancy, sponsor our newsletter or place a banner in front of researchers worldwide.",
          legal.advertise(SITE, contact, CUR, sum(1 for p in pos if p["_status"] != "closed")))
     page("404.html", f"Page not found | {SITE}", "Page not found.",
@@ -558,7 +561,7 @@ def build_status(pos):
 
 
 def build_feeds(pos, live):
-    urls = ["", "phd.html", "postdoc.html", "china.html", "services.html", "about.html", "contact.html", "advertise.html", "privacy.html", "terms.html", "archive.html"]
+    urls = ["", "phd.html", "postdoc.html", "china.html", "services.html", "about.html", "contact.html", "author.html", "advertise.html", "privacy.html", "terms.html", "archive.html"]
     urls += [f"positions/{p['id']}.html" for p in pos]
     sm = "".join(f"<url><loc>{BASE}/{u}</loc><lastmod>{TODAY.isoformat()}</lastmod></url>" for u in urls)
     (OUT / "sitemap.xml").write_text(f'<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">{sm}</urlset>', encoding="utf-8")
