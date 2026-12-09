@@ -309,6 +309,7 @@ def listing(items, preset):
   <section class="results" aria-live="polite">
     <p class="count"><strong id="count">{len(items)}</strong> open positions</p>
     <div id="jobs">{rows}</div>
+    <button type="button" id="more" class="more" hidden>Show more</button>
     <div class="empty" hidden><h3>No positions match these filters</h3><p>Try removing a filter or searching a broader word, like "biology" instead of "CRISPR screening".</p></div>
   </section>
 </div>"""

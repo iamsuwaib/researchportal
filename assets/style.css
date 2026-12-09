@@ -182,3 +182,7 @@ input[type=checkbox]{accent-color:var(--teal);width:17px;height:17px}
 .prose-page ul{padding-left:1.2em}.prose-page li{margin-bottom:6px}
 .job.featured{border-color:var(--sun-d);border-left-color:var(--sun-d);background:#FFFBEF}
 .feat{font:700 .8rem var(--body);padding:2px 9px;border-radius:999px;background:var(--sun);color:var(--ink)}
+
+.more{display:block;margin:18px auto 0;padding:12px 26px;border:1px solid var(--line);border-radius:999px;background:var(--card);font:inherit;font-weight:600;cursor:pointer}
+.more:hover{border-color:currentColor}
+.more:focus-visible{outline:2px solid currentColor;outline-offset:2px}

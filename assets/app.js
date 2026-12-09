@@ -30,6 +30,8 @@
     var count = document.getElementById("count");
     var empty = document.querySelector(".empty");
     var board = document.querySelector(".board");
+    var STEP = 20, limit = STEP, more = document.getElementById("more");
+    more.addEventListener("click", function () { limit += STEP; apply(false); });
     var lockType = board.getAttribute("data-lock-type"), lockRegion = board.getAttribute("data-lock-region");
 
     function checked(name) {
@@ -39,6 +41,7 @@
       var q = form.q.value.trim().toLowerCase(), words = q ? q.split(/\s+/) : [];
       var types = checked("type"), regions = checked("region"), fields = checked("field");
       var soon = form.soon.checked, sort = form.sort.value, t = today(), shown = 0;
+      if (push) limit = STEP;
       jobs.forEach(function (j) {
         var dl = j.dataset.deadline, days = null;
         if (dl) { var p = dl.split("-"); days = Math.round((Date.UTC(+p[0], +p[1] - 1, +p[2]) - t) / DAY); }
@@ -49,13 +52,18 @@
           (!fields.length || fields.indexOf(j.dataset.field) > -1) &&
           (!soon || (days !== null && days <= 14)) &&
           words.every(function (w) { return j.dataset.text.indexOf(w) > -1; });
-        j.hidden = !ok; if (ok) shown++;
+        j._ok = ok; if (ok) shown++;
       });
       jobs.sort(function (a, b) {
         if (a.dataset.featured !== b.dataset.featured) return b.dataset.featured.localeCompare(a.dataset.featured);
         if (sort === "new") return (b.dataset.posted || "").localeCompare(a.dataset.posted || "");
         return (a.dataset.deadline || "9999").localeCompare(b.dataset.deadline || "9999");
       }).forEach(function (j) { list.appendChild(j); });
+      var n = 0;
+      jobs.forEach(function (j) { j.hidden = !(j._ok && ++n <= limit); });
+      var left = shown - Math.min(shown, limit);
+      more.hidden = left <= 0;
+      more.textContent = "Show " + Math.min(STEP, left) + " more (" + left + " left)";
       count.textContent = shown;
       empty.hidden = shown > 0;
       if (push) {
