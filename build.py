@@ -533,6 +533,28 @@ def build_services(pos):
          '<section class="subhero"><div class="wrap"><h1>This page does not exist</h1><p class="lead">The position may have been removed. <a href="index.html">See all open positions</a>.</p></div></section>')
 
 
+def build_status(pos):
+    import collections
+    run = json.loads((ROOT / "data" / "last_run.json").read_text()) if (ROOT / "data" / "last_run.json").exists() else {}
+    vis = [p for p in pos if p["_status"] != "closed"]
+    full = sum(1 for p in vis if p.get("full"))
+    regions = collections.Counter(p["region"] for p in vis)
+    feeds = json.loads((ROOT / "feeds.json").read_text(encoding="utf-8"))
+    db = json.loads((ROOT / "data" / "positions.json").read_text(encoding="utf-8"))
+    waiting = sum(1 for p in db if p.get("needs_summary") and not p.get("hidden"))
+    rows = [("Open positions on the site", len(vis)), ("With full write-up", full), ("Short version, waiting for rewrite", len(vis) - full),
+            ("New positions waiting for their write-up (hidden)", waiting), ("Job feeds being read", len(feeds)),
+            ("Last run finished", run.get("finished", "?")), ("Feeds read / research items in feeds", f"{run.get('feeds_read','?')} / {run.get('feed_items','?')}"),
+            ("Found by web search (last run)", run.get("discovered", "?")), ("Write-ups last run", f"{run.get('written','?')} written, {run.get('failed','?')} failed"),
+            ("Written by", ", ".join(f"{k} {v}" for k, v in (run.get("by_provider") or {}).items()) or "-"),
+            ("Out of free quota", ", ".join(run.get("out_of_quota") or []) or "none")]
+    rows += [(f"Region: {r}", n) for r, n in regions.most_common()]
+    table = "".join(f"<div><dt>{e(k)}</dt><dd>{e(v)}</dd></div>" for k, v in rows)
+    page("status.html", f"System status | {SITE}", "Internal status.",
+         f'<section class="subhero"><div class="wrap"><h1>System status</h1><p class="lead">Updated by every automatic run (built {fmt_date(TODAY)}).</p></div></section><div class="wrap prose-page"><dl class="facts">{table}</dl></div>',
+         '<meta name="robots" content="noindex">')
+
+
 def build_feeds(pos, live):
     urls = ["", "phd.html", "postdoc.html", "china.html", "services.html", "about.html", "contact.html", "advertise.html", "privacy.html", "terms.html", "archive.html"]
     urls += [f"positions/{p['id']}.html" for p in pos]
@@ -559,6 +581,7 @@ def main():
     build_details(pos, live)
     build_services(pos)
     build_feeds(pos, live)
+    build_status(pos)
     print(f"Built {len(pos)} positions ({len(live)} open, {len(pos)-len(live)} closed) into {OUT}")
 
 

@@ -152,6 +152,12 @@ def main():
         done += 1
         time.sleep(3)
     DB.write_text(json.dumps(db, ensure_ascii=False, indent=1), encoding="utf-8")
+    import datetime as _dt
+    run = ROOT / "data" / "last_run.json"
+    info = json.loads(run.read_text()) if run.exists() else {}
+    info.update({"finished": _dt.datetime.utcnow().strftime("%Y-%m-%d %H:%M UTC"), "written": done, "failed": failed,
+                 "by_provider": llm.stats, "out_of_quota": sorted(llm.exhausted)})
+    run.write_text(json.dumps(info, indent=1))
     print(f"Write-ups: {done} written, {failed} failed, by provider {llm.stats}, "
           f"{max(0, len(todo) - PER_NIGHT)} left for later runs")
 

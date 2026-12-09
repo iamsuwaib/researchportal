@@ -111,6 +111,10 @@ def main():
         out = ROOT / "raw" / f"discovered-{TODAY.isoformat()}.json"
         out.parent.mkdir(exist_ok=True)
         out.write_text(json.dumps(found, ensure_ascii=False, indent=1), encoding="utf-8")
+    run = ROOT / "data" / "last_run.json"
+    info = json.loads(run.read_text()) if run.exists() else {}
+    info.update({"discovered": len(found)})
+    run.write_text(json.dumps(info, indent=1))
     print(f"Discovery: {len(slots)} searches, {checked} candidate links checked, {len(found)} verified new positions")
 
 

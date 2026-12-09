@@ -165,6 +165,8 @@ def main():
                 health[f["url"]] = health.get(f["url"], 0) + 1 if exc else 0
                 found += items
         print(f"Read {len(active)} feeds, {len(found)} research items")
+        run = ROOT / "data" / "last_run.json"
+        run.write_text(json.dumps({"feeds_read": len(active), "feed_items": len(found)}, indent=1))
         health_file.write_text(json.dumps(health, indent=0), encoding="utf-8")
     if found:
         out = ROOT / "raw" / f"feeds-{TODAY.isoformat()}.json"
