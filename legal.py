@@ -182,27 +182,16 @@ def author(site, email):
     person = {
         "@context": "https://schema.org", "@type": "Person", "name": "Dr. Sohaib Khan",
         "jobTitle": "Postdoctoral Researcher",
-        "affiliation": {"@type": "Organization", "name": "International Centre for Cancer Vaccine Science, University of Gdańsk"},
-        "alumniOf": [{"@type": "CollegeOrUniversity", "name": "University of Rome Tor Vergata"},
-                     {"@type": "CollegeOrUniversity", "name": "Ocean University of China"}],
+        "affiliation": {"@type": "Organization", "name": "University of Gdańsk"},
+        "alumniOf": {"@type": "CollegeOrUniversity", "name": "University of Rome Tor Vergata"},
         "sameAs": ["https://orcid.org/0000-0003-0618-8844"],
     }
     import json as _j
     ld = '<script type="application/ld+json">' + _j.dumps(person, ensure_ascii=False) + "</script>"
-    body = f"""<section class="subhero"><div class="wrap"><h1>Dr. Sohaib Khan</h1><p class="lead">Founder of {site}. Postdoctoral researcher in microbial genomics, molecular epidemiology and cancer transcriptomics.</p></div></section>
+    body = f"""<section class="subhero"><div class="wrap"><h1>Dr. Sohaib Khan</h1><p class="lead">Founder of {site}. Postdoctoral researcher in genomics and bioinformatics.</p></div></section>
 <div class="wrap prose-page">
-<h2>Why I built this site</h2>
-<p>I have applied for and held research positions in four countries: I studied in Pakistan, did my master's and started doctoral research in China, completed my PhD in Italy, and now work as a postdoc in Poland. Each move meant hunting through scattered university websites, ads in languages I did not read, and unclear rules about who could apply. This site is the tool I wish I had: open PhD and postdoc positions in one place, explained in plain English, with the details that matter to international applicants.</p>
-
-<h2>Research background</h2>
-<ul>
-<li><strong>Postdoctoral Researcher</strong>, International Centre for Cancer Vaccine Science (ICCVS), University of Gdańsk, Poland (since August 2025). Work on the tumour immune microenvironment in non-small cell lung cancer using bulk and single-cell RNA sequencing.</li>
-<li><strong>PhD with honours</strong> in Microbiology, Immunology, Infectious Diseases and Organ Transplantation, University of Rome Tor Vergata, Italy (2022 to 2025). Thesis on the genetic diversity and molecular epidemiology of hepatitis delta virus in Italy.</li>
-<li><strong>Doctoral research</strong> in Biochemistry and Molecular Biology, Ocean University of China, Qingdao (2019 to 2021), on nano-based treatments against <em>Helicobacter pylori</em>.</li>
-<li><strong>MSc in Genetics</strong>, Ocean University of China, Qingdao (2016 to 2019).</li>
-<li><strong>BSc in Biotechnology</strong>, University of Science and Technology Bannu, Pakistan (2011 to 2016).</li>
-<li>Author of <strong>12 peer-reviewed publications</strong>, three as first author. Full list on <a href="https://orcid.org/0000-0003-0618-8844" rel="noopener" target="_blank">ORCID</a>.</li>
-</ul>
+<h2>About me</h2>
+<p>I am a postdoctoral researcher at the University of Gdańsk, Poland, with a PhD (with honours) from the University of Rome Tor Vergata and 12 peer-reviewed publications, listed on my <a href="https://orcid.org/0000-0003-0618-8844" rel="noopener" target="_blank">ORCID profile</a>. I have studied and worked in Pakistan, China, Italy and Poland, so I know first-hand how confusing international applications can be: scattered university websites, ads in languages you do not read, and unclear rules about who can apply. This site is the tool I wish I had.</p>
 
 <h2>What I do on this site</h2>
 <ul>
