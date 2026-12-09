@@ -131,6 +131,7 @@ def head(title, desc, path, extra=""):
       <a href="{{R}}phd.html">PhD</a>
       <a href="{{R}}postdoc.html">Postdoc</a>
       <a href="{{R}}china.html">China postdocs</a>
+      <a href="{{R}}guides/index.html">Guides</a>
       <a href="{{R}}services.html" class="nav-cta">Get application help</a>
     </nav>
   </div>
@@ -170,6 +171,7 @@ def foot():
       <a href="{{R}}archive.html">Closed positions</a>
       <a href="{{R}}services.html">Application help</a>
       <a href="{{R}}about.html">About</a>
+      <a href="{{R}}guides/index.html">Guides</a>
       <a href="{{R}}author.html">Founder</a>
       <a href="{{R}}contact.html">Contact</a>
       <a href="{{R}}advertise.html">Advertise with us</a>
@@ -539,6 +541,36 @@ def build_services(pos):
          '<section class="subhero"><div class="wrap"><h1>This page does not exist</h1><p class="lead">The position may have been removed. <a href="index.html">See all open positions</a>.</p></div></section>')
 
 
+def load_guides():
+    f = ROOT / "guides" / "guides.json"
+    return json.loads(f.read_text(encoding="utf-8")) if f.exists() else []
+
+
+def build_guides():
+    gs = load_guides()
+    if not gs:
+        return
+    cards = "".join(f'<article class="guide-card"><h2><a href="{e(g["slug"])}.html">{e(g["title"])}</a></h2><p>{e(g["desc"])}</p></article>' for g in gs)
+    page("guides/index.html", f"Guides for PhD and postdoc applicants | {SITE}",
+         "Practical, step-by-step guides on scholarships, finding supervisors, emails and CVs, written from real application experience.",
+         f'<section class="subhero"><div class="wrap"><h1>Guides</h1><p class="lead">Step-by-step advice on scholarships, supervisors, emails and CVs, written from real application experience in China and Europe.</p></div></section><div class="wrap prose-page guides">{cards}</div>')
+    for g in gs:
+        body = (ROOT / "guides" / f'{g["slug"]}.html').read_text(encoding="utf-8")
+        others = "".join(f'<li><a href="{e(o["slug"])}.html">{e(o["title"])}</a></li>' for o in gs if o["slug"] != g["slug"] and o.get("topic") == g.get("topic"))
+        ld = {"@context": "https://schema.org", "@type": "Article", "headline": g["title"], "description": g["desc"],
+              "dateModified": g["updated"], "datePublished": g.get("published", g["updated"]),
+              "author": {"@type": "Person", "name": "Dr. Sohaib Khan", "url": f"{BASE}/author.html"},
+              "publisher": {"@type": "Organization", "name": SITE, "url": BASE},
+              "mainEntityOfPage": f'{BASE}/guides/{g["slug"]}.html'}
+        page(f'guides/{g["slug"]}.html', f'{g["title"]} | {SITE}', g["desc"],
+             f'<section class="subhero"><div class="wrap"><nav class="crumbs" aria-label="Breadcrumb"><a href="index.html">Guides</a></nav><h1>{e(g["title"])}</h1>'
+             f'<p class="lead">By <a href="../author.html">Dr. Sohaib Khan</a>. Updated {fmt_date(dt.date.fromisoformat(g["updated"]))}.</p></div></section>'
+             f'<div class="wrap prose-page guide">{body}'
+             + (f'<h2>Related guides</h2><ul>{others}</ul>' if others else "") +
+             '<p><a href="../index.html">Browse open PhD and postdoc positions</a></p></div>',
+             '<script type="application/ld+json">' + json.dumps(ld, ensure_ascii=False) + "</script>")
+
+
 def build_status(pos):
     import collections
     run = json.loads((ROOT / "data" / "last_run.json").read_text()) if (ROOT / "data" / "last_run.json").exists() else {}
@@ -562,7 +594,8 @@ def build_status(pos):
 
 
 def build_feeds(pos, live):
-    urls = ["", "phd.html", "postdoc.html", "china.html", "services.html", "about.html", "contact.html", "author.html", "advertise.html", "privacy.html", "terms.html", "archive.html"]
+    urls = ["", "phd.html", "postdoc.html", "china.html", "services.html", "about.html", "contact.html", "author.html", "advertise.html", "privacy.html", "terms.html", "archive.html", "guides/index.html"]
+    urls += [f'guides/{g["slug"]}.html' for g in load_guides()]
     urls += [f"positions/{p['id']}.html" for p in pos]
     sm = "".join(f"<url><loc>{BASE}/{u}</loc><lastmod>{TODAY.isoformat()}</lastmod></url>" for u in urls)
     (OUT / "sitemap.xml").write_text(f'<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">{sm}</urlset>', encoding="utf-8")
@@ -588,6 +621,7 @@ def main():
     build_services(pos)
     build_feeds(pos, live)
     build_status(pos)
+    build_guides()
     print(f"Built {len(pos)} positions ({len(live)} open, {len(pos)-len(live)} closed) into {OUT}")
 
 
