@@ -20,7 +20,7 @@ OPENAI_STYLE = {  # name: (endpoint, key env, default models in order of prefere
     "mistral": ("https://api.mistral.ai/v1/chat/completions", "MISTRAL_API_KEY",
                 M.get("mistral", ["mistral-medium-latest", "mistral-small-latest"])),
     "cloudflare": ("https://api.cloudflare.com/client/v4/accounts/{acct}/ai/v1/chat/completions", "CLOUDFLARE_API_TOKEN",
-                   M.get("cloudflare", ["@cf/deepseek-ai/deepseek-v4-flash-0731", "@cf/meta/llama-3.3-70b-instruct-fp8-fast"])),
+                   M.get("cloudflare", ["@cf/openai/gpt-oss-120b", "@cf/meta/llama-3.3-70b-instruct-fp8-fast"])),
 }
 GEMINI_MODELS = M.get("gemini", CFG.get("gemini_models", ["gemini-flash-latest", "gemini-flash-lite-latest"]))
 WRITE_ORDER = CFG.get("ai_write_order", ["groq", "cerebras", "mistral", "cloudflare", "gemini"])
@@ -110,6 +110,9 @@ def gemini(prompt, tools=None, json_mode=False):
                     quota += 1
                 break
             except (KeyError, IndexError):
+                break
+            except Exception as exc:  # timeout or network hiccup: try the next model
+                print(f"    gemini:{model} {exc.__class__.__name__}")
                 break
     if quota:
         exhausted.add("gemini")  # free daily quota used up: don't keep asking today

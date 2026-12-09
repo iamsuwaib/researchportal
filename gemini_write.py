@@ -116,7 +116,11 @@ def main():
     todo = [x for pair in __import__("itertools").zip_longest(old, new) for x in pair if x]
     done = failed = 0
     for p in todo[:PER_NIGHT]:
-        o, who, ad = write_one(p)
+        try:
+            o, who, ad = write_one(p)
+        except Exception as exc:  # never let one listing stop the whole run
+            print(f"  {p.get('id')}: {exc.__class__.__name__}")
+            o, who, ad = None, f"error {exc.__class__.__name__}", ""
         if o is None:
             print(f"  {p.get('id')}: {who}")
             if who == "no provider available":
