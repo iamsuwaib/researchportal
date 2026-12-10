@@ -23590,30 +23590,74 @@
   "hidden": true
  },
  {
-  "title": "上海交通大学集成电路学院刘清坤课题组   双一流院校 | 公立（国有）       国家级青年人才，发Nature等顶刊60余篇|2026年招收博士后   查看详情",
+  "title": "Postdoctoral Researcher Positions in Micro-Nano Robotics and Intelligent Systems",
   "type": "Postdoc",
-  "institution": "",
-  "department": "",
-  "city": "",
+  "institution": "Shanghai Jiao Tong University",
+  "department": "School of Integrated Circuits",
+  "city": "Shanghai",
   "country": "China",
   "region": "China",
-  "field": "Multiple disciplines",
+  "field": "Engineering",
   "funding": "Not stated",
   "duration": "Not stated",
   "deadline": "Rolling",
   "posted": "2026-12-09",
-  "summary": "",
-  "requirements": [],
+  "summary": "Shanghai Jiao Tong University is hiring multiple postdoctoral researchers to work in Professor Qingkun Liu's research group. The team focuses on micro-nano robotics, micro-electromechanical systems, flexible electronics, and smart materials for medical and technical uses. Successful candidates will drive scientific investigations, author publications, and help guide student researchers.",
+  "requirements": [
+   "Hold or soon receive a PhD in a relevant scientific or engineering discipline",
+   "Show strong self-motivation and the ability to collaborate well in a team environment",
+   "Demonstrate research background or interest in micro-nano manufacturing, robotics, flexible electronics, or smart materials",
+   "Record of publishing high-quality academic papers"
+  ],
   "official_url": "https://www.gaoxiaojob.com/announcement/detail/389159.html",
   "source_url": "https://www.gaoxiaojob.com/announcement/detail/389159.html",
   "verified_on": "2026-12-09",
   "auto": true,
-  "needs_summary": true,
   "china_portal": "gaoxiaojob.com",
   "added_on": "2026-12-09",
   "id": "nature-60-2026",
   "link_ok": true,
-  "write_tries": 2
+  "write_tries": 2,
+  "full": {
+   "about": "The research group is led by an associate professor who serves as a national young talent awardee and a chief scientist for national key research programs. The laboratory investigates micro-nano robotics, innovative construction materials, fabrication techniques, and control systems, with medical procedures and health diagnostics as key application areas. Group members regularly publish findings in high-impact international journals like Nature, Nature Materials, and Science Robotics.\n\nOpenings are available across four specific research directions: micro-fabrication and MEMS, micro-nano robotics, flexible electronics, and smart materials. Candidates will find a dynamic environment supported by joint enterprise laboratories and specialized technical equipment. The work bridges multiple technical and medical domains, offering great prospects for cross-disciplinary breakthroughs.",
+   "duties": [
+    "Carry out independent investigations or contribute to ongoing laboratory projects matching your background",
+    "Write manuscripts for academic journals and file invention patents",
+    "Help draft proposals to secure external research funding",
+    "Assist with supervising undergraduate and graduate students alongside general day-to-day lab maintenance"
+   ],
+   "team": "The team operates under expert mentorship with a strong track record of high-profile outputs and international collaborations. Members benefit from active connections to global academic networks and specialized joint laboratories.",
+   "offer": [
+    "Annual salary package structured around a staff position",
+    "Access to campus postdoctoral housing or housing allowances",
+    "Assistance with regional household registration (hukou) and schooling arrangements for children",
+    "Standard university welfare benefits for postdoctoral staff"
+   ],
+   "essential": [
+    "Doctoral degree obtained or near completion in relevant engineering, material science, chemistry, computer science, or medical fields",
+    "Proven interest or specialization in one of the team's four core focus areas",
+    "Strong drive for independent research combined with teamwork skills"
+   ],
+   "desirable": [
+    "Prior publication record featuring high-tier peer-reviewed articles",
+    "Experience with micro-machining, sensor fabrication, smart materials synthesis, or medical device development"
+   ],
+   "how_to_apply": [
+    "Prepare a comprehensive CV containing contact details, educational and professional history, a summary of past projects, a list of technical skills, and a publication record",
+    "Send your application package via email to the designated group address",
+    "Include a specific subject line format stating the intended position, your full name, and the recruitment portal name",
+    "Submit materials by the rolling deadline indicated in the announcement"
+   ],
+   "contact": "Send inquiries and application documents to Professor Qingkun Liu via email at qingkun.liu@sjtu.edu.cn.",
+   "notes": [
+    "Specific eligibility criteria depend on the chosen research direction and background requirements outlined in the text",
+    "The official announcement page serves as the definitive source for any updates or changes",
+    "Visa regulations and international application procedures should be verified directly through official institutional channels",
+    "Applicants are encouraged to apply for external funding initiatives like national and municipal postdoctoral support schemes"
+   ]
+  },
+  "enriched": true,
+  "written_by": "gemini:gemini-flash-lite-latest"
  },
  {
   "title": "Postdoctoral Research Fellow in Local History and Party History",
@@ -29844,31 +29888,77 @@
   "written_by": "gemini:gemini-flash-lite-latest"
  },
  {
-  "title": "PI直招    中国科学院分子细胞科学卓越创新中心杜振海组2027年招聘博士后    12.09发布         生物学    1 职位 | 招 若干 人 | 截止日期：详见正文     上海     查看详情",
+  "title": "Postdoc in Epigenetics and Three-Dimensional Genomics",
   "type": "Postdoc",
-  "institution": "PI直招    中国科学院分子细胞科学卓越创新中心杜振海组",
-  "department": "",
-  "city": "",
+  "institution": "Center for Excellence in Molecular Cell Science, Chinese Academy of Sciences",
+  "department": "Zhenhai Du Research Group",
+  "city": "Shanghai",
   "country": "China",
   "region": "China",
-  "field": "Multiple disciplines",
-  "funding": "See official announcement",
+  "field": "Life Sciences & Medicine",
+  "funding": "Competitive salary and allowances based on institutional guidelines",
   "duration": "Not stated",
   "deadline": "Rolling",
   "posted": "2026-12-09",
-  "summary": "A postdoctoral position in China. The full English write-up is being prepared.",
-  "requirements": [],
+  "summary": "A postdoctoral position is available in the Zhenhai Du Research Group at the Center for Excellence in Molecular Cell Science, Chinese Academy of Sciences in Shanghai. The researcher will investigate the dynamic nuclear organization and epigenetic regulation of mammalian gametogenesis and early embryonic development using multi-omics and advanced genomic tools.",
+  "requirements": [
+   "Recent PhD degree obtained within the last three years in molecular biology, cell biology, bioinformatics, or a closely related field",
+   "Strong hands-on background in cellular and molecular laboratory procedures",
+   "Track record of first-author publications in peer-reviewed journals",
+   "Proficiency in English for academic reading, writing, and communication"
+  ],
   "official_url": "https://www.gaoxiaojob.com/announcement/detail/452074.html",
   "source_url": "https://boshihou.gaoxiaojob.com/gonggao",
   "verified_on": "2026-12-09",
   "auto": true,
-  "needs_summary": true,
   "china_portal": "gaoxiaojob.com",
   "added_on": "2026-12-09",
   "id": "pi-2027-12-09-1",
   "expires": "2027-01-23",
   "link_ok": true,
-  "write_tries": 1
+  "write_tries": 1,
+  "full": {
+   "about": "The laboratory focuses on understanding how nuclear spatial organization is dynamically controlled during mammalian gametogenesis, early embryonic development, and associated conditions. By combining advanced low-input omics, chromatin mapping, molecular interaction assays, and 3D genome manipulation methods with developmental biology and bioinformatics, the group explores epigenetics and structural genomics. The team provides a supportive environment aimed at fostering independent principal investigators and producing high-impact discoveries.",
+   "duties": [
+    "Conduct independent research projects focusing on three-dimensional genomics and epigenetic regulation",
+    "Develop and apply high-sensitivity omics technologies and genome manipulation methods",
+    "Analyze complex biological and genomic datasets",
+    "Collaborate with team members and contribute to academic publications and grant applications"
+   ],
+   "team": "The research group is part of a premier life sciences institute in Shanghai with a strong publication record in top-tier international journals and a highly collaborative international atmosphere.",
+   "offer": [
+    "Competitive salary and regular institutional benefits",
+    "Standard social insurance and housing fund contributions",
+    "Support for local household registration and housing arrangements in Shanghai",
+    "Assistance with applying for external funding grants and fellowships"
+   ],
+   "essential": [
+    "PhD qualification in a relevant discipline earned within the past three years",
+    "Core technical skills in gene cloning, cell culture, flow cytometry, or animal experiments",
+    "Demonstrated research productivity through first-author papers",
+    "Strong self-motivation, collaborative spirit, and commitment to scientific inquiry"
+   ],
+   "desirable": [
+    "Experience with CRISPR-Cas9 technology for genetic screening, genome editing, or mouse model generation",
+    "Proficiency in generating genomic libraries such as RNA-seq, ATAC-seq, ChIP-seq, Hi-C, or single-cell multi-omics",
+    "Ability to independently process and analyze high-throughput sequencing data"
+   ],
+   "how_to_apply": [
+    "Prepare a complete curriculum vitae containing a recent photograph, educational background, research history, and publication list",
+    "Write a cover letter outlining research interests, scientific background, and career goals",
+    "Include full-text copies of first-author research publications",
+    "Provide names and contact information for two to three professional references",
+    "Combine all documents into PDF format and send them to zhenhai.du@sibcb.ac.cn with the email subject indicating name, position, and source"
+   ],
+   "contact": "Zhenhai Du via email at zhenhai.du@sibcb.ac.cn",
+   "notes": [
+    "Applications are accepted on an ongoing basis with interviews scheduled for suitable candidates as soon as possible",
+    "The official announcement page serves as the authoritative reference for all application details",
+    "Applicants should check institutional guidelines directly regarding exact visa and work permit policies for international candidates"
+   ]
+  },
+  "enriched": true,
+  "written_by": "gemini:gemini-flash-lite-latest"
  },
  {
   "title": "Special Research Assistant and Postdoctoral Positions in Microelectronics and Integrated Circuits",
@@ -31635,7 +31725,8 @@
   "added_on": "2026-12-09",
   "id": "ume-university-norpod-collaborative-postdoctoral-programme-by-nordic-e",
   "link_ok": true,
-  "hidden": true
+  "hidden": true,
+  "needs_summary": true
  },
  {
   "title": "博士后招聘网2026年12月9日博士后招聘招收信息更新汇总",
@@ -34034,7 +34125,8 @@
   "added_on": "2026-12-09",
   "id": "l-universit-shalom-de-bunia-c-l-bre-les-laur-ats-de-la-premi-re-cohort",
   "link_ok": true,
-  "hidden": true
+  "hidden": true,
+  "needs_summary": true
  },
  {
   "title": "Postdoctoral Position in Performance Measurement and Management Control in Small and Medium-Sized Enterprises",
@@ -37299,5 +37391,2771 @@
   },
   "enriched": true,
   "written_by": "groq:openai/gpt-oss-120b"
+ },
+ {
+  "title": "全职博士后       面议   长沙 | 招若干人       关联公告   中南大学土木工程学院备战2027·第二届海内外优秀青年人才（广州）交流对接会暨国际青年学者论坛           有福利   提供住房公寓，五险二金，租房补贴，子女入学安排",
+  "type": "Postdoc",
+  "institution": "",
+  "department": "",
+  "city": "",
+  "country": "China",
+  "region": "China",
+  "field": "Multiple disciplines",
+  "funding": "Not stated",
+  "duration": "Not stated",
+  "deadline": "Rolling",
+  "posted": "2026-12-10",
+  "summary": "",
+  "requirements": [],
+  "official_url": "https://www.gaoxiaojob.com/job/detail/2428705.html",
+  "source_url": "https://www.gaoxiaojob.com/job/detail/2428705.html",
+  "verified_on": "2026-12-10",
+  "auto": true,
+  "needs_summary": true,
+  "china_portal": "gaoxiaojob.com",
+  "added_on": "2026-12-10",
+  "id": "2027-589",
+  "link_ok": true
+ },
+ {
+  "title": "科研博士后       面议   武汉 | 招若干人       关联公告   华中师范大学备战2027·第二届海内外优秀青年人才（广州）交流对接会暨国际青年学者论坛           专业方向   哲学,应用经济学,法学与法律,政治学,社会学,马克思主义理论,教育学,心理学,体育学,中国语言文学",
+  "type": "Postdoc",
+  "institution": "",
+  "department": "",
+  "city": "",
+  "country": "China",
+  "region": "China",
+  "field": "Multiple disciplines",
+  "funding": "Not stated",
+  "duration": "Not stated",
+  "deadline": "Rolling",
+  "posted": "2026-12-10",
+  "summary": "",
+  "requirements": [],
+  "official_url": "https://www.gaoxiaojob.com/job/detail/2428698.html",
+  "source_url": "https://www.gaoxiaojob.com/job/detail/2428698.html",
+  "verified_on": "2026-12-10",
+  "auto": true,
+  "needs_summary": true,
+  "china_portal": "gaoxiaojob.com",
+  "added_on": "2026-12-10",
+  "id": "2027-590",
+  "link_ok": true
+ },
+ {
+  "title": "博士后-纳米电子和光电器件团队       面议   上海 | 招若干人       关联公告   上海交通大学集成电路学院纳米电子和光电器件团队2026年招聘教师和博士后           有福利   提供住房公寓，住房补贴，绩效奖金，落户办理",
+  "type": "Postdoc",
+  "institution": "",
+  "department": "",
+  "city": "",
+  "country": "China",
+  "region": "China",
+  "field": "Multiple disciplines",
+  "funding": "Not stated",
+  "duration": "Not stated",
+  "deadline": "Rolling",
+  "posted": "2026-12-10",
+  "summary": "",
+  "requirements": [],
+  "official_url": "https://www.gaoxiaojob.com/job/detail/2404976.html",
+  "source_url": "https://www.gaoxiaojob.com/job/detail/2404976.html",
+  "verified_on": "2026-12-10",
+  "auto": true,
+  "needs_summary": true,
+  "china_portal": "gaoxiaojob.com",
+  "added_on": "2026-12-10",
+  "id": "2026-591",
+  "link_ok": true
+ },
+ {
+  "title": "博士后-RBD的生物钟基因及肠道菌群失调研究（乐卫东教授课题组）       30万/年   上海 | 招若干人       关联公告   上海健康医学院2026年博士后招聘公告           有福利   科研启动费，五险一金",
+  "type": "Postdoc",
+  "institution": "",
+  "department": "",
+  "city": "",
+  "country": "China",
+  "region": "China",
+  "field": "Multiple disciplines",
+  "funding": "Not stated",
+  "duration": "Not stated",
+  "deadline": "Rolling",
+  "posted": "2026-12-10",
+  "summary": "",
+  "requirements": [],
+  "official_url": "https://www.gaoxiaojob.com/job/detail/94975.html",
+  "source_url": "https://www.gaoxiaojob.com/job/detail/94975.html",
+  "verified_on": "2026-12-10",
+  "auto": true,
+  "needs_summary": true,
+  "china_portal": "gaoxiaojob.com",
+  "added_on": "2026-12-10",
+  "id": "rbd-30-2026",
+  "link_ok": true
+ },
+ {
+  "title": "博士后研究人员          57万/年   广州 | 招若干人       关联公告   年薪可达57万以上，华南理工大学建筑学院伍志斌教授课题组2026年博士后研究人员招聘公告           有福利   提供住房公寓，五险一金，租房补贴，子女入学安排",
+  "type": "Postdoc",
+  "institution": "",
+  "department": "",
+  "city": "",
+  "country": "China",
+  "region": "China",
+  "field": "Multiple disciplines",
+  "funding": "Not stated",
+  "duration": "Not stated",
+  "deadline": "Rolling",
+  "posted": "2026-12-10",
+  "summary": "",
+  "requirements": [],
+  "official_url": "https://www.gaoxiaojob.com/job/detail/2092415.html",
+  "source_url": "https://www.gaoxiaojob.com/job/detail/2092415.html",
+  "verified_on": "2026-12-10",
+  "auto": true,
+  "needs_summary": true,
+  "china_portal": "gaoxiaojob.com",
+  "added_on": "2026-12-10",
+  "id": "57-57-2026",
+  "link_ok": true
+ },
+ {
+  "title": "博士后          面议   温州 | 招若干人       关联公告   温州医科大学宋伟宏院士团队/包敏课题组高薪全球招聘研究员、副研究员、博士后           专业方向   生物学,力学,材料科学与工程,生物医学工程,基础医学,临床医学,口腔医学,公共卫生与预防医学,中医学,中西医",
+  "type": "Postdoc",
+  "institution": "",
+  "department": "",
+  "city": "",
+  "country": "China",
+  "region": "China",
+  "field": "Multiple disciplines",
+  "funding": "Not stated",
+  "duration": "Not stated",
+  "deadline": "Rolling",
+  "posted": "2026-12-10",
+  "summary": "",
+  "requirements": [],
+  "official_url": "https://www.gaoxiaojob.com/job/detail/2322410.html",
+  "source_url": "https://www.gaoxiaojob.com/job/detail/2322410.html",
+  "verified_on": "2026-12-10",
+  "auto": true,
+  "needs_summary": true,
+  "china_portal": "gaoxiaojob.com",
+  "added_on": "2026-12-10",
+  "id": "-594",
+  "link_ok": true
+ },
+ {
+  "title": "博士后          面议   无锡 | 招若干人       关联公告   东南大学2026年博士后招聘｜不把未来只押在“留校”上           有福利   提供住房公寓，定期/免费体检，公费医疗，子女教育协助，人才补贴",
+  "type": "Postdoc",
+  "institution": "",
+  "department": "",
+  "city": "",
+  "country": "China",
+  "region": "China",
+  "field": "Multiple disciplines",
+  "funding": "Not stated",
+  "duration": "Not stated",
+  "deadline": "Rolling",
+  "posted": "2026-12-10",
+  "summary": "",
+  "requirements": [],
+  "official_url": "https://www.gaoxiaojob.com/job/detail/2196310.html",
+  "source_url": "https://www.gaoxiaojob.com/job/detail/2196310.html",
+  "verified_on": "2026-12-10",
+  "auto": true,
+  "needs_summary": true,
+  "china_portal": "gaoxiaojob.com",
+  "added_on": "2026-12-10",
+  "id": "2026-595",
+  "link_ok": true
+ },
+ {
+  "title": "博士后          面议   郑州 | 招若干人       关联公告   待遇优厚+事业编制！河南省医学科学院生物治疗研究所2026年诚聘高层次英才           有福利   科研启动费，生活补贴",
+  "type": "Postdoc",
+  "institution": "",
+  "department": "",
+  "city": "",
+  "country": "China",
+  "region": "China",
+  "field": "Multiple disciplines",
+  "funding": "Not stated",
+  "duration": "Not stated",
+  "deadline": "Rolling",
+  "posted": "2026-12-10",
+  "summary": "",
+  "requirements": [],
+  "official_url": "https://www.gaoxiaojob.com/job/detail/2211712.html",
+  "source_url": "https://www.gaoxiaojob.com/job/detail/2211712.html",
+  "verified_on": "2026-12-10",
+  "auto": true,
+  "needs_summary": true,
+  "china_portal": "gaoxiaojob.com",
+  "added_on": "2026-12-10",
+  "id": "2026-596",
+  "link_ok": true
+ },
+ {
+  "title": "博士后-朱才英课题组          30万/年   海口 | 招若干人       关联公告   海南省医学科学院朱才英课题组2026年招聘公告           有福利   住房补贴，五险一金，子女入学安排",
+  "type": "Postdoc",
+  "institution": "",
+  "department": "",
+  "city": "",
+  "country": "China",
+  "region": "China",
+  "field": "Multiple disciplines",
+  "funding": "Not stated",
+  "duration": "Not stated",
+  "deadline": "Rolling",
+  "posted": "2026-12-10",
+  "summary": "",
+  "requirements": [],
+  "official_url": "https://www.gaoxiaojob.com/job/detail/2275839.html",
+  "source_url": "https://www.gaoxiaojob.com/job/detail/2275839.html",
+  "verified_on": "2026-12-10",
+  "auto": true,
+  "needs_summary": true,
+  "china_portal": "gaoxiaojob.com",
+  "added_on": "2026-12-10",
+  "id": "30-2026-597",
+  "link_ok": true
+ },
+ {
+  "title": "博士后-微纳加工与微机电系统方向          面议   上海 | 招若干人       关联公告   国家级青年人才，发Nature等顶刊60余篇|上海交通大学集成电路学院刘清坤课题组2026年招收博士后           有福利   提供住房公寓，住房补贴，落户办理，子女入学安排",
+  "type": "Postdoc",
+  "institution": "",
+  "department": "",
+  "city": "",
+  "country": "China",
+  "region": "China",
+  "field": "Multiple disciplines",
+  "funding": "Not stated",
+  "duration": "Not stated",
+  "deadline": "Rolling",
+  "posted": "2026-12-10",
+  "summary": "",
+  "requirements": [],
+  "official_url": "https://www.gaoxiaojob.com/job/detail/2094961.html",
+  "source_url": "https://www.gaoxiaojob.com/job/detail/2094961.html",
+  "verified_on": "2026-12-10",
+  "auto": true,
+  "needs_summary": true,
+  "china_portal": "gaoxiaojob.com",
+  "added_on": "2026-12-10",
+  "id": "nature-60-2026-598",
+  "link_ok": true
+ },
+ {
+  "title": "博士后-柳景青教授课题组          面议   天津 | 招若干人       关联公告   浙江大学柳景青教授课题组2025-2026年招聘公告           专业方向   仪器科学与技术,电子科学与技术,信息与通信工程,集成电路科学与工程",
+  "type": "Postdoc",
+  "institution": "",
+  "department": "",
+  "city": "",
+  "country": "China",
+  "region": "China",
+  "field": "Multiple disciplines",
+  "funding": "Not stated",
+  "duration": "Not stated",
+  "deadline": "Rolling",
+  "posted": "2026-12-10",
+  "summary": "",
+  "requirements": [],
+  "official_url": "https://www.gaoxiaojob.com/job/detail/1556504.html",
+  "source_url": "https://www.gaoxiaojob.com/job/detail/1556504.html",
+  "verified_on": "2026-12-10",
+  "auto": true,
+  "needs_summary": true,
+  "china_portal": "gaoxiaojob.com",
+  "added_on": "2026-12-10",
+  "id": "2025-2026",
+  "link_ok": true
+ },
+ {
+  "title": "Postdoctoral Researcher in Molecular Cancer Therapy",
+  "type": "Postdoc",
+  "institution": "ki (Varbi)",
+  "department": "",
+  "city": "",
+  "country": "Sweden",
+  "region": "Europe",
+  "field": "Computer Science & AI",
+  "funding": "See official announcement",
+  "duration": "Not stated",
+  "deadline": "Rolling",
+  "posted": "2026-12-07",
+  "summary": "A postdoctoral research role at ki (Varbi) working on \"Postdoctoral Researcher in Molecular Cancer Therapy\". Funding, eligibility and how to apply are set out in the official announcement, so read it in full before applying.",
+  "requirements": [],
+  "official_url": "https://ki.varbi.com/se/what:job/jobID:999076/",
+  "source_url": "https://ki.varbi.com/what:rssfeed/",
+  "verified_on": "2026-12-10",
+  "auto": true,
+  "needs_summary": true,
+  "expires": "2027-01-21",
+  "added_on": "2026-12-10",
+  "id": "postdoctoral-researcher-in-molecular-cancer-therapy-ki-varbi-600",
+  "link_ok": true
+ },
+ {
+  "title": "Postdoctoral Scholarship in ChAT-PET Tracer Development and Molecular Imaging for Neurodegenerative Diseases- with a focus on Alzheimer´s Disease and ALS (scholarship)",
+  "type": "Postdoc",
+  "institution": "ki (Varbi)",
+  "department": "",
+  "city": "",
+  "country": "Sweden",
+  "region": "Europe",
+  "field": "Life Sciences & Medicine",
+  "funding": "See official announcement",
+  "duration": "Not stated",
+  "deadline": "Rolling",
+  "posted": "2026-12-04",
+  "summary": "A postdoctoral research role at ki (Varbi) working on \"Postdoctoral Scholarship in ChAT-PET Tracer Development and Molecular Imaging for Neurodegenerative Diseases- with a focus on Alzheimer´s Disease and ALS (scholarship)\". Funding, eligibility and how to apply are set out in the official announcement, so read it in full before applying.",
+  "requirements": [],
+  "official_url": "https://ki.varbi.com/se/what:job/jobID:994437/",
+  "source_url": "https://ki.varbi.com/what:rssfeed/",
+  "verified_on": "2026-12-10",
+  "auto": true,
+  "needs_summary": true,
+  "expires": "2027-01-18",
+  "added_on": "2026-12-10",
+  "id": "postdoctoral-scholarship-in-chat-pet-tracer-development-and-molecular-601",
+  "link_ok": true
+ },
+ {
+  "title": "Postdoctoral Researcher in infection immunology and next-generation diagnostics for mosquito-borne viruses",
+  "type": "Postdoc",
+  "institution": "ki (Varbi)",
+  "department": "",
+  "city": "",
+  "country": "Sweden",
+  "region": "Europe",
+  "field": "Life Sciences & Medicine",
+  "funding": "See official announcement",
+  "duration": "Not stated",
+  "deadline": "Rolling",
+  "posted": "2026-11-27",
+  "summary": "A postdoctoral research role at ki (Varbi) working on \"Postdoctoral Researcher in infection immunology and next-generation diagnostics for mosquito-borne viruses\". Funding, eligibility and how to apply are set out in the official announcement, so read it in full before applying.",
+  "requirements": [],
+  "official_url": "https://ki.varbi.com/se/what:job/jobID:995327/",
+  "source_url": "https://ki.varbi.com/what:rssfeed/",
+  "verified_on": "2026-12-10",
+  "auto": true,
+  "needs_summary": true,
+  "expires": "2027-01-11",
+  "added_on": "2026-12-10",
+  "id": "postdoctoral-researcher-in-infection-immunology-and-next-generation-di-602",
+  "link_ok": true
+ },
+ {
+  "title": "Postdoctoral Researcher - Are you interested in discovering how metabolism shapes stem cell aging?",
+  "type": "Postdoc",
+  "institution": "ki (Varbi)",
+  "department": "",
+  "city": "",
+  "country": "Sweden",
+  "region": "Europe",
+  "field": "Computer Science & AI",
+  "funding": "See official announcement",
+  "duration": "Not stated",
+  "deadline": "Rolling",
+  "posted": "2026-11-26",
+  "summary": "A postdoctoral research role at ki (Varbi) working on \"Postdoctoral Researcher - Are you interested in discovering how metabolism shapes stem cell aging?\". Funding, eligibility and how to apply are set out in the official announcement, so read it in full before applying.",
+  "requirements": [],
+  "official_url": "https://ki.varbi.com/se/what:job/jobID:994310/",
+  "source_url": "https://ki.varbi.com/what:rssfeed/",
+  "verified_on": "2026-12-10",
+  "auto": true,
+  "needs_summary": true,
+  "expires": "2027-01-10",
+  "added_on": "2026-12-10",
+  "id": "postdoctoral-researcher-are-you-interested-in-discovering-how-metaboli-603",
+  "link_ok": true
+ },
+ {
+  "title": "Postdoctoral studies in Vascular Biology – vascular malformations, heart failure and oncogenic transformation (2 scholarship fellowships)",
+  "type": "Postdoc",
+  "institution": "ki (Varbi)",
+  "department": "",
+  "city": "",
+  "country": "Sweden",
+  "region": "Europe",
+  "field": "Computer Science & AI",
+  "funding": "See official announcement",
+  "duration": "Not stated",
+  "deadline": "Rolling",
+  "posted": "2026-11-17",
+  "summary": "A postdoctoral research role at ki (Varbi) working on \"Postdoctoral studies in Vascular Biology – vascular malformations, heart failure and oncogenic transformation (2 scholarship fellowships)\". Funding, eligibility and how to apply are set out in the official announcement, so read it in full before applying.",
+  "requirements": [],
+  "official_url": "https://ki.varbi.com/se/what:job/jobID:991921/",
+  "source_url": "https://ki.varbi.com/what:rssfeed/",
+  "verified_on": "2026-12-10",
+  "auto": true,
+  "needs_summary": true,
+  "expires": "2027-01-01",
+  "added_on": "2026-12-10",
+  "id": "postdoctoral-studies-in-vascular-biology-vascular-malformations-heart-604",
+  "link_ok": true
+ },
+ {
+  "title": "Postdoctoral Researcher and Organoid Platform Lead in Respiratory Mucosal Immunology",
+  "type": "Postdoc",
+  "institution": "ki (Varbi)",
+  "department": "",
+  "city": "",
+  "country": "Sweden",
+  "region": "Europe",
+  "field": "Computer Science & AI",
+  "funding": "See official announcement",
+  "duration": "Not stated",
+  "deadline": "Rolling",
+  "posted": "2026-11-16",
+  "summary": "A postdoctoral research role at ki (Varbi) working on \"Postdoctoral Researcher and Organoid Platform Lead in Respiratory Mucosal Immunology\". Funding, eligibility and how to apply are set out in the official announcement, so read it in full before applying.",
+  "requirements": [],
+  "official_url": "https://ki.varbi.com/se/what:job/jobID:990285/",
+  "source_url": "https://ki.varbi.com/what:rssfeed/",
+  "verified_on": "2026-12-10",
+  "auto": true,
+  "needs_summary": true,
+  "expires": "2026-12-31",
+  "added_on": "2026-12-10",
+  "id": "postdoctoral-researcher-and-organoid-platform-lead-in-respiratory-muco-605",
+  "link_ok": true
+ },
+ {
+  "title": "Postdoctoral Researcher in mechano-immunology",
+  "type": "Postdoc",
+  "institution": "ki (Varbi)",
+  "department": "",
+  "city": "",
+  "country": "Sweden",
+  "region": "Europe",
+  "field": "Life Sciences & Medicine",
+  "funding": "See official announcement",
+  "duration": "Not stated",
+  "deadline": "Rolling",
+  "posted": "2026-11-16",
+  "summary": "A postdoctoral research role at ki (Varbi) working on \"Postdoctoral Researcher in mechano-immunology\". Funding, eligibility and how to apply are set out in the official announcement, so read it in full before applying.",
+  "requirements": [],
+  "official_url": "https://ki.varbi.com/se/what:job/jobID:991125/",
+  "source_url": "https://ki.varbi.com/what:rssfeed/",
+  "verified_on": "2026-12-10",
+  "auto": true,
+  "needs_summary": true,
+  "expires": "2026-12-31",
+  "added_on": "2026-12-10",
+  "id": "postdoctoral-researcher-in-mechano-immunology-ki-varbi-606",
+  "link_ok": true
+ },
+ {
+  "title": "Doctoral Programme in Musical Heritage – Artistic Research, Sources, Memories and Innovations",
+  "type": "PhD",
+  "institution": "Conservatorio Statale di Musica Lorenzo Perosi",
+  "department": "Conservatory of Music \"L. Perosi\"",
+  "city": "Campobasso",
+  "country": "Italy",
+  "region": "Europe",
+  "field": "Humanities & Arts",
+  "funding": "Not stated",
+  "duration": "Not stated",
+  "deadline": "2027-01-05",
+  "posted": "2026-12-10",
+  "summary": "The Conservatory of Music \"L. Perosi\" in Campobasso is offering three PhD positions in Musical Heritage. The programme focuses on the musical heritage of Molise and Southern Italy through interdisciplinary research that blends musicology, performance, composition and new media. Applicants should be early‑stage researchers with 0‑4 years of postgraduate experience.",
+  "requirements": [
+   "Early‑stage researcher with 0‑4 years of postgraduate experience",
+   "International candidates allowed",
+   "Research can be carried out in the EU"
+  ],
+  "official_url": "https://www.conservatorioperosi.it/cms/it/xlii-ciclo.html",
+  "source_url": "https://bandi.mur.gov.it/doctorate.php/public/fellowship/id_fellow/321374",
+  "verified_on": "2026-12-10",
+  "auto": true,
+  "italy_mur": true,
+  "added_on": "2026-12-10",
+  "id": "patrimonio-musicale-ricerca-artistica-fonti-memorie-e-innovazioni",
+  "link_ok": true,
+  "full": {
+   "about": "The doctoral programme aims to deepen knowledge of the musical traditions of Molise and the wider southern Italy region. It combines theoretical study with practical application, encouraging students to explore historical sources, perform and compose, and to reinterpret heritage through modern musical languages such as jazz, electronic music and ethnomusicology. The curriculum is designed to foster advanced interdisciplinary skills, including historical‑musicological analysis, pedagogical methods, and innovative performance practices.\n\nStudents will work closely with faculty from the Conservatory and may collaborate with external partners across the EU. The programme encourages the production of original research that contributes to the preservation and revitalisation of regional musical heritage.\n\nThe research will be conducted in the EU, with the possibility to travel to partner institutions for fieldwork or archival research.",
+   "duties": [
+    "Conduct original research on musical heritage of Molise and Southern Italy",
+    "Analyse historical sources and repertoires",
+    "Compose and perform new works based on regional traditions",
+    "Publish findings in academic journals and present at conferences",
+    "Collaborate with faculty and external partners"
+   ],
+   "team": "Faculty members from the Conservatory of Music \"L. Perosi\" specialise in musicology, performance, composition and new media. Students will be mentored by senior researchers and have access to the Conservatory’s performance spaces, recording studios and archival collections.\n\nThe programme also offers opportunities to network with scholars and practitioners across Europe through joint projects and conferences organised by the MUR and Cineca.\n\n",
+   "offer": [
+    "Funding provided by the Conservatorio Statale di Musica Lorenzo Perosi",
+    "No specific salary or stipend details are provided",
+    "Contract type and duration not specified",
+    "Start date flexible, to be agreed with the institution"
+   ],
+   "essential": [
+    "PhD candidate in musicology, performance, composition or related field",
+    "Strong research proposal in musical heritage",
+    "English proficiency sufficient for academic work"
+   ],
+   "desirable": [
+    "Experience with ethnomusicology, jazz or electronic music",
+    "Knowledge of Italian language and culture",
+    "Previous publication record"
+   ],
+   "how_to_apply": [
+    "Visit the official application page: https://www.conservatorioperosi.it/cms/it/xlii-ciclo.html",
+    "Submit application materials via the online portal (details on the page)",
+    "Include CV, research proposal, academic transcripts and two references",
+    "Deadline: 5 January 2027, 23:59"
+   ],
+   "contact": "For questions, email dottorati@conservatorioperosi.it or call +39 0874 90041",
+   "notes": [
+    "Only international candidates are eligible; research must be carried out in the EU",
+    "The official website is the definitive source of information; do not rely on third‑party postings",
+    "Language requirements are not specified; contact the institution for clarification on language proficiency"
+   ]
+  },
+  "enriched": true,
+  "written_by": "groq:openai/gpt-oss-20b"
+ },
+ {
+  "title": "Bando Di Concorso Per L’Ammissione Ai Corsi Di Dottorato Del Xlii Ciclo - A.A.2026/2027",
+  "type": "PhD",
+  "institution": "",
+  "department": "",
+  "city": "",
+  "country": "Italy",
+  "region": "Europe",
+  "field": "Multiple disciplines",
+  "funding": "Not stated",
+  "duration": "3 years",
+  "deadline": "2026-12-11",
+  "posted": "2026-12-10",
+  "summary": "",
+  "requirements": [],
+  "official_url": "https://bandi.mur.gov.it/doctorate.php/public/fellowship/id_fellow/320108",
+  "source_url": "https://bandi.mur.gov.it/doctorate.php/public/fellowship/id_fellow/320108",
+  "verified_on": "2026-12-10",
+  "auto": true,
+  "needs_summary": true,
+  "italy_mur": true,
+  "added_on": "2026-12-10",
+  "id": "bando-di-concorso-per-l-ammissione-ai-corsi-di-dottorato-del-xlii-cicl",
+  "link_ok": true,
+  "write_tries": 1
+ },
+ {
+  "title": "Il GSSI bandisce un concorso per titoli ed esami per l’accesso al XLIII ciclo del Dottorato di Ricerca in Mathematics in Natural, Social and Life Scie",
+  "type": "PhD",
+  "institution": "",
+  "department": "",
+  "city": "",
+  "country": "Italy",
+  "region": "Europe",
+  "field": "Multiple disciplines",
+  "funding": "Not stated",
+  "duration": "3 years",
+  "deadline": "2026-12-13",
+  "posted": "2026-12-10",
+  "summary": "",
+  "requirements": [],
+  "official_url": "https://bandi.mur.gov.it/doctorate.php/public/fellowship/id_fellow/319543",
+  "source_url": "https://bandi.mur.gov.it/doctorate.php/public/fellowship/id_fellow/319543",
+  "verified_on": "2026-12-10",
+  "auto": true,
+  "needs_summary": true,
+  "italy_mur": true,
+  "added_on": "2026-12-10",
+  "id": "il-gssi-bandisce-un-concorso-per-titoli-ed-esami-per-l-accesso-al-xlii",
+  "link_ok": true,
+  "write_tries": 1
+ },
+ {
+  "title": "PhD in Machine Learning for Alzheimer’s Biomarker Analysis",
+  "type": "PhD",
+  "institution": "Politecnico di Milano",
+  "department": "Industrial and Information Engineering",
+  "city": "Milan",
+  "country": "Italy",
+  "region": "Europe",
+  "field": "Computer Science & AI",
+  "funding": "Not stated",
+  "duration": "Not stated",
+  "deadline": "2027-01-14",
+  "posted": "2026-12-10",
+  "summary": "A PhD fellowship focuses on using scientific machine learning to track Alzheimer’s disease progression by integrating electrophysiological biomarkers. The project is hosted by Politecnico di Milano and welcomes early‑stage researchers worldwide. Applicants must submit a CV, personal statement, and a research proposal outline.",
+  "requirements": [
+   "Completed or ongoing master’s degree in a relevant field",
+   "Strong background in data science or engineering",
+   "Personal statement and research proposal",
+   "Early‑stage researcher status (0‑4 years post‑graduate)"
+  ],
+  "official_url": "https://bandi.mur.gov.it/doctorate.php/public/fellowship/id_fellow/321784",
+  "source_url": "https://bandi.mur.gov.it/doctorate.php/public/fellowship/id_fellow/321784",
+  "verified_on": "2026-12-10",
+  "auto": true,
+  "italy_mur": true,
+  "added_on": "2026-12-10",
+  "id": "tracking-alzheimer-s-progression-through-scientific-machine-learning-a",
+  "link_ok": true,
+  "full": {
+   "about": "The fellowship aims to develop advanced machine‑learning models that can predict the progression of Alzheimer’s disease using multimodal data, particularly electrophysiological signals. Researchers will work closely with a multidisciplinary team that includes neuroscientists, data scientists, and clinicians. The project will involve data collection, preprocessing, model training, and validation against clinical outcomes. It offers the chance to contribute to cutting‑edge research that could improve early diagnosis and treatment strategies.",
+   "duties": [
+    "Design and implement machine‑learning pipelines for biomarker integration",
+    "Analyze electrophysiological data and extract relevant features",
+    "Collaborate with neuroscientists to validate findings",
+    "Prepare scientific manuscripts and conference presentations"
+   ],
+   "team": "The team is based at Politecnico di Milano’s Industrial and Information Engineering department and collaborates with external neuroscience laboratories. Members bring expertise in signal processing, AI, and clinical research, fostering a supportive environment for doctoral training.",
+   "offer": [
+    "PhD fellowship with stipend (exact amount not specified)",
+    "Full employment contract under Italian regulations",
+    "Access to university facilities and research data",
+    "Opportunities for international collaboration and conference travel"
+   ],
+   "essential": [
+    "Master’s degree in engineering, computer science, or related discipline",
+    "Proficiency in Python and machine‑learning libraries",
+    "Experience with electrophysiological data preferred",
+    "Strong analytical and problem‑solving skills"
+   ],
+   "desirable": [
+    "Knowledge of neuroimaging or clinical neuroscience",
+    "Experience with multimodal data integration",
+    "Publication record in related fields"
+   ],
+   "how_to_apply": [
+    "Submit CV, personal statement, and research proposal through the MUR portal by 14 January 2027 23:59",
+    "Ensure documents are in Italian or English as requested by the portal",
+    "Include any relevant academic transcripts or certificates",
+    "Apply directly via the official link provided above"
+   ],
+   "contact": "For questions, email esperia.ferrara@polimi.it. The contact person is the fellowship coordinator at Politecnico di Milano.",
+   "notes": [
+    "The fellowship is open to candidates from any country; no nationality restriction",
+    "Applicants must meet Italian residency or visa requirements if they plan to work in Italy",
+    "Language: Italian is preferred for daily work, but research documents can be in English",
+    "The official MUR page is the definitive source for application details"
+   ]
+  },
+  "enriched": true,
+  "written_by": "groq:openai/gpt-oss-20b"
+ },
+ {
+  "title": "Bando Dottorati di Ricerca 42° ciclo, III Sessione, a.a. 2026/2027, Università degli Studi di Udine (Decreti Rettorali 287/2026 e 1146/2026)",
+  "type": "PhD",
+  "institution": "Univ. TORINO Titolo:",
+  "department": "",
+  "city": "",
+  "country": "Italy",
+  "region": "Europe",
+  "field": "Multiple disciplines",
+  "funding": "Not stated",
+  "duration": "3 years",
+  "deadline": "2026-12-15",
+  "posted": "2026-12-10",
+  "summary": "",
+  "requirements": [],
+  "official_url": "https://bandi.mur.gov.it/doctorate.php/public/fellowship/id_fellow/320281",
+  "source_url": "https://bandi.mur.gov.it/doctorate.php/public/fellowship/id_fellow/320281",
+  "verified_on": "2026-12-10",
+  "auto": true,
+  "needs_summary": true,
+  "italy_mur": true,
+  "added_on": "2026-12-10",
+  "id": "bando-dottorati-di-ricerca-42-ciclo-iii-sessione-a-a-2026-2027-univers",
+  "link_ok": true,
+  "write_tries": 1
+ },
+ {
+  "title": "Selezione pubblica per l’ammissione ai corsi di Dottorato del XLII ciclo - A.A. 2026/2027 con assegnazione di borse finanziate dall’Ateneo e altri fin",
+  "type": "PhD",
+  "institution": "Univ. GENOVA Titolo:",
+  "department": "",
+  "city": "",
+  "country": "Italy",
+  "region": "Europe",
+  "field": "Multiple disciplines",
+  "funding": "Not stated",
+  "duration": "3 years",
+  "deadline": "2026-12-17",
+  "posted": "2026-12-10",
+  "summary": "",
+  "requirements": [],
+  "official_url": "https://bandi.mur.gov.it/doctorate.php/public/fellowship/id_fellow/320263",
+  "source_url": "https://bandi.mur.gov.it/doctorate.php/public/fellowship/id_fellow/320263",
+  "verified_on": "2026-12-10",
+  "auto": true,
+  "needs_summary": true,
+  "italy_mur": true,
+  "added_on": "2026-12-10",
+  "id": "selezione-pubblica-per-l-ammissione-ai-corsi-di-dottorato-del-xlii-cic",
+  "link_ok": true,
+  "write_tries": 1
+ },
+ {
+  "title": "PhD Programme Admission – XLII Cycle",
+  "type": "PhD",
+  "institution": "Università degli Studi di Genova",
+  "department": "Various (Mathematics, Chemistry, Biology, Engineering, Economics)",
+  "city": "Genova",
+  "country": "Italy",
+  "region": "Europe",
+  "field": "Multiple disciplines",
+  "funding": "€16,500–€19,500 per year",
+  "duration": "Not stated",
+  "deadline": "2026-12-17",
+  "posted": "2026-12-10",
+  "summary": "The University of Genoa is inviting applications for 56 PhD positions in the XLII cycle. The scholarship ranges from €16,500 to €19,500 per year and covers social benefits. Applications are accepted until 17 December 2026.",
+  "requirements": [
+   "Early‑stage researcher with 0–4 years postgraduate experience",
+   "Eligible to conduct research in Italy",
+   "Ready to start a PhD programme"
+  ],
+  "official_url": "https://unige.it/dottorati-di-ricerca",
+  "source_url": "https://bandi.mur.gov.it/doctorate.php/public/fellowship/id_fellow/320142",
+  "verified_on": "2026-12-10",
+  "auto": true,
+  "italy_mur": true,
+  "added_on": "2026-12-10",
+  "id": "bando-di-concorso-per-l-ammissione-ai-corsi-di-dottorato-di-ricerca-re",
+  "link_ok": true,
+  "full": {
+   "about": "The PhD programme offers a structured research training in a variety of scientific fields, including mathematics, chemistry, biology, engineering, and economics. Each candidate will work under the supervision of a faculty member and will be expected to produce a doctoral thesis that contributes to the chosen research area. The scholarship covers living expenses and social security contributions, ensuring that students can focus on their research.\n\nStudents will participate in seminars, workshops, and collaborative projects that foster interdisciplinary learning. The University of Genoa provides access to state‑of‑the‑art laboratories, libraries, and research facilities.\n\nThe programme is open to international scholars who meet the eligibility criteria and who can conduct their research in Italy. The university encourages diversity and welcomes applicants from a wide range of countries.",
+   "duties": [
+    "Conduct original research and write a doctoral thesis",
+    "Attend and present at academic seminars and conferences",
+    "Collaborate with faculty and fellow researchers"
+   ],
+   "team": "The PhD candidates will be part of a vibrant academic community within the University of Genoa. They will be supervised by experienced professors and will have access to a network of researchers across multiple departments. The programme encourages teamwork and interdisciplinary collaboration.",
+   "offer": [
+    "Annual scholarship of €16,500–€19,500",
+    "Coverage of social security contributions",
+    "Access to university facilities and research resources",
+    "Opportunity to publish and present research"
+   ],
+   "essential": [
+    "Eligible to study in Italy",
+    "0–4 years postgraduate experience",
+    "Commitment to complete a PhD"
+   ],
+   "desirable": [
+    "Strong research background in the chosen field",
+    "Proficiency in Italian or English",
+    "Experience with interdisciplinary projects"
+   ],
+   "how_to_apply": [
+    "Visit the application portal at https://servizionline.unige.it/studenti/post-laurea/dottorato",
+    "Create an account and complete the online application form",
+    "Upload required documents (CV, academic transcripts, research proposal, proof of eligibility)",
+    "Submit the application before 17 December 2026 at 12:00"
+   ],
+   "contact": "For questions, email dottorato@segreterie.unige.it",
+   "notes": [
+    "International applicants must ensure they meet Italian visa and residence requirements; the university does not provide visa assistance",
+    "Language proficiency in Italian or English may be required for coursework; check the official page for details",
+    "The official university page is the definitive source of information; do not rely on unofficial announcements"
+   ]
+  },
+  "enriched": true,
+  "written_by": "groq:openai/gpt-oss-20b"
+ },
+ {
+  "title": "PhD Programme Admission – 2027/2028",
+  "type": "PhD",
+  "institution": "Bocconi University",
+  "department": "PhD School",
+  "city": "Milano",
+  "country": "Italy",
+  "region": "Europe",
+  "field": "Multiple disciplines",
+  "funding": "27,000 € per year",
+  "duration": "48 months",
+  "deadline": "2027-01-18",
+  "posted": "2026-12-10",
+  "summary": "Bocconi University is inviting early‑stage researchers to join its PhD School for the 2027/2028 academic year. The programme offers a €27,000 yearly stipend, a 48‑month contract, and additional support for mobility and research activities.",
+  "requirements": [
+   "Early‑stage researcher or 0‑4 years post‑graduate",
+   "Eligibility for international applicants",
+   "English language proficiency",
+   "Application in English",
+   "Submission of CV, research proposal, transcripts"
+  ],
+  "official_url": "https://www.unibocconi.it/en/programs/phd/admissions",
+  "source_url": "https://bandi.mur.gov.it/doctorate.php/public/fellowship/id_fellow/319462",
+  "verified_on": "2026-12-10",
+  "auto": true,
+  "italy_mur": true,
+  "added_on": "2026-12-10",
+  "id": "bando-di-concorso-per-l-ammissione-ai-dottorati-di-ricerca-43-ciclo-aa",
+  "link_ok": true,
+  "full": {
+   "about": "The PhD School coordinates all doctoral programmes at Bocconi University, providing a wide range of interdisciplinary courses and encouraging cultural exchange through workshops, seminars, and joint events with universities across Europe and the United States. The school is supported by major donors and offers a comprehensive support system for PhD students.\n\nApplicants will be evaluated by an Admission Board that considers academic background, research potential, and fit with the chosen programme. The evaluation may involve a one‑step or two‑step process, depending on the specific field.\n\nThe scholarship covers the stipend, social security contributions, and a yearly budget for study and research activities. Additional benefits include a mobility allowance equal to 50 % of the ministerial amount (€16,243), an annual €1,650 budget for study and research, and health insurance covering work‑related accidents and authorised travel.\n\nThe scholarship is not co‑funded by an EU Research Framework Programme.",
+   "duties": [
+    "Conduct original research under faculty supervision",
+    "Attend and contribute to seminars and workshops",
+    "Publish findings in academic journals"
+   ],
+   "team": "The PhD School is part of Bocconi University’s Faculty of Economics and Management, with support from the School of Law, Mathematics, and Information Sciences. Students will work closely with faculty members and research groups in their chosen discipline.",
+   "offer": [
+    "Annual stipend of 27,000 €",
+    "48‑month contract",
+    "International mobility allowance (€16,243)",
+    "Annual research budget (€1,650)",
+    "Health insurance covering work and travel"
+   ],
+   "essential": [
+    "Early‑stage researcher or 0‑4 years post‑graduate",
+    "English language proficiency",
+    "Application in English",
+    "Submission of CV, research proposal, transcripts"
+   ],
+   "desirable": [
+    "Experience in the chosen research field",
+    "Previous publications"
+   ],
+   "how_to_apply": [
+    "1. Prepare application documents: CV, research proposal, transcripts, proof of English proficiency.\n2. Submit online via the Bocconi PhD application portal (https://apply.unibocconi.it/).\n3. Ensure all documents are uploaded before the deadline.\n4. Await confirmation of receipt and further instructions from the Admission Board.\nDeadline: 18 January 2027, 23:59"
+   ],
+   "contact": "For questions, email phdadmission@unibocconi.it",
+   "notes": [
+    "Eligible for candidates from any country, including EU and non‑EU.\nInternational applicants must demonstrate sufficient English language skills.\nThe scholarship does not cover travel or living expenses beyond the stipend.\nThe official Bocconi PhD admissions page provides the final and most detailed information."
+   ]
+  },
+  "enriched": true,
+  "written_by": "groq:openai/gpt-oss-20b"
+ },
+ {
+  "title": "Design and Digital Technologies for Cultural Heritage PhD",
+  "type": "PhD",
+  "institution": "ISIA di Pescara",
+  "department": "AFAM PhD Programme",
+  "city": "Pescara",
+  "country": "Italy",
+  "region": "Europe",
+  "field": "Multiple disciplines",
+  "funding": "Not stated",
+  "duration": "3 years full‑time",
+  "deadline": "2026-12-19",
+  "posted": "2026-12-10",
+  "summary": "ISIA Pescara invites early‑stage researchers to join a three‑year PhD programme that explores how design and digital tools can document, preserve, and promote cultural heritage. The course covers AI, 3D modelling, VR/AR, multimedia communication, artistic research, materials design and sustainability.",
+  "requirements": [
+   "Early‑stage researcher with 0–4 years post‑graduate experience",
+   "Interest in design and digital technologies applied to cultural heritage",
+   "Eligibility for the AFAM PhD programme",
+   "Ability to conduct research in Italy"
+  ],
+  "official_url": "https://bandi.mur.gov.it/doctorate.php/public/fellowship/id_fellow/320521",
+  "source_url": "https://bandi.mur.gov.it/doctorate.php/public/fellowship/id_fellow/320521",
+  "verified_on": "2026-12-10",
+  "auto": true,
+  "italy_mur": true,
+  "added_on": "2026-12-10",
+  "id": "design-e-tecnologie-digitali-per-il-patrimonio-culturale",
+  "link_ok": true,
+  "full": {
+   "about": "The PhD programme, part of the AFAM cycle for 2026/2027, encourages interdisciplinary study of design and digital technologies in the context of cultural heritage. Students will investigate methods such as artificial intelligence, 3D modelling, virtual and augmented reality, and multimedia communication to support documentation, conservation, accessibility, and enhancement of both tangible and intangible heritage.\n\nParticipants will work closely with faculty from ISIA Pescara and may collaborate with external partners in the cultural sector. The programme aims to produce scholarly outputs that contribute to the preservation and appreciation of cultural assets.\n\nThe research will be conducted in Italy, with opportunities for international collaboration and exchange. The PhD is fully funded through ISIA Pescara, but specific stipend details are not provided in the ad.",
+   "duties": [
+    "Conduct interdisciplinary research on design and digital technologies for cultural heritage",
+    "Produce academic publications and conference presentations",
+    "Participate in seminars and workshops organised by the AFAM programme"
+   ],
+   "team": "The PhD will be supervised by the faculty of the AFAM programme at ISIA Pescara. Students will join a cohort of peers pursuing related research topics, fostering a collaborative learning environment.",
+   "offer": [
+    "Three‑year full‑time contract",
+    "Start in academic year 2026/2027",
+    "Salary and benefits not specified"
+   ],
+   "essential": [
+    "Early‑stage researcher or 0–4 years post‑graduate",
+    "Interest in design and digital technologies for cultural heritage"
+   ],
+   "desirable": [
+    "Interdisciplinary background in design, digital technologies, heritage studies"
+   ],
+   "how_to_apply": [
+    "Visit the official application page at https://bandi.mur.gov.it/doctorate.php/public/fellowship/id_fellow/320521",
+    "Follow the instructions on the page to submit your application before 2026‑12‑19",
+    "Include required documents as specified on the application page"
+   ],
+   "contact": "For questions, email isiape@isiadesign.pe.it",
+   "notes": [
+    "International candidates are eligible to apply; residency can be outside Italy",
+    "Language requirements are not listed in the ad – check the official page for details",
+    "Visa and work permit conditions are not described in the ad"
+   ]
+  },
+  "enriched": true,
+  "written_by": "groq:openai/gpt-oss-20b"
+ },
+ {
+  "title": "n. 1 Borsa di Studio finanziata da ACN - posizione aggiuntiva Ph.D. in Emerging Digital Technologies 42° Zero-Trust Virtualization Architectures for M",
+  "type": "PhD",
+  "institution": "Univ. PERUGIA Titolo:",
+  "department": "",
+  "city": "",
+  "country": "Italy",
+  "region": "Europe",
+  "field": "Multiple disciplines",
+  "funding": "Not stated",
+  "duration": "3 years",
+  "deadline": "2026-12-28",
+  "posted": "2026-12-10",
+  "summary": "",
+  "requirements": [],
+  "official_url": "https://bandi.mur.gov.it/doctorate.php/public/fellowship/id_fellow/321061",
+  "source_url": "https://bandi.mur.gov.it/doctorate.php/public/fellowship/id_fellow/321061",
+  "verified_on": "2026-12-10",
+  "auto": true,
+  "needs_summary": true,
+  "italy_mur": true,
+  "added_on": "2026-12-10",
+  "id": "n-1-borsa-di-studio-finanziata-da-acn-posizione-aggiuntiva-ph-d-in-eme",
+  "link_ok": true,
+  "write_tries": 1
+ },
+ {
+  "title": "Bando per l'ammissione a 4 posizioni Corsi di Dottorato XLII ciclo a.a. 2026_2027 - Progetto ODESSA",
+  "type": "PhD",
+  "institution": "",
+  "department": "",
+  "city": "",
+  "country": "Italy",
+  "region": "Europe",
+  "field": "Multiple disciplines",
+  "funding": "Not stated",
+  "duration": "3 years",
+  "deadline": "2026-12-31",
+  "posted": "2026-12-10",
+  "summary": "",
+  "requirements": [],
+  "official_url": "https://bandi.mur.gov.it/doctorate.php/public/fellowship/id_fellow/321069",
+  "source_url": "https://bandi.mur.gov.it/doctorate.php/public/fellowship/id_fellow/321069",
+  "verified_on": "2026-12-10",
+  "auto": true,
+  "needs_summary": true,
+  "italy_mur": true,
+  "added_on": "2026-12-10",
+  "id": "bando-per-l-ammissione-a-4-posizioni-corsi-di-dottorato-xlii-ciclo-a-a",
+  "link_ok": true,
+  "write_tries": 1
+ },
+ {
+  "title": "Bando Di Concorso Per L’Ammissione Al Corso Di Dottorato In “La Composizione Musicale Come Ecosistema Sonoro: Processi Creativi Tra Scrittura Strument",
+  "type": "PhD",
+  "institution": "",
+  "department": "",
+  "city": "",
+  "country": "Italy",
+  "region": "Europe",
+  "field": "Multiple disciplines",
+  "funding": "Not stated",
+  "duration": "3 years",
+  "deadline": "2026-12-31",
+  "posted": "2026-12-10",
+  "summary": "",
+  "requirements": [],
+  "official_url": "https://bandi.mur.gov.it/doctorate.php/public/fellowship/id_fellow/321281",
+  "source_url": "https://bandi.mur.gov.it/doctorate.php/public/fellowship/id_fellow/321281",
+  "verified_on": "2026-12-10",
+  "auto": true,
+  "needs_summary": true,
+  "italy_mur": true,
+  "added_on": "2026-12-10",
+  "id": "bando-di-concorso-per-l-ammissione-al-corso-di-dottorato-in-la-composi",
+  "link_ok": true,
+  "write_tries": 1
+ },
+ {
+  "title": "Water Safety Plan Automatic Monitoring System – WAFER",
+  "type": "Postdoc",
+  "institution": "University of Napoli",
+  "department": "Physics",
+  "city": "Napoli",
+  "country": "Italy",
+  "region": "Europe",
+  "field": "Physics & Mathematics",
+  "funding": "€2,916,220 per year",
+  "duration": "12 months",
+  "deadline": "2027-01-02",
+  "posted": "2026-12-10",
+  "summary": "The University of Napoli invites experienced researchers to work on the WAFER project, developing plasmonic biosensors for rapid detection of microbiological contaminants in water. The post‑doctoral fellowship offers a competitive salary and a one‑year contract. Applicants must have a strong background in nanotechnology and biosensor development.",
+  "requirements": [
+   "4–10 years post‑doctoral experience",
+   "Expertise in plasmonic biosensors and gold nanoparticle functionalization",
+   "Experience in microbiological contaminant detection",
+   "Ability to conduct independent research",
+   "Fluency in Italian or English"
+  ],
+  "official_url": "https://bandi.mur.gov.it/doctorate.php/public/fellowship/id_fellow/321454",
+  "source_url": "https://bandi.mur.gov.it/doctorate.php/public/fellowship/id_fellow/321454",
+  "verified_on": "2026-12-10",
+  "auto": true,
+  "italy_mur": true,
+  "added_on": "2026-12-10",
+  "id": "water-safety-plan-automatic-monitoring-system-wafer-cup-b49j2000650005",
+  "link_ok": true,
+  "full": {
+   "about": "The WAFER project focuses on creating and characterising plasmonic biosensors that use functionalised gold nanoparticles to detect harmful microorganisms in water quickly and accurately. The research will involve synthesising nanoparticles, designing sensor platforms, and testing them in various aqueous environments. The postdoc will collaborate with a multidisciplinary team of physicists, chemists, and environmental scientists.\n\nThe role requires a strong foundation in nanoscience, optical sensing, and data analysis. The successful candidate will contribute to publications, conference presentations, and potential patent applications.\n\nThe project is funded by the Italian Ministry of Economic Development and co‑financed through the EU Horizon 2020 framework, ensuring access to state‑of‑the‑art facilities and international collaboration.\n\nThe fellowship offers a competitive salary, full social coverage, and opportunities for professional development within a leading Italian research institution.",
+   "duties": [
+    "Design and fabricate plasmonic biosensor prototypes",
+    "Characterise optical response of gold nanoparticles",
+    "Develop detection protocols for microbiological contaminants",
+    "Analyze experimental data and model sensor performance",
+    "Prepare scientific reports and publish findings"
+   ],
+   "team": "The research team comprises senior faculty from the Physics Department, postdoctoral researchers, and graduate students specializing in nanotechnology and environmental monitoring. Collaboration with external partners in industry and academia is encouraged to translate laboratory results into real‑world applications.",
+   "offer": [
+    "Annual salary of €2,916,220",
+    "12‑month fixed‑term contract",
+    "Full social security coverage",
+    "Access to university laboratories and equipment",
+    "Support for conference travel and professional development"
+   ],
+   "essential": [
+    "Strong background in plasmonic biosensors",
+    "Experience with gold nanoparticle synthesis",
+    "Knowledge of microbiological testing methods",
+    "Proficiency in data analysis software"
+   ],
+   "desirable": [
+    "Experience with EU research projects",
+    "Knowledge of Italian language",
+    "Prior publication in high‑impact journals"
+   ],
+   "how_to_apply": [
+    "Submit application through the MUR portal at https://bandi.mur.gov.it/doctorate.php/public/fellowship/id_fellow/321454",
+    "Include CV, research proposal, list of publications, and a cover letter",
+    "Provide proof of eligibility and nationality",
+    "Ensure application is submitted before 2027‑01‑02 12:00",
+    "Applications will be reviewed by a selection committee"
+   ],
+   "contact": "For questions, contact the Ministry of Economic Development at urp@mise.gov.it or call 0647051",
+   "notes": [
+    "Eligibility: Open to researchers of any nationality residing in Italy or elsewhere",
+    "Language: Italian is preferred but English is acceptable for research activities",
+    "Visa: International applicants must secure a work visa; consult the Ministry for guidance",
+    "Official page is the final source of information"
+   ]
+  },
+  "enriched": true,
+  "written_by": "groq:openai/gpt-oss-20b"
+ },
+ {
+  "title": "Digital Heritage Science PhD – 2026/27 Cycle",
+  "type": "PhD",
+  "institution": "Accademia di Belle Arti di Verona",
+  "department": "Digital Heritage Science School",
+  "city": "Verona",
+  "country": "Italy",
+  "region": "Europe",
+  "field": "Multiple disciplines",
+  "funding": "19,602 € per year",
+  "duration": "Not stated",
+  "deadline": "2026-12-11",
+  "posted": "2026-12-10",
+  "summary": "The Accademia di Belle Arti di Verona invites applications for a three‑spot PhD in Digital Heritage Science for the 2026/27 academic year. The programme trains specialists in digital technologies for the preservation and enhancement of cultural heritage, combining computer science, architecture, archaeology, art history and conservation science.",
+  "requirements": [
+   "Early‑stage researcher with 0–4 years post‑graduate experience",
+   "Strong research proposal in digital heritage",
+   "Proficiency in English for the oral interview",
+   "Eligibility to conduct research in Italy",
+   "Ability to work in an interdisciplinary environment"
+  ],
+  "official_url": "https://bandi.mur.gov.it/doctorate.php/public/fellowship/id_fellow/320419",
+  "source_url": "https://bandi.mur.gov.it/doctorate.php/public/fellowship/id_fellow/320419",
+  "verified_on": "2026-12-10",
+  "auto": true,
+  "italy_mur": true,
+  "added_on": "2026-12-10",
+  "id": "digital-heritage-science-dhs-xlii-ciclo-a-a-2026-27-iii-ciclo-afam-uni",
+  "link_ok": true,
+  "full": {
+   "about": "The Digital Heritage Science PhD School offers a unique interdisciplinary training that blends advanced digital tools with cultural heritage studies. Students learn to use 3D scanning, photogrammetry, artificial intelligence, augmented reality and virtual reality to analyse and present cultural assets.\n\nThe programme is conducted in partnership with the CNR IMATI in Genoa and the University of Insubria, fostering international research projects and knowledge exchange.\n\nThe PhD aims to produce researchers capable of combining technological innovation with humanistic culture to sustainably protect and valorise heritage on an international scale.\n\nApplicants will be evaluated on qualifications, research project and an oral interview, with a minimum score of 12 to reach the interview and 42 to succeed.",
+   "duties": [
+    "Conduct research using advanced digital tools",
+    "Collaborate with partners at CNR IMATI and the University of Insubria",
+    "Publish findings in peer‑reviewed journals",
+    "Present results at conferences and workshops"
+   ],
+   "team": "The PhD School is supported by faculty from computer science, architecture, archaeology, art history and conservation science. Students work closely with researchers from the CNR IMATI and the University of Insubria, gaining exposure to a broad network of experts.",
+   "offer": [
+    "Annual stipend of 19,602 € covering salary and research costs",
+    "Three‑year PhD contract (exact duration not specified)",
+    "No social coverage included",
+    "No additional benefits listed"
+   ],
+   "essential": [
+    "Academic qualifications up to PhD level",
+    "Research proposal relevant to digital heritage",
+    "English language proficiency"
+   ],
+   "desirable": [
+    "Experience with 3D scanning, photogrammetry, AI, AR/VR",
+    "Previous interdisciplinary research experience",
+    "Knowledge of Italian"
+   ],
+   "how_to_apply": [
+    "Send a complete application to concorsi@pec.accademiabelleartiverona.it before 2026-12-11 23:59. The application must include a CV, a detailed research proposal, academic transcripts, and proof of English proficiency. The selection process involves evaluation of credentials, research project and an online oral interview."
+   ],
+   "contact": "For questions, contact the PhD office at dottorati@accademiabelleartiverona.it or call +39 045 8000082.",
+   "notes": [
+    "International mobility is required; research must be carried out in Italy.",
+    "Applicants must meet the eligibility criteria stated on the official page; visa rules are not specified.",
+    "The official website https://accademiabelleartiverona.it/dhs-phd/bandi-e-graduatorie/ contains the final information.",
+    "Language requirements are not explicitly stated, but English proficiency is necessary for the oral interview."
+   ]
+  },
+  "enriched": true,
+  "written_by": "groq:openai/gpt-oss-20b"
+ },
+ {
+  "title": "PhD Scholarship in Inflammation, Immunity and Cancer",
+  "type": "PhD",
+  "institution": "Università degli Studi di Verona",
+  "department": "Medical Sciences",
+  "city": "Verona",
+  "country": "Italy",
+  "region": "Europe",
+  "field": "Life Sciences & Medicine",
+  "funding": "Not stated",
+  "duration": "3 years",
+  "deadline": "2027-01-12",
+  "posted": "2026-12-10",
+  "summary": "The University of Verona offers one PhD scholarship in Inflammation, Immunity and Cancer for the academic year 2026/2027. The programme starts on 1 February 2027 and lasts three years. Applications are open to all candidates with a Master‑level degree, regardless of age or nationality.",
+  "requirements": [
+   "Master‑level degree (Laurea Specialistica/Magistrale) or equivalent foreign Master (MSc/M.A.)",
+   "No age or nationality limits",
+   "Application submitted online between 2 December 2026 and 12 January 2027"
+  ],
+  "official_url": "https://bandi.mur.gov.it/doctorate.php/public/fellowship/id_fellow/321203",
+  "source_url": "https://bandi.mur.gov.it/doctorate.php/public/fellowship/id_fellow/321203",
+  "verified_on": "2026-12-10",
+  "auto": true,
+  "italy_mur": true,
+  "added_on": "2026-12-10",
+  "id": "conferimento-di-n-1-borsa-di-dottorato-bando-integrativo-di-concorso-p",
+  "link_ok": true,
+  "full": {
+   "about": "The PhD scholarship is part of the university’s Supplementary call for the PhD Programme in Inflammation, Immunity and Cancer. The programme is a three‑year research training that will begin on 1 February 2027. Candidates will conduct research in the field of medical sciences, focusing on the mechanisms of inflammation, immunity and cancer.",
+   "duties": [],
+   "team": "The research team is based at the University of Verona’s medical sciences department and includes experts in pathology and clinical research. The scholarship holder will work closely with senior researchers and participate in ongoing projects.",
+   "offer": [
+    "Salary and benefits not specified in the ad",
+    "Contract details not provided",
+    "Start date: 1 February 2027"
+   ],
+   "essential": [
+    "Master‑level degree or equivalent",
+    "Online application within the specified dates"
+   ],
+   "desirable": [],
+   "how_to_apply": [
+    "1. Prepare your application documents (CV, statement of purpose, academic transcripts).",
+    "2. Submit the application online via the link www.univr.it/applicationphd between 2 December 2026 and 12 January 2027 at 12:00 local time.",
+    "3. Ensure all required fields are completed before the deadline."
+   ],
+   "contact": "For questions, email dottorati.ricerca@ateneo.univr.it",
+   "notes": [
+    "Eligibility: must hold a Master‑level degree or an equivalent foreign Master that grants access to PhD programmes.",
+    "Language requirement not specified in the ad.",
+    "The official university page is the final source of information; visa and funding details are not provided."
+   ]
+  },
+  "enriched": true,
+  "written_by": "groq:openai/gpt-oss-20b"
+ },
+ {
+  "title": "Dottorato di Ricerca in Pratiche Artistiche e Cultura del Progetto",
+  "type": "PhD",
+  "institution": "Politecnico MILANO Titolo:",
+  "department": "",
+  "city": "",
+  "country": "Italy",
+  "region": "Europe",
+  "field": "Multiple disciplines",
+  "funding": "Not stated",
+  "duration": "3 years",
+  "deadline": "2027-01-14",
+  "posted": "2026-12-10",
+  "summary": "",
+  "requirements": [],
+  "official_url": "https://bandi.mur.gov.it/doctorate.php/public/fellowship/id_fellow/321224",
+  "source_url": "https://bandi.mur.gov.it/doctorate.php/public/fellowship/id_fellow/321224",
+  "verified_on": "2026-12-10",
+  "auto": true,
+  "needs_summary": true,
+  "italy_mur": true,
+  "added_on": "2026-12-10",
+  "id": "dottorato-di-ricerca-in-pratiche-artistiche-e-cultura-del-progetto-pol",
+  "link_ok": true,
+  "write_tries": 1
+ },
+ {
+  "title": "PhD in Structural Evaluation of Protected Architectural Heritage Facing Hydrological Risk",
+  "type": "PhD",
+  "institution": "Politecnico di Milano",
+  "department": "Civil Engineering and Architecture",
+  "city": "Milan",
+  "country": "Italy",
+  "region": "Europe",
+  "field": "Engineering",
+  "funding": "Not stated",
+  "duration": "Not stated",
+  "deadline": "2027-01-14",
+  "posted": "2026-12-10",
+  "summary": "A PhD program at Politecnico di Milano focuses on assessing the structural integrity of protected heritage buildings under hydrological risk and developing administrative damage‑management strategies. The project is open to early‑stage researchers worldwide and is funded by the university.",
+  "requirements": [
+   "Completed a relevant master’s degree in civil engineering, architecture or related field",
+   "0–4 years of postgraduate experience",
+   "Strong academic record",
+   "Ability to write a personal statement and a research proposal"
+  ],
+  "official_url": "https://bandi.mur.gov.it/doctorate.php/public/fellowship/id_fellow/321664",
+  "source_url": "https://bandi.mur.gov.it/doctorate.php/public/fellowship/id_fellow/321664",
+  "verified_on": "2026-12-10",
+  "auto": true,
+  "italy_mur": true,
+  "added_on": "2026-12-10",
+  "id": "il-patrimonio-architettonico-vincolato-a-fronte-del-rischio-idrogeolog",
+  "link_ok": true,
+  "full": {
+   "about": "The PhD research examines how hydrological events threaten protected architectural heritage and seeks to develop methods for structural assessment and damage‑management. Candidates will work within the Civil Engineering and Architecture department, collaborating with MUR and Cineca partners. The program requires submission of a curriculum vitae, a personal statement, and a research proposal at the time of application. Selection will be based on academic qualifications, motivation, and the feasibility of the proposed research.\n\nThe research will involve field surveys, structural modelling, and policy analysis to inform conservation strategies for heritage sites exposed to water‑related risks. The PhD will culminate in a thesis and a series of scholarly publications.\n\nThe program offers a scholarship funded by Politecnico di Milano, with standard academic contract terms and benefits typical for PhD holders in Italy.",
+   "duties": [
+    "Conduct structural and hydrological assessments of heritage buildings",
+    "Develop administrative frameworks for damage management",
+    "Prepare and present research findings at seminars and conferences",
+    "Write a doctoral thesis and related publications"
+   ],
+   "team": "The research group is part of the Civil Engineering and Architecture faculty, with expertise in heritage conservation, structural engineering, and hydrology. Collaboration with MUR and Cineca provides access to advanced data and computational resources.\n\nTeam members include senior faculty, postdoctoral researchers, and graduate students working on related projects in heritage risk assessment.",
+   "offer": [
+    "Scholarship provided by Politecnico di Milano",
+    "Standard PhD contract terms",
+    "Access to university facilities and research resources",
+    "Potential collaboration with national research agencies"
+   ],
+   "essential": [
+    "Relevant master’s degree",
+    "0–4 years postgraduate experience",
+    "Academic excellence",
+    "Research proposal and personal statement"
+   ],
+   "desirable": [
+    "Experience in heritage conservation",
+    "Knowledge of hydrological risk assessment",
+    "Structural analysis skills",
+    "Proficiency in Italian or English"
+   ],
+   "how_to_apply": [
+    "Submit CV, personal statement, and research proposal to PhD-ABC@polimi.it by 14 January 2027 23:59",
+    "Include all documents in the same email",
+    "No separate application form required",
+    "Follow the instructions on the official announcement page"
+   ],
+   "contact": "For questions, email PhD-ABC@polimi.it",
+   "notes": [
+    "Open to all nationalities and residency statuses",
+    "Eligibility: early‑stage researcher with 0–4 years post‑graduation",
+    "Language requirements not specified in the ad",
+    "Official announcement page is the final source of information"
+   ]
+  },
+  "enriched": true,
+  "written_by": "groq:openai/gpt-oss-20b"
+ },
+ {
+  "title": "PhD in Neuroscience-Informed Assessment for Palliative Design",
+  "type": "PhD",
+  "institution": "Politecnico di Milano",
+  "department": "Civil Engineering and Architecture",
+  "city": "Milan",
+  "country": "Italy",
+  "region": "Europe",
+  "field": "Engineering",
+  "funding": "Not stated",
+  "duration": "Not stated",
+  "deadline": "2027-01-14",
+  "posted": "2026-12-10",
+  "summary": "A PhD programme that combines engineering, design and neuroscience to develop assessment methods for palliative care environments. Candidates will investigate how user experience and neural responses can inform better design solutions.",
+  "requirements": [
+   "Completed university degree and relevant qualifications",
+   "Personal statement explaining motivation",
+   "Research proposal outlining a possible PhD project"
+  ],
+  "official_url": "https://bandi.mur.gov.it/doctorate.php/public/fellowship/id_fellow/321665",
+  "source_url": "https://bandi.mur.gov.it/doctorate.php/public/fellowship/id_fellow/321665",
+  "verified_on": "2026-12-10",
+  "auto": true,
+  "italy_mur": true,
+  "added_on": "2026-12-10",
+  "id": "taking-care-neuroscience-informed-and-experience-based-assessment-meth",
+  "link_ok": true,
+  "full": {
+   "about": "The project aims to create new assessment tools that use neuroscience data and user experience to guide the design of palliative care spaces. It will involve interdisciplinary collaboration between engineering, architecture and neuroscience experts at Politecnico di Milano. The PhD candidate will conduct experiments, analyse data, and translate findings into design guidelines.\n\nThe research will be carried out in a research group that focuses on human‑centred design and neuro‑engineering. The candidate will work closely with faculty members and industry partners, attending seminars and contributing to publications.\n\nThe PhD will provide hands‑on experience in experimental design, data collection, statistical analysis and design prototyping. It will also offer opportunities to present results at conferences and to collaborate on grant proposals.",
+   "duties": [
+    "Design and conduct experiments to gather neural and behavioural data",
+    "Analyse data using statistical and machine‑learning methods",
+    "Develop assessment tools and design guidelines",
+    "Write scientific papers and reports",
+    "Present findings at meetings and conferences"
+   ],
+   "team": "The candidate will join the Civil Engineering and Architecture department, working under the supervision of professors with expertise in design, neuroscience and human factors. The research group collaborates with local hospitals and design studios to test prototypes.\n\nThe team is multidisciplinary, including engineers, architects, neuroscientists and designers, fostering a collaborative research environment.",
+   "offer": [
+    "Salary or stipend not specified",
+    "Contract type not specified",
+    "Start date not specified",
+    "Benefits not specified"
+   ],
+   "essential": [
+    "Strong academic background in engineering, architecture or related field",
+    "Clear motivation for the project",
+    "Well‑defined research proposal"
+   ],
+   "desirable": [
+    "Experience with neuroscience methods or user‑experience research",
+    "Knowledge of palliative care design",
+    "Proficiency in data analysis software"
+   ],
+   "how_to_apply": [
+    "Prepare a CV, a personal statement and a research proposal",
+    "Send all documents to PhD-ABC@polimi.it by 14 January 2027",
+    "Include your name, contact details and the title of the project in the email subject"
+   ],
+   "contact": "For questions, email PhD-ABC@polimi.it",
+   "notes": [
+    "Open to candidates of any nationality and residence",
+    "Applicants must submit documents in English or Italian",
+    "The official Politecnico di Milano website is the final source of information",
+    "Do not assume visa or work permit details; check with the university"
+   ]
+  },
+  "enriched": true,
+  "written_by": "groq:openai/gpt-oss-20b"
+ },
+ {
+  "title": "PhD in Integrated Design of Interplanetary Logistics",
+  "type": "PhD",
+  "institution": "Politecnico di Milano",
+  "department": "Industrial Engineering and Information",
+  "city": "Milan",
+  "country": "Italy",
+  "region": "Europe",
+  "field": "Engineering",
+  "funding": "Not stated",
+  "duration": "Not stated",
+  "deadline": "2027-01-14",
+  "posted": "2026-12-10",
+  "summary": "A PhD position at Politecnico di Milano focuses on a multidisciplinary study of interplanetary logistics. Candidates will develop a research project that integrates engineering, information systems, and logistics for space missions.",
+  "requirements": [
+   "Completed undergraduate or graduate studies in engineering or related fields",
+   "Strong academic record",
+   "Motivation letter",
+   "Research proposal outlining a potential PhD project",
+   "Early‑stage researcher with 0–4 years of postgraduate experience"
+  ],
+  "official_url": "https://bandi.mur.gov.it/doctorate.php/public/fellowship/id_fellow/321667",
+  "source_url": "https://bandi.mur.gov.it/doctorate.php/public/fellowship/id_fellow/321667",
+  "verified_on": "2026-12-10",
+  "auto": true,
+  "italy_mur": true,
+  "added_on": "2026-12-10",
+  "id": "a-multidisciplinary-approach-to-the-integrated-design-of-interplanetar",
+  "link_ok": true,
+  "full": {
+   "about": "The PhD programme invites applicants to contribute to a cutting‑edge project on interplanetary logistics, combining engineering, information science, and systems analysis. The research will explore how to design, plan, and manage logistics operations for missions beyond Earth, addressing challenges such as resource allocation, supply chain resilience, and autonomous decision‑making.\n\nApplicants will work closely with faculty from the Industrial Engineering and Information sector and collaborate with the national research infrastructure Cineca. The project is part of a broader effort to advance Italy’s capabilities in space technology and logistics.\n\nThe doctoral candidate will be expected to conduct original research, publish in peer‑reviewed journals, and present findings at international conferences. The work will also involve interdisciplinary teamwork, data analysis, and the development of simulation tools.\n\nThe PhD will be supervised by senior researchers at Politecnico di Milano, who will provide guidance on methodology, project management, and academic writing.",
+   "duties": [
+    "Design and implement research experiments related to interplanetary logistics",
+    "Analyze data and develop simulation models",
+    "Collaborate with multidisciplinary teams",
+    "Prepare and submit research papers and conference presentations",
+    "Participate in seminars and workshops"
+   ],
+   "team": "The research team is part of the Industrial Engineering and Information department at Politecnico di Milano. It includes experts in logistics, systems engineering, and information technology, and works in partnership with the national research organization Cineca. The team is committed to fostering an inclusive and collaborative research environment.",
+   "offer": [
+    "Stipend and contract terms not specified in the announcement",
+    "Start date to be discussed with the supervisor",
+    "Potential benefits include access to university facilities and research infrastructure"
+   ],
+   "essential": [
+    "Strong academic background in engineering or related disciplines",
+    "Ability to produce a clear research proposal",
+    "Motivation to pursue a PhD",
+    "Early‑stage researcher status (0–4 years post‑graduate)"
+   ],
+   "desirable": [
+    "Experience in logistics or supply‑chain management",
+    "Knowledge of space engineering or related fields",
+    "Proficiency in data analysis and simulation tools"
+   ],
+   "how_to_apply": [
+    "Submit a curriculum vitae, a motivation letter, and a research proposal through the university’s application portal",
+    "Ensure all documents are uploaded before 23:59 on 14 January 2027",
+    "Use the contact email luca.marta@polimi.it for any questions",
+    "The application will be evaluated by a selection committee based on academic record and the quality of the proposal"
+   ],
+   "contact": "For more information, contact Luca Marta at luca.marta@polimi.it",
+   "notes": [
+    "Applicants must be early‑stage researchers with 0–4 years of postgraduate experience",
+    "No nationality or residency restrictions are mentioned, so candidates from any country may apply",
+    "The position is open to conduct research in any country, as indicated by the ad",
+    "The official university page is the final source of truth; visa and language requirements are not specified in the ad"
+   ]
+  },
+  "enriched": true,
+  "written_by": "groq:openai/gpt-oss-20b"
+ },
+ {
+  "title": "Design and Testing of Buckling-Driven Composite Structures for Next‑Generation Aircraft",
+  "type": "PhD",
+  "institution": "Politecnico di Milano",
+  "department": "Industrial and Information Engineering",
+  "city": "Milan",
+  "country": "Italy",
+  "region": "Europe",
+  "field": "Engineering",
+  "funding": "Not stated",
+  "duration": "Not stated",
+  "deadline": "2027-01-14",
+  "posted": "2026-12-10",
+  "summary": "A PhD opportunity at Politecnico di Milano focuses on creating and testing composite structures that use buckling for next‑generation aircraft. Candidates will work on design, simulation, and experimental validation of these advanced materials. The project aims to improve aircraft performance and safety.",
+  "requirements": [
+   "Master’s degree or equivalent in Mechanical, Aerospace, or Materials Engineering",
+   "Strong academic record and research potential",
+   "Personal statement and research proposal submitted with application",
+   "Experience with composite materials or structural analysis preferred",
+   "English language proficiency"
+  ],
+  "official_url": "https://bandi.mur.gov.it/doctorate.php/public/fellowship/id_fellow/321668",
+  "source_url": "https://bandi.mur.gov.it/doctorate.php/public/fellowship/id_fellow/321668",
+  "verified_on": "2026-12-10",
+  "auto": true,
+  "italy_mur": true,
+  "added_on": "2026-12-10",
+  "id": "design-and-testing-of-buckling-driven-composite-structures-for-next-ge",
+  "link_ok": true,
+  "full": {
+   "about": "The PhD project investigates buckling‑driven composite structures, a novel approach that harnesses controlled buckling to achieve lightweight yet strong components for aircraft.\n\nThe research will combine analytical modeling, numerical simulation, and laboratory testing to understand how these structures behave under aerodynamic loads.\n\nStudents will develop design guidelines, perform finite‑element analyses, and fabricate test specimens using advanced composite manufacturing techniques. Experimental work will involve load‑testing rigs and high‑speed imaging to capture buckling events and validate computational models.\n\nThe project is part of Politecnico di Milano’s commitment to aerospace innovation and will contribute to the next generation of efficient, safer aircraft designs. Successful completion of the PhD will provide expertise in advanced materials, structural mechanics, and experimental testing.",
+   "duties": [
+    "Develop analytical models of buckling‑driven composites",
+    "Perform finite‑element simulations and validate results",
+    "Fabricate composite specimens and conduct laboratory tests",
+    "Analyze experimental data and refine design guidelines",
+    "Prepare scientific reports and publications"
+   ],
+   "team": "The research will be conducted within the Department of Industrial and Information Engineering, under the supervision of Professor Luca Marta. The team includes experts in composite materials, structural analysis, and aerospace design, providing a multidisciplinary environment.",
+   "offer": [
+    "Funding not specified in the ad",
+    "Contract type not specified",
+    "Start date upon acceptance",
+    "Access to university laboratories and equipment",
+    "Opportunity to publish and present at conferences"
+   ],
+   "essential": [
+    "Master’s degree in a relevant engineering field",
+    "Strong background in composites or structural analysis",
+    "Experience with finite element software (e.g., Abaqus, ANSYS)",
+    "Good written and spoken English"
+   ],
+   "desirable": [
+    "Knowledge of aircraft design principles",
+    "Experience with buckling analysis",
+    "Programming skills in Python or MATLAB",
+    "Previous research experience in aerospace or materials"
+   ],
+   "how_to_apply": "Prepare CV, personal statement, and a research proposal outlining a potential PhD project. Submit all documents through the application portal linked on the official announcement. The deadline for submission is 14 January 2027 at 23:59. For questions, contact the program coordinator via email.",
+   "contact": "Luca Marta, email luca.marta@polimi.it",
+   "notes": [
+    "Open to all nationalities; research can be carried out in any country.",
+    "English is the required language for application materials.",
+    "No visa or work permit details are provided; applicants must arrange their own immigration status.",
+    "The official announcement page is the definitive source of information."
+   ]
+  },
+  "enriched": true,
+  "written_by": "groq:openai/gpt-oss-20b"
+ },
+ {
+  "title": "PhD in Aerospace Engineering",
+  "type": "PhD",
+  "institution": "Politecnico di Milano",
+  "department": "Engineering",
+  "city": "Milan",
+  "country": "Italy",
+  "region": "Europe",
+  "field": "Engineering",
+  "funding": "Not stated",
+  "duration": "Not stated",
+  "deadline": "2027-01-14",
+  "posted": "2026-12-10",
+  "summary": "Politecnico di Milano is inviting applications for a PhD in Aerospace Engineering. The programme will be funded by the university and is open to early‑stage researchers worldwide. Candidates must submit a curriculum, a personal statement, and a research proposal by 14 January 2027.",
+  "requirements": [
+   "Completed undergraduate or master’s degree in a relevant engineering field",
+   "Strong academic record and qualifications",
+   "Personal statement explaining motivation",
+   "Research proposal outlining a potential PhD project"
+  ],
+  "official_url": "https://bandi.mur.gov.it/doctorate.php/public/fellowship/id_fellow/321669",
+  "source_url": "https://bandi.mur.gov.it/doctorate.php/public/fellowship/id_fellow/321669",
+  "verified_on": "2026-12-10",
+  "auto": true,
+  "italy_mur": true,
+  "added_on": "2026-12-10",
+  "id": "applications-in-aerospace-engineering-politecnico-milano-titolo",
+  "link_ok": true,
+  "full": {
+   "about": "Politecnico di Milano, one of Italy’s leading technical universities, offers a PhD programme in Aerospace Engineering. The project is open to early‑stage researchers with 0‑4 years of postgraduate experience. Applicants from any country are welcome, and the research can be carried out in any location.\n\nThe selection will be based on the academic curriculum, the personal statement, and a detailed research proposal. All documents must be submitted together with the application.\n\nThe PhD is funded by Politecnico di Milano and is not co‑funded by an EU Research Framework Programme.",
+   "duties": [
+    "Design and conduct research in aerospace engineering",
+    "Collaborate with faculty and research staff",
+    "Publish findings in scientific journals and conferences"
+   ],
+   "team": "Applicants will work closely with the Aerospace Engineering faculty at Politecnico di Milano. The team includes professors, postdocs, and graduate students who specialise in aerodynamics, propulsion, and materials science.",
+   "offer": [
+    "Salary or stipend not specified in the ad",
+    "Standard PhD contract terms apply",
+    "Benefits include access to university facilities and research resources"
+   ],
+   "essential": [
+    "Academic qualifications in engineering or related field",
+    "Strong motivation and clear research idea",
+    "English language proficiency sufficient for academic work"
+   ],
+   "desirable": [
+    "Experience in aerospace or related research",
+    "Knowledge of computational fluid dynamics or materials testing",
+    "Previous publications or conference presentations"
+   ],
+   "how_to_apply": [
+    "Prepare a curriculum vitae, a personal statement, and a research proposal",
+    "Submit all documents online via the official application portal before 23:59 on 14 January 2027",
+    "Ensure the application includes the required documents and follows the submission guidelines"
+   ],
+   "contact": "For questions, contact Luca Marta at luca.marta@polimi.it",
+   "notes": [
+    "The position is open to international candidates; no specific nationality restriction is mentioned",
+    "The application is in Italian, but the summary and key information are provided in English",
+    "Official university page is the final source of information; visa and funding details are not specified in the ad"
+   ]
+  },
+  "enriched": true,
+  "written_by": "groq:openai/gpt-oss-20b"
+ },
+ {
+  "title": "Dragonfly Aeroelastic Gaiting for Optimised Navigation PhD",
+  "type": "PhD",
+  "institution": "Politecnico di Milano",
+  "department": "Industrial Engineering and Information",
+  "city": "Milan",
+  "country": "Italy",
+  "region": "Europe",
+  "field": "Engineering",
+  "funding": "Not stated",
+  "duration": "Not stated",
+  "deadline": "2027-01-14",
+  "posted": "2026-12-10",
+  "summary": "Politecnico di Milano invites applications for a PhD in Dragonfly Aeroelastic Gaiting for Optimised Navigation. The program will evaluate academic records, a motivation letter, and a proposal for a potential research project. The deadline for submission is 14 January 2027.",
+  "requirements": [
+   "Completed undergraduate or master’s degree in a relevant engineering field",
+   "Strong academic record",
+   "Motivation letter",
+   "Proposal outlining a possible PhD research project"
+  ],
+  "official_url": "https://bandi.mur.gov.it/doctorate.php/public/fellowship/id_fellow/321670",
+  "source_url": "https://bandi.mur.gov.it/doctorate.php/public/fellowship/id_fellow/321670",
+  "verified_on": "2026-12-10",
+  "auto": true,
+  "italy_mur": true,
+  "added_on": "2026-12-10",
+  "id": "dragonfly-aeroelastic-gaiting-for-optimised-navigation-politecnico-mil",
+  "link_ok": true,
+  "full": {
+   "about": "The PhD will focus on developing aeroelastic gaiting techniques to improve navigation efficiency in dragonfly-inspired systems. Candidates will work within the Industrial Engineering and Information sector, contributing to cutting‑edge research on fluid‑structure interaction and control. The project is part of a broader initiative to advance autonomous flight technologies.\n\nThe research will involve theoretical analysis, numerical simulations, and experimental validation. Students will collaborate with faculty experts and access advanced laboratory facilities at Politecnico di Milano.\n\nThe PhD programme aims to produce graduates capable of bridging engineering theory and practical application in aerodynamics and robotics.",
+   "duties": [
+    "Develop and validate aeroelastic gaiting models",
+    "Conduct simulations and experiments",
+    "Analyze data and prepare scientific reports",
+    "Present findings at conferences and seminars"
+   ],
+   "team": "The research team comprises professors and postdoctoral researchers specializing in fluid dynamics, robotics, and control systems. They provide mentorship and guidance throughout the PhD journey.",
+   "offer": [
+    "Salary or stipend details not specified",
+    "Standard PhD contract terms",
+    "Opportunity to work in a leading European research institute",
+    "Access to state‑of‑the‑art facilities"
+   ],
+   "essential": [
+    "Relevant engineering background",
+    "Strong analytical and computational skills",
+    "Ability to produce a clear research proposal"
+   ],
+   "desirable": [
+    "Experience with aeroelasticity or robotics",
+    "Knowledge of simulation software (e.g., CFD tools)",
+    "Published academic work"
+   ],
+   "how_to_apply": [
+    "Submit an application that includes your CV, motivation letter, and a research proposal at the time of registration",
+    "Register through the official portal linked above",
+    "Ensure all documents are uploaded before 14 January 2027, 23:59"
+   ],
+   "contact": "For questions, email luca.marta@polimi.it",
+   "notes": [
+    "Eligible for early‑stage researchers with 0–4 years of postgraduate experience",
+    "The position is open to candidates of any nationality",
+    "The official Politecnico di Milano website provides the final and most accurate information",
+    "Visa and work permit requirements are not detailed in the ad"
+   ]
+  },
+  "enriched": true,
+  "written_by": "groq:openai/gpt-oss-20b"
+ },
+ {
+  "title": "PhD in Spacecraft Autonomy and Fault Recovery",
+  "type": "PhD",
+  "institution": "Politecnico di Milano",
+  "department": "Engineering",
+  "city": "Milan",
+  "country": "Italy",
+  "region": "Europe",
+  "field": "Engineering",
+  "funding": "Not stated",
+  "duration": "Not stated",
+  "deadline": "2027-01-14",
+  "posted": "2026-12-10",
+  "summary": "A PhD opportunity at Politecnico di Milano focuses on developing reliable spacecraft autonomy. The project aims to create innovative onboard fault detection, isolation, and recovery methods for space missions.",
+  "requirements": [
+   "Strong academic background in engineering or information engineering",
+   "Excellent written and spoken English",
+   "Motivation to conduct independent research",
+   "Ability to produce a concise research proposal"
+  ],
+  "official_url": "https://bandi.mur.gov.it/doctorate.php/public/fellowship/id_fellow/321671",
+  "source_url": "https://bandi.mur.gov.it/doctorate.php/public/fellowship/id_fellow/321671",
+  "verified_on": "2026-12-10",
+  "auto": true,
+  "italy_mur": true,
+  "added_on": "2026-12-10",
+  "id": "trustworthy-spacecraft-autonomy-through-innovative-onboard-fault-detec",
+  "link_ok": true,
+  "full": {
+   "about": "The PhD programme is part of the Engineering and Information sector at Politecnico di Milano. Candidates will work on cutting‑edge research that enhances the safety and reliability of spacecraft by designing autonomous fault‑management systems. The project is funded by the university and does not rely on external EU research framework programmes.\n\nApplicants will be expected to develop a research plan that addresses key challenges in fault detection, isolation, and recovery for space vehicles. They will collaborate with faculty members and industry partners, attend seminars, and contribute to the scientific community through publications and conference presentations.\n\nThe research can be carried out in any country, as the project is not geographically restricted. Candidates will receive a scholarship that covers tuition and living expenses, but specific salary figures are not disclosed in the announcement.\n\nThe selection process will evaluate the candidate’s academic record, personal statement, and proposed research outline. Successful applicants will join the early‑stage researcher cohort and begin their studies in the upcoming academic year.",
+   "duties": [
+    "Design and implement fault detection algorithms for spacecraft systems",
+    "Develop isolation and recovery strategies that operate autonomously",
+    "Validate methods through simulation and hardware‑in‑the‑loop testing",
+    "Publish results in peer‑reviewed journals and present at conferences"
+   ],
+   "team": "The project is led by a research group within the Engineering and Information department. The team includes professors with expertise in aerospace systems, control theory, and software engineering, as well as postdoctoral researchers and graduate students working on related topics.",
+   "offer": [
+    "Scholarship covering tuition and living costs",
+    "Contract details will be provided upon admission",
+    "Start date to be confirmed with the selected candidate",
+    "Access to university facilities and research infrastructure"
+   ],
+   "essential": [
+    "Completed master’s degree in engineering, information engineering, or related field",
+    "Strong analytical and programming skills",
+    "Demonstrated ability to write in English"
+   ],
+   "desirable": [
+    "Experience in aerospace engineering or spacecraft systems",
+    "Knowledge of fault‑tolerant control or fault‑diagnosis techniques",
+    "Previous research or publications in related areas"
+   ],
+   "how_to_apply": [
+    "Prepare a CV, a personal statement, and a short research proposal (max 2 pages).",
+    "Send all documents by email to luca.marta@polimi.it before 23:59 on 14 January 2027.",
+    "Include the subject line \"PhD application – Spacecraft Autonomy\".",
+    "The application will be reviewed by the selection committee and candidates will be contacted for interviews if shortlisted."
+   ],
+   "contact": "For questions, contact Luca Marta at luca.marta@polimi.it.",
+   "notes": [
+    "Open to candidates of any nationality; research can be performed in any country.",
+    "Applicants must have a good command of English for reading and writing.\n\nThe official university page is the definitive source of information; visa or work permit requirements are not detailed in the ad."
+   ]
+  },
+  "enriched": true,
+  "written_by": "groq:openai/gpt-oss-20b"
+ },
+ {
+  "title": "PhD in Geopolymer Optimization for Extrusion Manufacturing",
+  "type": "PhD",
+  "institution": "Politecnico di Milano",
+  "department": "Industrial Engineering and Information",
+  "city": "Milan",
+  "country": "Italy",
+  "region": "Europe",
+  "field": "Engineering",
+  "funding": "Not stated",
+  "duration": "Not stated",
+  "deadline": "2027-01-14",
+  "posted": "2026-12-10",
+  "summary": "A PhD opportunity to develop geopolymer materials for extrusion manufacturing, aiming at applications from extreme terrestrial environments to lunar construction. The project is hosted by Politecnico di Milano and requires a strong academic background and a clear research proposal.",
+  "requirements": [
+   "Strong academic record in relevant fields",
+   "Personal statement",
+   "Research proposal outlining a possible PhD project"
+  ],
+  "official_url": "https://bandi.mur.gov.it/doctorate.php/public/fellowship/id_fellow/321672",
+  "source_url": "https://bandi.mur.gov.it/doctorate.php/public/fellowship/id_fellow/321672",
+  "verified_on": "2026-12-10",
+  "auto": true,
+  "italy_mur": true,
+  "added_on": "2026-12-10",
+  "id": "golem-geopolymer-optimization-for-local-extrusion-manufacturing-from-e",
+  "link_ok": true,
+  "full": {
+   "about": "The PhD programme focuses on the design and optimisation of geopolymer materials suitable for extrusion manufacturing processes. The research will explore how these materials can be adapted for use in harsh terrestrial conditions and for construction on the Moon. The project is interdisciplinary, combining materials science, civil engineering and industrial manufacturing techniques.\n\nStudents will work closely with faculty experts in geopolymer chemistry and manufacturing technology. They will conduct laboratory experiments, model material behaviour, and develop scalable production methods. The goal is to produce a robust, low‑cost geopolymer that can be extruded into structural components for both Earth and extraterrestrial construction.\n\nThe PhD will involve both experimental work and theoretical analysis, with regular progress meetings and opportunities to present findings at conferences. Successful completion will result in a doctoral thesis and a publication record in high‑impact journals.",
+   "duties": [
+    "Design and conduct experiments on geopolymer formulations",
+    "Optimize extrusion parameters for scalable manufacturing",
+    "Model material properties and performance under extreme conditions",
+    "Prepare reports, presentations and publications"
+   ],
+   "team": "The research team is part of the Industrial Engineering and Information sector at Politecnico di Milano. It includes faculty members with expertise in materials science, civil engineering, and manufacturing technology. The team collaborates with industry partners and research institutions to ensure practical relevance of the outcomes.",
+   "offer": [
+    "Salary and benefits not specified in the ad",
+    "Standard PhD contract terms apply",
+    "Start date and contract length not defined"
+   ],
+   "essential": [
+    "Academic qualifications in engineering, materials science or related field",
+    "Motivation letter",
+    "Research proposal"
+   ],
+   "desirable": [
+    "Experience with geopolymer or construction materials",
+    "Knowledge of extrusion manufacturing"
+   ],
+   "how_to_apply": [
+    "Submit CV, personal statement, and research proposal to luca.marta@polimi.it by 14 January 2027 23:59",
+    "Applications are evaluated based on academic record, motivation, and proposed research"
+   ],
+   "contact": "Luca Marta – Email: luca.marta@polimi.it",
+   "notes": [
+    "Applicants must be early‑stage researchers with 0–4 years of postgraduate experience",
+    "The position is open to candidates of any nationality\n",
+    "The official Politecnico di Milano website is the definitive source for application details\n",
+    "No visa or language requirements are specified in the ad"
+   ]
+  },
+  "enriched": true,
+  "written_by": "groq:openai/gpt-oss-20b"
+ },
+ {
+  "title": "Adaptive Guidance and Control for Autonomous Proximity Operations and In‑Space Assembly of Distributed Space Systems",
+  "type": "PhD",
+  "institution": "Politecnico di Milano",
+  "department": "Industrial Engineering and Information",
+  "city": "Milan",
+  "country": "Italy",
+  "region": "Europe",
+  "field": "Engineering",
+  "funding": "Not stated",
+  "duration": "Not stated",
+  "deadline": "2027-01-14",
+  "posted": "2026-12-10",
+  "summary": "A PhD opportunity at Politecnico di Milano focuses on developing advanced guidance and control systems for autonomous spacecraft operations and the assembly of distributed space structures. Candidates will work on cutting‑edge research in space robotics and control theory, contributing to future in‑space manufacturing projects. The program welcomes early‑stage researchers from any country.",
+  "requirements": [
+   "Graduate degree with strong background in engineering or related fields",
+   "Personal statement explaining motivation for the project",
+   "Research proposal outlining a potential PhD study",
+   "Experience of 0‑4 years after graduation",
+   "Application submitted through the MUR/Cineca portal"
+  ],
+  "official_url": "https://bandi.mur.gov.it/doctorate.php/public/fellowship/id_fellow/321673",
+  "source_url": "https://bandi.mur.gov.it/doctorate.php/public/fellowship/id_fellow/321673",
+  "verified_on": "2026-12-10",
+  "auto": true,
+  "italy_mur": true,
+  "added_on": "2026-12-10",
+  "id": "adaptive-guidance-and-control-for-autonomous-proximity-operations-and",
+  "link_ok": true,
+  "full": {
+   "about": "Politecnico di Milano invites applications for a PhD scholarship in the area of autonomous proximity operations and in‑space assembly. The research will explore adaptive guidance and control strategies that enable spacecraft to perform complex tasks such as docking, inspection, and the construction of distributed space systems.\n\nStudents will collaborate with a multidisciplinary team of engineers and scientists, gaining exposure to both theoretical development and practical implementation. The project aligns with the university’s focus on industrial engineering and information technologies, and it supports the broader European effort to advance space infrastructure.\n\nThe scholarship is open to candidates from any country and does not require EU citizenship. Applicants must demonstrate academic excellence and a clear research vision.\n\nThe PhD will be conducted under the supervision of faculty members from the Industrial Engineering and Information department, with access to state‑of‑the‑art laboratories and simulation facilities.",
+   "duties": [
+    "Design and test adaptive guidance algorithms",
+    "Develop control strategies for autonomous proximity operations",
+    "Simulate in‑space assembly scenarios",
+    "Publish findings in scientific journals",
+    "Present results at conferences"
+   ],
+   "team": "The project is part of a research group that specializes in space robotics, control systems, and industrial engineering. Team members include professors, postdocs, and graduate students working on related topics such as autonomous navigation and distributed system design.",
+   "offer": [
+    "Salary and benefits are provided by Politecnico di Milano (exact amount not disclosed)",
+    "Standard PhD contract with a fixed term",
+    "Access to university facilities and research funding",
+    "Support for conference travel and publication costs"
+   ],
+   "essential": [
+    "Strong academic record in engineering or mathematics",
+    "Proficiency in programming and simulation tools",
+    "Clear motivation and research proposal"
+   ],
+   "desirable": [
+    "Experience with space‑related projects",
+    "Knowledge of control theory and robotics",
+    "Fluency in English and Italian"
+   ],
+   "how_to_apply": [
+    "Prepare a CV, personal statement, and a brief research proposal",
+    "Submit all documents through the MUR/Cineca application portal before 14 January 2027 23:59",
+    "Ensure the application includes the required documents and follows the portal guidelines"
+   ],
+   "contact": "For questions, contact the scholarship coordinator at luca.marta@polimi.it",
+   "notes": [
+    "Eligibility is limited to early‑stage researchers with 0‑4 years of post‑graduate experience",
+    "The scholarship is open to candidates of any nationality",
+    "Applicants should submit documents in the language requested by the portal (usually English or Italian)",
+    "The official Politecnico website and the provided link are the definitive sources for application details"
+   ]
+  },
+  "enriched": true,
+  "written_by": "groq:openai/gpt-oss-20b"
+ },
+ {
+  "title": "Neuromorphic Perception for Onboard Space Situational Awareness and Autonomous Spacecraft Navigation",
+  "type": "PhD",
+  "institution": "Politecnico di Milano",
+  "department": "Industrial Engineering and Information",
+  "city": "Milan",
+  "country": "Italy",
+  "region": "Europe",
+  "field": "Engineering",
+  "funding": "Not stated",
+  "duration": "Not stated",
+  "deadline": "2027-01-14",
+  "posted": "2026-12-10",
+  "summary": "A PhD position at Politecnico di Milano focuses on developing neuromorphic perception systems for space situational awareness and autonomous spacecraft navigation. The role invites early‑career researchers to propose and conduct innovative research in this interdisciplinary field.",
+  "requirements": [
+   "Completed undergraduate or master’s degree in engineering, computer science, or related discipline",
+   "Early‑stage researcher with 0–4 years of postgraduate experience",
+   "Strong academic record and motivation",
+   "Ability to produce a research proposal"
+  ],
+  "official_url": "https://bandi.mur.gov.it/doctorate.php/public/fellowship/id_fellow/321674",
+  "source_url": "https://bandi.mur.gov.it/doctorate.php/public/fellowship/id_fellow/321674",
+  "verified_on": "2026-12-10",
+  "auto": true,
+  "italy_mur": true,
+  "added_on": "2026-12-10",
+  "id": "neuromorphic-perception-for-onboard-space-situational-awareness-and-au",
+  "link_ok": true,
+  "full": {
+   "about": "The PhD programme will be awarded based on a comprehensive assessment of the applicant’s academic background, personal statement, and a research proposal that outlines a potential doctoral project. Candidates must submit all required documents at the time of application.\n\nThe research will be carried out in collaboration with the Politecnico di Milano and the MUR in partnership with Cineca. The project aims to create neuromorphic perception algorithms that enable spacecraft to autonomously detect and track objects in space, enhancing situational awareness.\n\nApplicants will work closely with faculty experts in industrial engineering, information systems, and space technology, contributing to cutting‑edge research that may lead to publications and conference presentations.",
+   "duties": [
+    "Develop and test neuromorphic perception algorithms",
+    "Collaborate with interdisciplinary research teams",
+    "Prepare scientific reports and publications",
+    "Participate in academic seminars and workshops"
+   ],
+   "team": "The doctoral candidate will be supervised by senior faculty members from the Industrial Engineering and Information department and will collaborate with researchers from the MUR and Cineca. The team focuses on integrating hardware and software solutions for autonomous space operations.",
+   "offer": [
+    "Salary and stipend details are not specified in the announcement",
+    "Contract type and duration are not provided",
+    "Benefits may include access to university facilities and research resources"
+   ],
+   "essential": [
+    "Curriculum vitae (CV)",
+    "Personal statement",
+    "Research proposal outlining a potential PhD project"
+   ],
+   "desirable": [
+    "Experience with neuromorphic computing or space systems",
+    "Knowledge of machine learning and signal processing"
+   ],
+   "how_to_apply": [
+    "Prepare a CV, a personal statement, and a research proposal",
+    "Send the documents to luca.marta@polimi.it by 14 January 2027, 23:59",
+    "Ensure all materials are submitted together"
+   ],
+   "contact": "For questions, contact Luca Marta at luca.marta@polimi.it",
+   "notes": [
+    "Eligibility is open to early‑stage researchers with 0–4 years of postgraduate experience, regardless of nationality",
+    "The position is based in Milan, Italy; language requirements are not specified but proficiency in English or Italian may be beneficial",
+    "The official Politecnico di Milano website and the provided link are the authoritative sources for application details"
+   ]
+  },
+  "enriched": true,
+  "written_by": "groq:openai/gpt-oss-20b"
+ },
+ {
+  "title": "PhD on Thermite Reactions from Lunar Regolith for Large‑Scale Material Extraction and Heat Generation",
+  "type": "PhD",
+  "institution": "Politecnico di Milano",
+  "department": "Industrial and Information Engineering",
+  "city": "Milan",
+  "country": "Italy",
+  "region": "Europe",
+  "field": "Engineering",
+  "funding": "Not stated",
+  "duration": "Not stated",
+  "deadline": "2027-01-14",
+  "posted": "2026-12-10",
+  "summary": "The Politecnico di Milano invites early‑stage researchers to apply for a doctoral position focused on using thermite reactions with lunar soil to extract materials and generate heat on a large scale. Admission will be based on academic records, a motivation letter, and a short research‑project outline.",
+  "requirements": [
+   "Master’s degree or equivalent in engineering, physics, or a related field",
+   "Strong academic transcript and relevant qualifications",
+   "Personal statement describing motivation and fit",
+   "Document outlining a possible PhD research project on the topic"
+  ],
+  "official_url": "https://bandi.mur.gov.it/doctorate.php/public/fellowship/id_fellow/321675",
+  "source_url": "https://bandi.mur.gov.it/doctorate.php/public/fellowship/id_fellow/321675",
+  "verified_on": "2026-12-10",
+  "auto": true,
+  "italy_mur": true,
+  "added_on": "2026-12-10",
+  "id": "using-thermite-reactions-from-lunar-regolith-for-large-scale-material",
+  "link_ok": true,
+  "full": {
+   "about": "The research project aims to explore how thermite reactions can be triggered by lunar regolith to produce useful materials and heat, which could support future lunar habitats or industrial processes. The work will be carried out within the Industrial and Information Engineering department of Politecnico di Milano, a leading technical university in Italy. Candidates will join a multidisciplinary team that includes experts in materials science, thermodynamics, and space engineering. The PhD will contribute to the broader goal of sustainable resource utilization beyond Earth.",
+   "duties": [
+    "Investigate the chemical and physical properties of lunar regolith relevant to thermite reactions",
+    "Design and perform laboratory experiments to test material extraction and heat generation",
+    "Develop models to predict reaction outcomes at different scales",
+    "Analyse experimental data and prepare scientific publications",
+    "Collaborate with other researchers and possibly with external space‑related partners"
+   ],
+   "team": "The doctoral candidate will be supervised by faculty members of the Industrial and Information Engineering department, with possible collaboration from researchers in the university’s space‑technology labs. The team works closely with the university’s administration and external partners involved in lunar research, providing a supportive environment for interdisciplinary learning.",
+   "offer": [
+    "salary",
+    ":",
+    "Not stated",
+    "contract",
+    ":",
+    "PhD scholarship funded by Politecnico di Milano",
+    "start",
+    ":",
+    "According to university schedule",
+    "typically autumn of the year of admission",
+    "benefits",
+    ":",
+    "Access to university facilities",
+    "research labs",
+    "and possible travel support for conferences"
+   ],
+   "essential": [
+    "Master’s degree (or equivalent) in a relevant scientific or engineering discipline",
+    "Demonstrated ability to conduct independent research",
+    "Clear written communication skills in English"
+   ],
+   "desirable": [
+    "Background in materials science, thermochemistry, or planetary science",
+    "Experience with experimental work on high‑temperature reactions",
+    "Familiarity with numerical modelling or simulation tools"
+   ],
+   "how_to_apply": [
+    "Prepare a curriculum vitae and copies of academic certificates",
+    "Write a personal motivation letter",
+    "Create a short document (max few pages) describing a possible PhD research plan on thermite reactions with lunar regolith",
+    "Submit all documents through the online application portal indicated in the official call",
+    "Ensure the complete application is uploaded before 23:59 on 14 January 2027"
+   ],
+   "contact": "Luca Marta – email: luca.marta@polimi.it – for any questions regarding the application process",
+   "notes": [
+    "The position is open to candidates of any nationality and residence country, as stated in the call",
+    "All documents must be submitted in English unless otherwise required",
+    "The official university webpage and the call are the final sources of information; do not rely on external interpretations",
+    "Visa and residence permit procedures are the responsibility of the applicant and should follow Italian regulations"
+   ]
+  },
+  "enriched": true,
+  "written_by": "groq:openai/gpt-oss-120b"
+ },
+ {
+  "title": "PhD in Physics‑Informed Virtual Sensing for Urban Air Mobility",
+  "type": "PhD",
+  "institution": "Politecnico di Milano",
+  "department": "Industrial Engineering and Information",
+  "city": "Milan",
+  "country": "Italy",
+  "region": "Europe",
+  "field": "Engineering",
+  "funding": "Not stated",
+  "duration": "Not stated",
+  "deadline": "2027-01-14",
+  "posted": "2026-12-10",
+  "summary": "The Politecnico di Milano invites early‑stage researchers to pursue a PhD focused on developing physics‑based virtual sensing and flow reconstruction techniques for safe urban air mobility. Candidates will work on advanced modeling and data integration to support next‑generation air traffic operations. The project is open to international applicants and requires a strong background in engineering and physics.",
+  "requirements": [
+   "Completed master’s degree or equivalent in engineering, physics or related field",
+   "Strong academic record and research potential",
+   "Motivation letter and research proposal",
+   "Curriculum vitae"
+  ],
+  "official_url": "https://bandi.mur.gov.it/doctorate.php/public/fellowship/id_fellow/321676",
+  "source_url": "https://bandi.mur.gov.it/doctorate.php/public/fellowship/id_fellow/321676",
+  "verified_on": "2026-12-10",
+  "auto": true,
+  "italy_mur": true,
+  "added_on": "2026-12-10",
+  "id": "physics-informed-virtual-sensing-and-flow-reconstruction-for-safe-urba",
+  "link_ok": true,
+  "full": {
+   "about": "The PhD programme aims to create innovative virtual sensing methods that use physics principles to reconstruct airflow patterns around urban air vehicles. This research will support the design of safer and more efficient urban air mobility operations by providing real‑time flow information without relying solely on physical sensors. The project is part of a collaboration between the university, the Italian Ministry of Universities and Research (MUR) and the national computing centre Cineca. \n\nStudents will be integrated into a multidisciplinary team that includes experts in computational fluid dynamics, sensor technology and urban air traffic management. They will receive training in advanced numerical methods, data assimilation and high‑performance computing, and will contribute to publications in leading scientific journals.\n\nThe PhD will be conducted in Milan and will involve both theoretical development and experimental validation using simulation and real‑world data. The research outcomes are expected to be disseminated through conferences, workshops and industry partnerships.",
+   "duties": [
+    "Design and implement physics‑based virtual sensing algorithms",
+    "Reconstruct flow fields around urban air vehicles",
+    "Validate models with experimental or simulated data",
+    "Collaborate with team members on interdisciplinary projects",
+    "Publish results in peer‑reviewed journals"
+   ],
+   "team": "The research team is led by faculty from the Industrial Engineering and Information department and includes postdocs and PhD students working on related topics. The project benefits from the computational resources of Cineca and the support of MUR, ensuring access to state‑of‑the‑art infrastructure and funding opportunities.",
+   "offer": [
+    "Salary or stipend not specified",
+    "Standard PhD contract terms",
+    "Start date to be confirmed",
+    "Benefits such as health insurance and access to university facilities may apply"
+   ],
+   "essential": [
+    "Master’s degree or equivalent in engineering, physics or related discipline",
+    "Strong analytical and computational skills",
+    "Ability to produce a clear research proposal",
+    "Motivation to pursue a PhD"
+   ],
+   "desirable": [
+    "Experience with computational fluid dynamics",
+    "Knowledge of sensor networks and data fusion",
+    "Familiarity with urban air mobility concepts"
+   ],
+   "how_to_apply": [
+    "Prepare a CV, motivation letter and a short research proposal outlining a potential PhD project",
+    "Submit all documents via email to luca.marta@polimi.it before 14 January 2027 23:59",
+    "Include a statement of academic qualifications and any relevant publications",
+    "No separate application portal is required"
+   ],
+   "contact": "For questions, contact Luca Marta at luca.marta@polimi.it",
+   "notes": [
+    "Eligibility: early‑stage researcher with 0‑4 years of postgraduate experience",
+    "International applicants are welcome; language requirements are not specified but Italian may be helpful",
+    "The official Politecnico di Milano page is the definitive source for all details",
+    "Visa and work permit arrangements are the responsibility of the applicant and should be verified with the university’s international office"
+   ]
+  },
+  "enriched": true,
+  "written_by": "groq:openai/gpt-oss-20b"
+ },
+ {
+  "title": "Autonomous Safe Operations of Satellite Swarms in Low Earth Orbit",
+  "type": "PhD",
+  "institution": "Politecnico di Milano",
+  "department": "Industrial Engineering and Information",
+  "city": "Milan",
+  "country": "Italy",
+  "region": "Europe",
+  "field": "Engineering",
+  "funding": "Not stated",
+  "duration": "Not stated",
+  "deadline": "2027-01-14",
+  "posted": "2026-12-10",
+  "summary": "A PhD position at Politecnico di Milano focuses on developing autonomous safe operations for satellite swarms in low Earth orbit. The project is part of the industrial engineering and information sector and seeks early‑stage researchers with 0–4 years of postgraduate experience. Applicants must submit a CV, personal statement, and a research proposal by 14 January 2027.",
+  "requirements": [
+   "Completed degree in a relevant field (e.g., engineering, computer science, or related discipline)",
+   "Personal statement outlining motivation and research interests",
+   "Research proposal describing a potential PhD project",
+   "Curriculum vitae detailing academic and research experience"
+  ],
+  "official_url": "https://bandi.mur.gov.it/doctorate.php/public/fellowship/id_fellow/321677",
+  "source_url": "https://bandi.mur.gov.it/doctorate.php/public/fellowship/id_fellow/321677",
+  "verified_on": "2026-12-10",
+  "auto": true,
+  "italy_mur": true,
+  "added_on": "2026-12-10",
+  "id": "autonomous-safe-operations-of-satellite-swarms-in-low-earth-orbit-poli",
+  "link_ok": true,
+  "full": {
+   "about": "The PhD programme aims to investigate methods for ensuring the safety and reliability of satellite swarms operating in low Earth orbit. Researchers will work on autonomous decision‑making, fault tolerance, and coordination algorithms to enable resilient space missions.\n\nCandidates will collaborate with faculty members in the industrial engineering and information department and may engage with industry partners and national space agencies.\n\nThe project is funded by Politecnico di Milano and does not involve EU Research Framework co‑financing.",
+   "duties": [],
+   "team": [],
+   "offer": [],
+   "essential": [],
+   "desirable": [],
+   "how_to_apply": [
+    "Submit an online application through the university portal, including a CV, personal statement, and a research proposal.\n\nEnsure all documents are uploaded before the deadline of 14 January 2027, 23:59.\n\nApplications will be assessed based on academic background, motivation, and the quality of the proposed research.",
+    "contact",
+    ":",
+    "For questions",
+    "contact Luca Marta at luca.marta@polimi.it.",
+    "notes",
+    ":",
+    [
+     "Eligibility: early‑stage researcher with 0–4 years of postgraduate experience.\n\nApplicants must provide a CV, personal statement, and research proposal.\n\nThe official application page is the final source of information; visa and language requirements are not specified in the ad.\n\nDeadline: 14 January 2027, 23:59."
+    ]
+   ]
+  },
+  "enriched": true,
+  "written_by": "groq:openai/gpt-oss-20b"
+ },
+ {
+  "title": "Biologically Informed AI for Integrating Proteomics and Genetics to Understand Human Disease",
+  "type": "PhD",
+  "institution": "Politecnico di Milano",
+  "department": "Industrial Engineering and Information",
+  "city": "Milan",
+  "country": "Italy",
+  "region": "Europe",
+  "field": "Life Sciences & Medicine",
+  "funding": "Not stated",
+  "duration": "Not stated",
+  "deadline": "2027-01-14",
+  "posted": "2026-12-10",
+  "summary": "Politecnico di Milano is offering a PhD scholarship to study how artificial intelligence can combine proteomics and genetics data to uncover mechanisms of human disease. The project is open to early‑stage researchers from any country and will be evaluated on academic background, motivation, and a research proposal.",
+  "requirements": [
+   "Academic curriculum and qualifications",
+   "Personal statement",
+   "Research proposal outlining a possible PhD project",
+   "Early‑stage researcher (0–4 years post‑graduate)",
+   "Open to all nationalities"
+  ],
+  "official_url": "https://bandi.mur.gov.it/doctorate.php/public/fellowship/id_fellow/321678",
+  "source_url": "https://bandi.mur.gov.it/doctorate.php/public/fellowship/id_fellow/321678",
+  "verified_on": "2026-12-10",
+  "auto": true,
+  "italy_mur": true,
+  "added_on": "2026-12-10",
+  "id": "biologically-informed-ai-for-integrating-proteomics-and-genetics-to-un",
+  "link_ok": true,
+  "full": {
+   "about": "The PhD candidate will work on developing AI methods that integrate proteomics and genetics data to better understand human disease mechanisms. The research will be conducted within the Industrial Engineering and Information sector of Politecnico di Milano, leveraging the university’s expertise in data science and bioinformatics. The project aims to create novel computational tools that can be applied to large biological datasets, providing insights that could inform diagnostics and therapeutics.\n\nThe student will collaborate with a multidisciplinary team that includes experts in bioinformatics, machine learning, and molecular biology. Regular meetings and workshops will be held to discuss progress, share findings, and refine research questions. The PhD will involve both theoretical development and practical implementation, with opportunities to publish in high‑impact journals and present at international conferences.\n\nThe research environment at Politecnico di Milano offers state‑of‑the‑art computational resources, access to large proteomics and genetics datasets, and a supportive academic community. The project is part of a broader initiative to apply AI to life‑science challenges, positioning the PhD student at the intersection of engineering, data science, and biomedical research.",
+   "duties": [
+    "Develop AI algorithms for data integration",
+    "Analyze proteomics and genetics datasets",
+    "Collaborate with multidisciplinary researchers",
+    "Prepare manuscripts and conference presentations"
+   ],
+   "team": "The project is led by the Industrial Engineering and Information department, which houses a team of researchers specializing in data science and bioinformatics. The team works closely with external partners in the life‑science sector and has experience in large‑scale data integration projects.\n\nStudents will be mentored by senior faculty members and will have access to a network of collaborators across Politecnico di Milano and partner institutions.",
+   "offer": [
+    "Salary or stipend not specified",
+    "PhD contract with benefits as per university policy",
+    "Start date to be confirmed",
+    "Standard university benefits such as health insurance and access to facilities"
+   ],
+   "essential": [
+    "Strong academic record",
+    "Clear motivation and research proposal",
+    "Early‑stage researcher status (0–4 years post‑graduate)"
+   ],
+   "desirable": [
+    "Experience in bioinformatics or proteomics",
+    "Knowledge of AI/machine learning techniques",
+    "Familiarity with large biological datasets"
+   ],
+   "how_to_apply": [
+    "Prepare and submit a curriculum vitae, academic transcripts, a personal statement, and a research proposal illustrating a potential PhD project.",
+    "Send all documents by email to PhD-DADS@polimi.it before 23:59 on 14 January 2027.",
+    "Include the project title in the subject line of the email.",
+    "No separate application form is required.",
+    "The application will be reviewed by the selection committee at Politecnico di Milano."
+   ],
+   "contact": "For questions, contact the PhD selection office via email: PhD-DADS@polimi.it",
+   "notes": [
+    "The scholarship is open to early‑stage researchers with 0–4 years of post‑graduate experience.",
+    "Applicants from any nationality are eligible; no specific nationality restriction is mentioned.",
+    "The ad does not state a language requirement; however, the official website is in Italian, so proficiency in Italian may be helpful.",
+    "Visa and work permit information is not provided; applicants should consult the university’s international office for guidance."
+   ]
+  },
+  "enriched": true,
+  "written_by": "groq:openai/gpt-oss-20b"
+ },
+ {
+  "title": "PhD in Diabetes Prediction Models Using Omics Data",
+  "type": "PhD",
+  "institution": "Politecnico di Milano",
+  "department": "Industrial and Information Engineering",
+  "city": "Milan",
+  "country": "Italy",
+  "region": "Europe",
+  "field": "Multiple disciplines",
+  "funding": "Not stated",
+  "duration": "Not stated",
+  "deadline": "2027-01-14",
+  "posted": "2026-12-10",
+  "summary": "A PhD position at Politecnico di Milano focuses on creating transferable prediction models for diabetes by integrating genetics, proteomics, and metabolomics data from South Asian populations. The role invites early‑career researchers with a background in engineering or related fields to develop and test computational methods. Applicants must submit a CV, personal statement, and a brief research proposal.",
+  "requirements": [
+   "Completed undergraduate or master’s degree",
+   "Strong background in engineering or data science",
+   "Personal statement",
+   "Research proposal outline"
+  ],
+  "official_url": "https://bandi.mur.gov.it/doctorate.php/public/fellowship/id_fellow/321679",
+  "source_url": "https://bandi.mur.gov.it/doctorate.php/public/fellowship/id_fellow/321679",
+  "verified_on": "2026-12-10",
+  "auto": true,
+  "italy_mur": true,
+  "added_on": "2026-12-10",
+  "id": "building-transferable-prediction-models-of-diabetes-from-genetics-prot",
+  "link_ok": true,
+  "full": {
+   "about": "The project aims to build predictive models for diabetes that can be applied across different populations in South Asia. It will combine genetic, proteomic, and metabolomic datasets to identify key drivers of the disease. The research will be conducted at Politecnico di Milano, a leading technical university in Italy, and will involve collaboration with international partners.\n\nCandidates will work within the Industrial and Information Engineering department, leveraging the university’s expertise in data analytics and systems engineering. The PhD program is part of a broader initiative to apply engineering methods to complex biomedical problems.\n\nThe successful applicant will contribute to the development of new computational tools and participate in interdisciplinary workshops and conferences. The project is funded by the university and does not involve external EU co‑financing.",
+   "duties": [
+    "Not specified in the ad."
+   ],
+   "team": [
+    "Not specified in the ad."
+   ],
+   "offer": [
+    "Salary and benefits not disclosed."
+   ],
+   "essential": [
+    "Educational background in engineering, data science, or related field",
+    "Personal statement",
+    "Research proposal outline"
+   ],
+   "desirable": [
+    "Early‑stage researcher with 0–4 years of post‑graduate experience"
+   ],
+   "how_to_apply": [
+    "Prepare CV, personal statement, and a brief research proposal",
+    "Submit all documents together with the application form via the official Politecnico di Milano portal",
+    "Send the application to PhD-DADS@polimi.it",
+    "Ensure submission before 14 January 2027, 23:59"
+   ],
+   "contact": "PhD-DADS@polimi.it",
+   "notes": [
+    "Applicants of any nationality are welcome",
+    "Research can be carried out in any country",
+    "No specific language requirement is stated, but the official page is in Italian"
+   ]
+  },
+  "enriched": true,
+  "written_by": "groq:openai/gpt-oss-20b"
+ },
+ {
+  "title": "Computational Genomics PhD Fellowship",
+  "type": "PhD",
+  "institution": "Politecnico di Milano",
+  "department": "Industrial and Information Engineering",
+  "city": "Milan",
+  "country": "Italy",
+  "region": "Europe",
+  "field": "Computer Science & AI",
+  "funding": "Not stated",
+  "duration": "Not stated",
+  "deadline": "2027-01-14",
+  "posted": "2026-12-10",
+  "summary": "Politecnico di Milano is offering a thematic PhD fellowship in Computational Genomics. Candidates will be selected based on their academic background, personal statement, and a proposed research project document.",
+  "requirements": [
+   "Hold an appropriate educational background for doctoral studies",
+   "Submit academic curriculum and qualifications",
+   "Provide a motivational letter or personal statement",
+   "Submit a document outlining a potential doctoral research project"
+  ],
+  "official_url": "https://bandi.mur.gov.it/doctorate.php/public/fellowship/id_fellow/321680",
+  "source_url": "https://bandi.mur.gov.it/doctorate.php/public/fellowship/id_fellow/321680",
+  "verified_on": "2026-12-10",
+  "auto": true,
+  "italy_mur": true,
+  "added_on": "2026-12-10",
+  "id": "computational-genomics-politecnico-milano-titolo",
+  "link_ok": true,
+  "full": {
+   "about": "This PhD opportunity focuses on the field of computational genomics at Politecnico di Milano in Italy. The position is designed for early-stage researchers who are within zero to four years of completing their postgraduate studies. Selection for the fellowship and admission to the doctoral course will rely heavily on evaluating the applicant's educational path, formal qualifications, and submitted written statements.",
+   "duties": [
+    "Conduct independent and original doctoral research in computational genomics",
+    "Prepare and submit a written proposal for a potential research project"
+   ],
+   "team": "The research will be hosted at Politecnico di Milano, a prominent academic institution located in Milan, Italy, known for its strong focus on engineering, technology, and scientific research.",
+   "offer": [
+    "Funding provided by Politecnico di Milano",
+    "Doctoral research training in Italy",
+    "Opportunity to develop an independent research project"
+   ],
+   "essential": [
+    "Relevant postgraduate degree",
+    "Educational curriculum and qualifications fit for a PhD",
+    "Personal statement",
+    "Written outline of a potential PhD research project"
+   ],
+   "desirable": [
+    "Background in industrial and information engineering or related technical fields"
+   ],
+   "how_to_apply": [
+    "Prepare your educational curriculum, qualifications, personal statement, and a research project proposal document",
+    "Submit your application through the official MUR platform before the deadline of January 14, 2027, at 23:59"
+   ],
+   "contact": "For questions, reach out to the institution contact via email at PhD-DADS@polimi.it",
+   "notes": [
+    "Open to international candidates of any nationality and residence as indicated by the open eligibility terms",
+    "The official university and MUR announcement pages serve as the definitive source for instructions",
+    "Visa rules and immigration requirements are not specified in the advertisement and should be verified independently"
+   ]
+  },
+  "enriched": true,
+  "written_by": "gemini:gemini-flash-lite-latest"
+ },
+ {
+  "title": "Advancing Precision Maternal Health Through Untargeted, Large-Scale Plasma ‘Omics",
+  "type": "PhD",
+  "institution": "Politecnico MILANO Titolo:",
+  "department": "",
+  "city": "",
+  "country": "Italy",
+  "region": "Europe",
+  "field": "Multiple disciplines",
+  "funding": "Not stated",
+  "duration": "3 years",
+  "deadline": "2027-01-14",
+  "posted": "2026-12-10",
+  "summary": "",
+  "requirements": [],
+  "official_url": "https://bandi.mur.gov.it/doctorate.php/public/fellowship/id_fellow/321681",
+  "source_url": "https://bandi.mur.gov.it/doctorate.php/public/fellowship/id_fellow/321681",
+  "verified_on": "2026-12-10",
+  "auto": true,
+  "needs_summary": true,
+  "italy_mur": true,
+  "added_on": "2026-12-10",
+  "id": "advancing-precision-maternal-health-through-untargeted-large-scale-pla",
+  "link_ok": true,
+  "write_tries": 1
+ },
+ {
+  "title": "PhD Position in High-Performance Computing for Space Constellations",
+  "type": "PhD",
+  "institution": "Politecnico di Milano",
+  "department": "Industrial and Information Engineering",
+  "city": "Milan",
+  "country": "Italy",
+  "region": "Europe",
+  "field": "Engineering",
+  "funding": "Not stated",
+  "duration": "Not stated",
+  "deadline": "2027-01-14",
+  "posted": "2026-12-10",
+  "summary": "Politecnico di Milano offers a funded doctoral research position focused on high-performance computing applications for space constellations. Early-stage researchers are invited to apply by submitting their academic records, a personal statement, and a prospective research outline.",
+  "requirements": [
+   "Hold an early-stage researcher profile or have 0 to 4 years of postgraduate experience",
+   "Submit a complete academic curriculum and educational qualifications",
+   "Provide a personal statement",
+   "Include a document detailing a possible doctoral research project proposal"
+  ],
+  "official_url": "https://bandi.mur.gov.it/doctorate.php/public/fellowship/id_fellow/321682",
+  "source_url": "https://bandi.mur.gov.it/doctorate.php/public/fellowship/id_fellow/321682",
+  "verified_on": "2026-12-10",
+  "auto": true,
+  "italy_mur": true,
+  "added_on": "2026-12-10",
+  "id": "hpc-for-space-constellations-politecnico-milano-titolo",
+  "link_ok": true,
+  "full": {
+   "about": "Politecnico di Milano in Italy is offering a doctoral fellowship centered around high-performance computing (HPC) for space constellations. The project falls within the industrial and information engineering sector. Candidates will be evaluated through a competitive selection process managed via the Italian MUR and Cineca platforms.",
+   "duties": [
+    "Conduct advanced doctoral research on high-performance computing for space constellations",
+    "Prepare and submit academic progress reports and research documents"
+   ],
+   "team": "The research will be hosted within the academic environment of Politecnico di Milano in Italy, engaging with early-stage researchers in the engineering domain.",
+   "offer": [
+    "Funding provided by Politecnico di Milano",
+    "Doctoral fellowship with terms managed through the official university and national application portals",
+    "Start date aligns with the standard PhD program intake following the selection process",
+    "Academic supervision and research resources at an established technical institution in Milan"
+   ],
+   "essential": [
+    "Early-stage researcher status with 0 to 4 years of postgraduate experience",
+    "Relevant academic qualifications and study curriculum",
+    "Motivational letter or personal statement",
+    "A written proposal illustrating a potential doctoral research path"
+   ],
+   "desirable": [
+    "Background in industrial and information engineering or related technical disciplines",
+    "Previous academic or practical experience involving high-performance computing"
+   ],
+   "how_to_apply": [
+    "Prepare your educational curriculum, academic qualifications, personal statement, and a document outlining a prospective research project",
+    "Submit your application through the official MUR and Cineca selection portals",
+    "Ensure all materials are uploaded and submitted no later than January 14, 2027, at 23:59"
+   ],
+   "contact": "For questions or further information regarding the position, contact the institution via email at PhD-INF@polimi.it",
+   "notes": [
+    "Eligibility is open to international applicants as indicated by the open nationality and residency terms in the advertisement",
+    "Applicants should consult the official university website at www.polimi.it and the MUR portal for complete and updated submission guidelines",
+    "Always verify official visa and language requirements directly through the university channels before applying"
+   ]
+  },
+  "enriched": true,
+  "written_by": "gemini:gemini-flash-lite-latest"
+ },
+ {
+  "title": "PhD Position in Geostationary SAR Systems: Applications and Performance Simulation",
+  "type": "PhD",
+  "institution": "Politecnico di Milano",
+  "department": "Information and Industrial Engineering",
+  "city": "Milan",
+  "country": "Italy",
+  "region": "Europe",
+  "field": "Engineering",
+  "funding": "Not stated",
+  "duration": "Not stated",
+  "deadline": "2027-01-14",
+  "posted": "2026-12-10",
+  "summary": "Politecnico di Milano is offering a doctoral fellowship focused on geostationary synthetic aperture radar systems, covering their uses and performance simulations. Candidates will be evaluated through their academic background, personal statement, and a proposal detailing a potential doctoral research plan.",
+  "requirements": [
+   "Hold an eligible postgraduate degree as an early-stage researcher",
+   "Submit a complete academic curriculum and educational qualifications",
+   "Provide a written personal statement",
+   "Submit a document outlining a possible doctoral research project"
+  ],
+  "official_url": "https://bandi.mur.gov.it/doctorate.php/public/fellowship/id_fellow/321683",
+  "source_url": "https://bandi.mur.gov.it/doctorate.php/public/fellowship/id_fellow/321683",
+  "verified_on": "2026-12-10",
+  "auto": true,
+  "italy_mur": true,
+  "added_on": "2026-12-10",
+  "id": "geostationary-sar-systems-applications-and-performance-simulation-poli",
+  "link_ok": true,
+  "full": {
+   "about": "This PhD opportunity centres around advanced research into geostationary synthetic aperture radar technologies, specifically examining how these systems can be applied and simulating their overall performance. The scientific work falls under the broader field of industrial and information engineering at a leading Italian technical institution. Successful applicants will engage in rigorous academic study and cutting-edge technical investigations related to space-borne radar observation.",
+   "duties": [
+    "Conduct specialized doctoral research on geostationary SAR systems",
+    "Perform detailed performance simulations and study application scenarios",
+    "Prepare and submit all required academic deliverables throughout the PhD programme"
+   ],
+   "team": "The research will be conducted within the academic environment of Politecnico di Milano, a prominent institution recognized for engineering excellence. Candidates will benefit from an active scholarly community based in Milan, Italy, working alongside experienced researchers in the technical sciences.",
+   "offer": [
+    "A targeted doctoral scholarship funded by Politecnico di Milano",
+    "An academic environment for advanced research training",
+    "Participation in a structured doctoral course of study"
+   ],
+   "essential": [
+    "Status as an early-stage researcher with zero to four years of postgraduate experience",
+    "Submission of academic records and educational credentials",
+    "A written statement of motivation",
+    "A descriptive paper outlining a prospective doctoral research project"
+   ],
+   "desirable": [
+    "Background in industrial and information engineering or closely related technical disciplines"
+   ],
+   "how_to_apply": [
+    "Prepare your educational curriculum, qualifications, personal statement, and research project proposal document",
+    "Submit your application materials through the official selection portal before January 14, 2027, at 23:59"
+   ],
+   "contact": "For questions or further information regarding the position, applicants can reach out via email at PhD-INF@polimi.it",
+   "notes": [
+    "Open to international candidates of any nationality and residence, as well as researchers from any country",
+    "Applicants must ensure all mandatory documents are submitted concurrently with their application",
+    "Please consult the official university website at http://www.polimi.it for any additional guidelines and updates",
+    "Always verify official visa and residency rules through official channels before applying"
+   ]
+  },
+  "enriched": true,
+  "written_by": "gemini:gemini-flash-lite-latest"
+ },
+ {
+  "title": "PhD Position in Integrated Communication and Sensing for 6G",
+  "type": "PhD",
+  "institution": "Politecnico di Milano",
+  "department": "Industrial and Information Engineering",
+  "city": "Milan",
+  "country": "Italy",
+  "region": "Europe",
+  "field": "Engineering",
+  "funding": "Not stated",
+  "duration": "Not stated",
+  "deadline": "2027-01-14",
+  "posted": "2026-12-10",
+  "summary": "A doctoral research opportunity is available at Politecnico di Milano focusing on advanced communication and sensing technologies for future 6G networks. Candidates will be selected based on their academic background, personal motivation, and a written research proposal submitted during the application process.",
+  "requirements": [
+   "Relevant academic degree and qualifications",
+   "Submitted educational curriculum",
+   "Personal statement letter",
+   "Document illustrating a potential doctoral research project"
+  ],
+  "official_url": "https://bandi.mur.gov.it/doctorate.php/public/fellowship/id_fellow/321684",
+  "source_url": "https://bandi.mur.gov.it/doctorate.php/public/fellowship/id_fellow/321684",
+  "verified_on": "2026-12-10",
+  "auto": true,
+  "italy_mur": true,
+  "added_on": "2026-12-10",
+  "id": "integrated-communication-and-sensing-for-6g-politecnico-milano-titolo",
+  "link_ok": true,
+  "full": {
+   "about": "Politecnico di Milano is offering a targeted doctoral fellowship centered on integrated communication and sensing for sixth-generation wireless networks. This academic position invites motivated early-stage researchers to contribute to cutting-edge technological advancements within the field of industrial and information engineering. Selected candidates will pursue their doctoral studies in Milan, engaging in high-level academic research.\n\nThe evaluation process relies heavily on the thoroughness of the applicant's submitted materials, including academic records, a personal motivation letter, and a detailed outline of a proposed research study relevant to the project topic.",
+   "duties": [
+    "Conduct advanced academic research on 6G communication and sensing",
+    "Prepare and submit a detailed doctoral research proposal",
+    "Participate fully in the doctoral study program"
+   ],
+   "team": "The research takes place within the academic environment of Politecnico di Milano, a leading technical institution in Italy known for engineering excellence and structured doctoral training programs.",
+   "offer": [
+    "Not stated",
+    "Doctoral fellowship contract",
+    "Start date determined by the academic schedule",
+    "Access to university research facilities and academic supervision"
+   ],
+   "essential": [
+    "Completed prior university education suitable for doctoral entry",
+    "Strong academic curriculum vitae",
+    "Well-written personal motivation letter",
+    "Original document outlining a prospective doctoral research plan"
+   ],
+   "desirable": [
+    "Background in industrial and information engineering",
+    "Previous research experience in wireless communications or related areas"
+   ],
+   "how_to_apply": [
+    "Prepare your educational curriculum, qualifications, and personal statement.",
+    "Write an illustrative document detailing a possible PhD research project.",
+    "Submit your application and all required documents through the official portal before January 14, 2027, at 23:59."
+   ],
+   "contact": "For questions or further information, applicants can reach out to the university contact email at PhD-INF@polimi.it.",
+   "notes": [
+    "Eligibility rules and residency details are specified as open internationally in the official documentation.",
+    "Always verify the complete guidelines and submission portals on the official university website.",
+    "Visa rules and international entry requirements must be confirmed independently based on official Italian immigration guidelines."
+   ]
+  },
+  "enriched": true,
+  "written_by": "gemini:gemini-flash-lite-latest"
+ },
+ {
+  "title": "PhD Position in Programmable Photonic Processing",
+  "type": "PhD",
+  "institution": "Politecnico di Milano",
+  "department": "Industrial and Information Engineering",
+  "city": "Milan",
+  "country": "Italy",
+  "region": "Europe",
+  "field": "Engineering",
+  "funding": "Not stated",
+  "duration": "Not stated",
+  "deadline": "2027-01-14",
+  "posted": "2026-12-10",
+  "summary": "Politecnico di Milano offers a funded doctoral fellowship focused on programmable photonic processing. Applicants must submit their academic credentials, a personal statement, and a proposed research outline when applying.",
+  "requirements": [
+   "Early stage researcher with zero to four years of postgraduate experience",
+   "Strong educational background and academic qualifications",
+   "Preparation of a personal statement",
+   "Submission of a document outlining a potential doctoral research project"
+  ],
+  "official_url": "https://bandi.mur.gov.it/doctorate.php/public/fellowship/id_fellow/321685",
+  "source_url": "https://bandi.mur.gov.it/doctorate.php/public/fellowship/id_fellow/321685",
+  "verified_on": "2026-12-10",
+  "auto": true,
+  "italy_mur": true,
+  "added_on": "2026-12-10",
+  "id": "programmable-photonic-processing-politecnico-milano-titolo",
+  "link_ok": true,
+  "full": {
+   "about": "This doctoral opportunity centers on the research project titled Programmable Photonic Processing at Politecnico di Milano in Italy. The institution acts as the academic funder for this project, which falls under the broad category of industrial and information engineering. Candidates will engage in advanced research activities within this specialized high-technology domain.",
+   "duties": [
+    "Conduct academic research on programmable photonic processing",
+    "Prepare and submit a potential research project outline",
+    "Participate fully in the doctoral curriculum at the university"
+   ],
+   "team": "The research takes place at Politecnico di Milano, a prominent academic institution in Italy known for engineering and technical studies.",
+   "offer": [
+    "Doctoral fellowship funded by Politecnico di Milano",
+    "Research training within an academic environment in Italy",
+    "Open to early-stage researchers in the initial four years of their postgraduate journey"
+   ],
+   "essential": [
+    "Educational curriculum and academic qualifications",
+    "Personal statement document",
+    "Illustrative document detailing a possible doctoral research plan"
+   ],
+   "desirable": [
+    "Prior background relevant to industrial and information engineering or photonics"
+   ],
+   "how_to_apply": [
+    "Submit your application through the official platform by 23:59 on January 14, 2027",
+    "Provide your educational qualifications and study curriculum",
+    "Include a personal statement",
+    "Upload a document illustrating a possible doctoral research development"
+   ],
+   "contact": "Reach out via email at PhD-INF@polimi.it for questions regarding the position",
+   "notes": [
+    "Check the official university website for any specific eligibility or language requirements",
+    "Ensure all application materials are submitted before the strict deadline",
+    "The official portal contains the final and authoritative instructions for candidates",
+    "Visa rules and international applicant requirements are subject to institutional and national regulations as stated on official platforms"
+   ]
+  },
+  "enriched": true,
+  "written_by": "gemini:gemini-flash-lite-latest"
+ },
+ {
+  "title": "PhD Position in Beyond 5G and 6G Systems for Connected and Automated Logistics",
+  "type": "PhD",
+  "institution": "Politecnico di Milano",
+  "department": "Industrial and Information Engineering",
+  "city": "Milan",
+  "country": "Italy",
+  "region": "Europe",
+  "field": "Computer Science & AI",
+  "funding": "Not stated",
+  "duration": "Not stated",
+  "deadline": "2027-01-14",
+  "posted": "2026-12-10",
+  "summary": "Politecnico di Milano invites applications for a fully-funded PhD scholarship focusing on advanced wireless networks for logistics. The successful researcher will explore next-generation communication systems to support automated and connected supply chain operations.",
+  "requirements": [
+   "Early-stage researcher with zero to four years of postgraduate experience",
+   "Relevant academic qualifications and study curriculum",
+   "Strong personal statement",
+   "A written document outlining a potential doctoral research proposal"
+  ],
+  "official_url": "https://bandi.mur.gov.it/doctorate.php/public/fellowship/id_fellow/321686",
+  "source_url": "https://bandi.mur.gov.it/doctorate.php/public/fellowship/id_fellow/321686",
+  "verified_on": "2026-12-10",
+  "auto": true,
+  "italy_mur": true,
+  "added_on": "2026-12-10",
+  "id": "beyond-5g-6g-systems-for-connected-and-automated-logistics-politecnico",
+  "link_ok": true,
+  "full": {
+   "about": "Politecnico di Milano offers an exciting doctoral research opportunity centered on next-generation telecommunication networks. The project investigates cutting-edge wireless architectures to enable smart, connected, and automated logistics networks. Selected candidates will join a leading academic environment in Italy to advance research in industrial and information engineering.",
+   "duties": [
+    "Conduct original doctoral research on beyond 5G and 6G systems for automated logistics",
+    "Prepare and submit a detailed research proposal document",
+    "Collaborate with academic mentors and researchers"
+   ],
+   "team": "You will be hosted at Politecnico di Milano, a top-tier technical institution in Italy known for excellence in engineering and technological research.",
+   "offer": [
+    "Funding details are not explicitly stated in the call",
+    "Doctoral scholarship provided by Politecnico di Milano",
+    "Opportunity to undertake a structured PhD program in Italy"
+   ],
+   "essential": [
+    "Postgraduate status within zero to four years of graduation",
+    "Comprehensive educational background and academic credentials",
+    "Motivational letter",
+    "Draft outlining a prospective doctoral study plan"
+   ],
+   "desirable": [
+    "Background in telecommunications, networking, or automated logistics"
+   ],
+   "how_to_apply": [
+    "Prepare your educational curriculum, academic qualifications, personal statement, and research proposal document",
+    "Submit your application through the official selection portal by January 14, 2027 at 23:59"
+   ],
+   "contact": "For questions, reach out to the institutional contact via email at PhD-INF@polimi.it",
+   "notes": [
+    "Open to early-stage researchers globally with no strict nationality or residency restrictions mentioned in the announcement",
+    "Check the official portal for complete instructions and submission guidelines before applying",
+    "Always refer to the official university website for any updates on visa requirements and administrative procedures"
+   ]
+  },
+  "enriched": true,
+  "written_by": "gemini:gemini-flash-lite-latest"
+ },
+ {
+  "title": "PhD Position in Foundation Models for Control of Electric Drives",
+  "type": "PhD",
+  "institution": "Politecnico di Milano",
+  "department": "Industrial and Information Engineering",
+  "city": "Milan",
+  "country": "Italy",
+  "region": "Europe",
+  "field": "Engineering",
+  "funding": "Not stated",
+  "duration": "Not stated",
+  "deadline": "2027-01-14",
+  "posted": "2026-12-10",
+  "summary": "Politecnico di Milano is offering a targeted doctoral fellowship focused on using foundation models to control electric drives. Early-stage researchers are invited to apply for this academic opportunity in Italy before the January 2027 deadline.",
+  "requirements": [
+   "Hold an appropriate academic degree suitable for doctoral studies",
+   "Submit a comprehensive educational curriculum and academic qualifications",
+   "Provide a written personal statement",
+   "Include a document outlining a potential doctoral research project proposal"
+  ],
+  "official_url": "https://bandi.mur.gov.it/doctorate.php/public/fellowship/id_fellow/321687",
+  "source_url": "https://bandi.mur.gov.it/doctorate.php/public/fellowship/id_fellow/321687",
+  "verified_on": "2026-12-10",
+  "auto": true,
+  "italy_mur": true,
+  "added_on": "2026-12-10",
+  "id": "foundation-models-for-control-of-electric-drives-politecnico-milano-ti",
+  "link_ok": true,
+  "full": {
+   "about": "Politecnico di Milano invites applications for a PhD fellowship centered on the topic of foundation models for the control of electric drives. This research project falls within the broad field of industrial and information engineering. The successful candidate will conduct their doctoral studies at the university located in Milan, Italy.",
+   "duties": [
+    "Conduct advanced research on foundation models applied to electric drive control",
+    "Develop and propose potential doctoral research developments",
+    "Fulfill all requirements of the doctoral program at Politecnico di Milano"
+   ],
+   "team": "The research will be carried out within the academic environment of Politecnico di Milano, an institution recognized for engineering and technology studies in Italy.",
+   "offer": [
+    "Not stated",
+    "Not stated",
+    "Not stated",
+    "Not stated"
+   ],
+   "essential": [
+    "Relevant academic qualifications and study curriculum",
+    "Personal statement",
+    "Research project proposal document"
+   ],
+   "desirable": [],
+   "how_to_apply": [
+    "Prepare your educational curriculum, academic qualifications, personal statement, and a document detailing a possible research project",
+    "Submit your application and required documents through the official MUR and Cineca selection portal",
+    "Ensure everything is submitted by 23:59 on January 14, 2027"
+   ],
+   "contact": "For questions regarding the department or program, you can reach out via email at PhD-INF@polimi.it.",
+   "notes": [
+    "The call is open to early-stage researchers with zero to four years of post-graduate experience, regardless of nationality or country of residence, as stated in the ad.",
+    "Always verify final instructions and platform links on the official university and ministry portals.",
+    "Visa and residency regulations are not specified in the announcement and must be checked independently."
+   ]
+  },
+  "enriched": true,
+  "written_by": "gemini:gemini-flash-lite-latest"
+ },
+ {
+  "title": "PhD Position in Advanced Control-Theoretical Frameworks for Electromechanical and Railway Systems",
+  "type": "PhD",
+  "institution": "Politecnico di Milano",
+  "department": "Industrial and Information Engineering",
+  "city": "Milan",
+  "country": "Italy",
+  "region": "Europe",
+  "field": "Engineering",
+  "funding": "Not stated",
+  "duration": "Not stated",
+  "deadline": "2027-01-14",
+  "posted": "2026-12-10",
+  "summary": "Politecnico di Milano invites applications for a PhD project focused on creating advanced control theories for electromechanical and railway systems to improve energy efficiency and overall performance. Admission is based on academic credentials, a personal statement, and a proposed research outline submitted during the application process.",
+  "requirements": [
+   "Early stage researcher or within 0-4 years post-graduation",
+   "Relevant educational curriculum and academic qualifications",
+   "Submission of a personal statement",
+   "Submission of a document illustrating a potential PhD research project"
+  ],
+  "official_url": "https://bandi.mur.gov.it/doctorate.php/public/fellowship/id_fellow/321688",
+  "source_url": "https://bandi.mur.gov.it/doctorate.php/public/fellowship/id_fellow/321688",
+  "verified_on": "2026-12-10",
+  "auto": true,
+  "italy_mur": true,
+  "added_on": "2026-12-10",
+  "id": "design-of-an-advanced-control-theoretical-framework-in-electromechanic",
+  "link_ok": true,
+  "full": {
+   "about": "This doctoral research opportunity centers on the design of sophisticated control-theoretical frameworks tailored for electromechanical and railway systems. The main goals are to boost energy efficiency and enhance system performance. The host institution is Politecnico di Milano in Italy, operating within the academic sector.",
+   "duties": [
+    "Conduct doctoral research on control-theoretical frameworks for electromechanical and railway systems",
+    "Prepare and submit project documentation as part of the academic requirements"
+   ],
+   "team": "The research takes place at Politecnico di Milano, a prominent academic institution in Italy known for engineering and technical studies.",
+   "offer": [
+    "Funding details are not explicitly stated in the announcement",
+    "The position is a thematic PhD fellowship",
+    "Start date aligns with the standard doctoral program schedule following the selection process",
+    "Institutional benefits and financial support provided by Politecnico di Milano as the academic funder"
+   ],
+   "essential": [
+    "Status as an early stage researcher or having 0-4 years post-graduate experience",
+    "Academic curriculum and qualifications",
+    "Personal statement",
+    "Illustrative document detailing a potential PhD research project"
+   ],
+   "desirable": [],
+   "how_to_apply": [
+    "Submit your application through the official channels linked in the announcement",
+    "Include your educational curriculum and academic qualifications",
+    "Provide a personal statement",
+    "Upload a document describing the development of a possible PhD research project at the time of application",
+    "Ensure all materials are submitted by 23:59 on January 14, 2027"
+   ],
+   "contact": "For inquiries, contact the institution at the email address PhD-INF@polimi.it.",
+   "notes": [
+    "Open to international applicants as nationalities and countries of residence are listed as other",
+    "The official university page and MUR portal serve as the definitive sources for application rules",
+    "Visa rules and residency requirements should be verified through official channels"
+   ]
+  },
+  "enriched": true,
+  "written_by": "gemini:gemini-flash-lite-latest"
  }
 ]
