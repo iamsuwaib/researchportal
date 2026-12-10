@@ -1,6 +1,37 @@
 [
- {"slug": "chinese-government-scholarship-csc", "title": "Chinese Government Scholarship (CSC): a complete guide for master's and PhD applicants", "desc": "How the Chinese Government Scholarship works, what it pays, Type A vs Type B, the documents you need and how to apply step by step.", "updated": "2026-12-09", "topic": "China"},
- {"slug": "find-professors-in-china", "title": "How to find the right professor in China (and their real email address)", "desc": "Use CampusChina to shortlist universities, then the Chinese version of university websites to find active professors and their contact details.", "updated": "2026-12-09", "topic": "China"},
- {"slug": "email-chinese-professor-acceptance-letter", "title": "How to email a Chinese professor and get an acceptance letter", "desc": "Who to contact, how many at once, what to write, and a sample email that gets replies, so you can secure a pre-acceptance letter for the CSC scholarship.", "updated": "2026-12-09", "topic": "China"},
- {"slug": "cv-for-chinese-scholarship", "title": "How to write a CV for the Chinese Government Scholarship", "desc": "A clean, simple CV structure that Chinese professors and scholarship committees can read in one minute, with what to include and what to cut.", "updated": "2026-12-09", "topic": "China"}
+ {
+  "slug": "chinese-government-scholarship-csc",
+  "title": "Chinese Government Scholarship (CSC): a complete guide for master's and PhD applicants",
+  "desc": "How the Chinese Government Scholarship works, what it pays, Type A vs Type B, the documents you need and how to apply step by step.",
+  "updated": "2026-12-09",
+  "topic": "China"
+ },
+ {
+  "slug": "csc-application-documents-checklist",
+  "title": "Chinese Government Scholarship (CSC): complete application documents checklist for 2027",
+  "desc": "Every document you need for a CSC master's or PhD application, how to prepare each one, when to start, and a final checklist before you submit.",
+  "updated": "2026-12-10",
+  "topic": "China"
+ },
+ {
+  "slug": "find-professors-in-china",
+  "title": "How to find the right professor in China (and their real email address)",
+  "desc": "Use CampusChina to shortlist universities, then the Chinese version of university websites to find active professors and their contact details.",
+  "updated": "2026-12-09",
+  "topic": "China"
+ },
+ {
+  "slug": "email-chinese-professor-acceptance-letter",
+  "title": "How to email a Chinese professor and get an acceptance letter",
+  "desc": "Who to contact, how many at once, what to write, and a sample email that gets replies, so you can secure a pre-acceptance letter for the CSC scholarship.",
+  "updated": "2026-12-09",
+  "topic": "China"
+ },
+ {
+  "slug": "cv-for-chinese-scholarship",
+  "title": "How to write a CV for the Chinese Government Scholarship",
+  "desc": "A clean, simple CV structure that Chinese professors and scholarship committees can read in one minute, with what to include and what to cut.",
+  "updated": "2026-12-09",
+  "topic": "China"
+ }
 ]
