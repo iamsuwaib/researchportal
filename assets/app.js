@@ -122,7 +122,7 @@
   var sel = document.getElementById("svc-select");
   if (sel) {
     var pos = new URLSearchParams(location.search).get("position");
-    if (pos) document.getElementById("pos-input").value = location.origin + location.pathname.replace(/services\.html$/, "") + "positions/" + pos + ".html";
+    if (pos) document.getElementById("pos-input").value = location.origin + location.pathname.replace(/services(\.html)?$/, "") + "positions/" + pos;
     document.querySelectorAll("[data-service]").forEach(function (a) {
       a.addEventListener("click", function () {
         var name = a.closest(".svc").querySelector("h2").textContent;

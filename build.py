@@ -616,6 +616,28 @@ def build_feeds(pos, live):
     (OUT / "feed.xml").write_text(f'<?xml version="1.0" encoding="UTF-8"?><rss version="2.0"><channel><title>{e(SITE)}</title><link>{BASE}/</link><description>{e(CFG["tagline"])}</description>{items}</channel></rss>', encoding="utf-8")
 
 
+def clean_urls():
+    """Cloudflare serves /x for x.html and 307-redirects /x.html to /x (default html_handling).
+    Point every internal link, canonical, sitemap and feed URL at the served form, so nothing redirects."""
+    base = re.escape(BASE)
+    attr = re.compile(r'((?:href|action|content)=")([^"#?:]*?|' + base + r'/[^"#?]*?)(index\.html|\.html)([#?][^"]*)?"')
+    def fix(m):
+        pre, path, ext, tail = m.group(1), m.group(2), m.group(3), m.group(4) or ""
+        if ext == "index.html":
+            path = path or "./"
+        return f'{pre}{path}{tail}"'
+    for f in OUT.rglob("*.html"):
+        t = f.read_text(encoding="utf-8")
+        t = attr.sub(fix, t)
+        t = re.sub(r'("(?:url|@id|mainEntityOfPage|item)": ")(' + base + r'/[^"]*?)(?:index)?\.html"', r'\1\2"', t)
+        f.write_text(t, encoding="utf-8")
+    for name in ("sitemap.xml", "feed.xml"):
+        f = OUT / name
+        if f.exists():
+            t = re.sub(r'(' + base + r'/[^<"\s]*?)(?:index)?\.html', r'\1', f.read_text(encoding="utf-8"))
+            f.write_text(t, encoding="utf-8")
+
+
 def main():
     if OUT.exists():
         shutil.rmtree(OUT)
@@ -628,6 +650,7 @@ def main():
     build_feeds(pos, live)
     build_status(pos)
     build_guides()
+    clean_urls()
     print(f"Built {len(pos)} positions ({len(live)} open, {len(pos)-len(live)} closed) into {OUT}")
 
 
