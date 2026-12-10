@@ -787,5 +787,50 @@
   "url": "https://hhs.varbi.com/what:rssfeed/",
   "enabled": true,
   "found_by": "probe"
+ },
+ {
+  "institution": "Addis Ababa University",
+  "city": "",
+  "country": "Ethiopia",
+  "region": "Other",
+  "url": "https://aau.varbi.com/what:rssfeed/",
+  "enabled": true,
+  "found_by": "probe"
+ },
+ {
+  "institution": "Technische Universität Berlin",
+  "city": "",
+  "country": "Germany",
+  "region": "Europe",
+  "url": "https://www.jobs.tu-berlin.de/stellenausschreibungen.atom",
+  "enabled": true,
+  "found_by": "probe"
+ },
+ {
+  "institution": "Carl von Ossietzky Universität Oldenburg",
+  "city": "",
+  "country": "Germany",
+  "region": "Europe",
+  "url": "https://uol.de/en/jobs/rss",
+  "enabled": true,
+  "found_by": "probe"
+ },
+ {
+  "institution": "Parul University",
+  "city": "",
+  "country": "India",
+  "region": "Other",
+  "url": "https://www.paruluniversity.ac.in/careers/feed/",
+  "enabled": true,
+  "found_by": "probe"
+ },
+ {
+  "institution": "Universitas Pelita Harapan",
+  "city": "",
+  "country": "Indonesia",
+  "region": "Other",
+  "url": "https://www.uph.edu/career-at-uph/position-type/academic/feed/",
+  "enabled": true,
+  "found_by": "probe"
  }
 ]
