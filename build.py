@@ -174,6 +174,7 @@ def foot():
       <a href="{{R}}services.html">Application help</a>
       <a href="{{R}}about.html">About</a>
       <a href="{{R}}guides/index.html">Guides</a>
+      <a href="{{R}}faq.html">FAQ</a>
       <a href="{{R}}author.html">Founder</a>
       <a href="{{R}}contact.html">Contact</a>
       <a href="{{R}}advertise.html">Advertise with us</a>
@@ -577,6 +578,36 @@ def build_guides():
              '<script type="application/ld+json">' + json.dumps(ld, ensure_ascii=False) + "</script>")
 
 
+def build_faq():
+    import md2guide
+    f = ROOT / "pages" / "faq.md"
+    if not f.exists():
+        return
+    lines = f.read_text(encoding="utf-8").splitlines()
+    intro = next((l for l in lines[1:] if l.strip()), "")
+    body = md2guide.convert([l for l in lines if l != intro])
+    # links to our own pages stay on the site
+    body = re.sub(r'<a href="' + re.escape(BASE) + r'/([^"]*)" rel="noopener" target="_blank">[^<]*</a>',
+                  lambda m: f'<a href="{m.group(1) or "index"}.html">{BASE.split("//")[1]}/{m.group(1)}</a>', body)
+    qa, q, ans = [], None, []
+    for l in lines:
+        if l.startswith("### "):
+            if q: qa.append((q, " ".join(ans)))
+            q, ans = l[4:].strip(), []
+        elif l.startswith("#") or l.strip() == "---":
+            if q: qa.append((q, " ".join(ans)))
+            q, ans = None, []
+        elif q and l.strip():
+            ans.append(re.sub(r"^- ", "", l.strip()))
+    if q: qa.append((q, " ".join(ans)))
+    ld = {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [
+        {"@type": "Question", "name": a, "acceptedAnswer": {"@type": "Answer", "text": b}} for a, b in qa]}
+    page("faq.html", f"Frequently asked questions | {SITE}",
+         "Answers about funded PhD positions, postdocs, scholarships, supervisors, application documents, interviews, visas and our services.",
+         f'<section class="subhero"><div class="wrap"><h1>Frequently asked questions</h1><p class="lead">{e(intro)}</p></div></section><div class="wrap prose-page guide">{body}</div>',
+         '<script type="application/ld+json">' + json.dumps(ld, ensure_ascii=False) + "</script>")
+
+
 def build_status(pos):
     import collections
     run = json.loads((ROOT / "data" / "last_run.json").read_text()) if (ROOT / "data" / "last_run.json").exists() else {}
@@ -600,7 +631,7 @@ def build_status(pos):
 
 
 def build_feeds(pos, live):
-    urls = ["", "phd.html", "postdoc.html", "china.html", "italy.html", "services.html", "about.html", "contact.html", "author.html", "advertise.html", "privacy.html", "terms.html", "archive.html", "guides/index.html"]
+    urls = ["", "phd.html", "postdoc.html", "china.html", "italy.html", "services.html", "about.html", "contact.html", "author.html", "advertise.html", "privacy.html", "terms.html", "archive.html", "guides/index.html", "faq.html"]
     urls += [f'guides/{g["slug"]}.html' for g in load_guides()]
     urls += [f"positions/{p['id']}.html" for p in pos]
     sm = "".join(f"<url><loc>{BASE}/{u}</loc><lastmod>{TODAY.isoformat()}</lastmod></url>" for u in urls)
@@ -650,6 +681,7 @@ def main():
     build_feeds(pos, live)
     build_status(pos)
     build_guides()
+    build_faq()
     clean_urls()
     print(f"Built {len(pos)} positions ({len(live)} open, {len(pos)-len(live)} closed) into {OUT}")
 
