@@ -376,7 +376,7 @@ def build_lists(pos):
         {"region": "China"}, lambda p: p["region"] == "China", "English summaries of postdoc recruitment announcements from Chinese universities and institutes.")
 
     sub("italy.html", "PhD positions in Italy",
-        "Open PhD calls from Italian universities, taken from the Ministry of University and Research portal (bandi.mur.gov.it) and explained in English. Most Italian PhDs last three years and come with a monthly scholarship. Calls are often written in Italian, so we summarise what matters and link the official call.",
+        "Open PhD calls from Italian universities, taken from the Ministry of University and Research portal (bandi.mur.gov.it) and explained in English. Most Italian PhDs last three years and come with a monthly scholarship. Calls are often written in Italian, so we summarise what matters and link the official call. New to the Italian system? Read our <a href=\"guides/phd-in-italy-complete-guide.html\">complete guide to getting a funded PhD in Italy</a>.",
         {"type": "PhD"}, lambda p: p["type"] == "PhD" and p.get("country") == "Italy", "Open PhD positions and scholarships in Italy, explained in English with deadlines and official links.")
 
     closed = sorted([p for p in pos if p["_status"] == "closed"], key=lambda p: p["_dl"] or dt.date.min, reverse=True)
