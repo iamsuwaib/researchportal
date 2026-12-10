@@ -40,5 +40,26 @@
   "desc": "Find PhD scholarships on the MUR portal, understand the bando, pass the document evaluation and interview, read the ranking, then Universitaly and your visa.",
   "updated": "2026-12-10",
   "topic": "Italy"
+ },
+ {
+  "slug": "postdoc-positions-in-poland",
+  "title": "How to find postdoctoral positions in Poland: a complete guide for international researchers",
+  "desc": "Find postdocs in Poland through EURAXESS, the NCN job database, PAN institutes and research publications, plus NAWA Ulam, SONATINA and MSCA funding routes.",
+  "updated": "2026-12-10",
+  "topic": "Poland"
+ },
+ {
+  "slug": "write-phd-research-proposal",
+  "title": "How to write a strong research proposal for a PhD application",
+  "desc": "Find a supervisor, review the literature, define a research gap, and structure your aims, methods, timeline and references into a proposal committees take seriously.",
+  "updated": "2026-12-10",
+  "topic": "General"
+ },
+ {
+  "slug": "china-vs-italy-vs-poland-phd",
+  "title": "China vs Italy vs Poland: which country is best for your PhD and research career?",
+  "desc": "Scholarships, admission systems, costs, research culture, postdoc routes and visas compared across China, Italy and Poland, with a decision framework.",
+  "updated": "2026-12-10",
+  "topic": "Comparison"
  }
 ]
