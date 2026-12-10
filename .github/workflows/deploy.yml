@@ -42,6 +42,9 @@ jobs:
 
       - name: Import China postdoc announcements (free, no AI)
         run: python china_import.py
+      - name: Import Italian PhD calls (MUR portal)
+        continue-on-error: true
+        run: python mur_import.py
 
       - name: Discover new positions worldwide (Gemini + Google Search, verified)
         env:

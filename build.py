@@ -131,6 +131,7 @@ def head(title, desc, path, extra=""):
       <a href="{{R}}phd.html">PhD</a>
       <a href="{{R}}postdoc.html">Postdoc</a>
       <a href="{{R}}china.html">China postdocs</a>
+      <a href="{{R}}italy.html">Italy PhD</a>
       <a href="{{R}}guides/index.html">Guides</a>
       <a href="{{R}}services.html" class="nav-cta">Get application help</a>
     </nav>
@@ -168,6 +169,7 @@ def foot():
       <a href="{{R}}phd.html">PhD positions</a>
       <a href="{{R}}postdoc.html">Postdoc positions</a>
       <a href="{{R}}china.html">China postdocs</a>
+      <a href="{{R}}italy.html">Italy PhD</a>
       <a href="{{R}}archive.html">Closed positions</a>
       <a href="{{R}}services.html">Application help</a>
       <a href="{{R}}about.html">About</a>
@@ -372,6 +374,10 @@ def build_lists(pos):
     sub("china.html", "Postdoc positions in China",
         "Chinese universities are hiring postdocs in every field, often with high salaries and housing support. We translate the announcements into English so you can understand them without reading Chinese. Most ask for a PhD obtained within the last few years and an age limit of about 35, so check each listing.",
         {"region": "China"}, lambda p: p["region"] == "China", "English summaries of postdoc recruitment announcements from Chinese universities and institutes.")
+
+    sub("italy.html", "PhD positions in Italy",
+        "Open PhD calls from Italian universities, taken from the Ministry of University and Research portal (bandi.mur.gov.it) and explained in English. Most Italian PhDs last three years and come with a monthly scholarship. Calls are often written in Italian, so we summarise what matters and link the official call.",
+        {"type": "PhD"}, lambda p: p["type"] == "PhD" and p.get("country") == "Italy", "Open PhD positions and scholarships in Italy, explained in English with deadlines and official links.")
 
     closed = sorted([p for p in pos if p["_status"] == "closed"], key=lambda p: p["_dl"] or dt.date.min, reverse=True)
     rows = "\n".join(row(p) for p in closed) or '<p class="muted">No closed positions yet.</p>'
@@ -594,7 +600,7 @@ def build_status(pos):
 
 
 def build_feeds(pos, live):
-    urls = ["", "phd.html", "postdoc.html", "china.html", "services.html", "about.html", "contact.html", "author.html", "advertise.html", "privacy.html", "terms.html", "archive.html", "guides/index.html"]
+    urls = ["", "phd.html", "postdoc.html", "china.html", "italy.html", "services.html", "about.html", "contact.html", "author.html", "advertise.html", "privacy.html", "terms.html", "archive.html", "guides/index.html"]
     urls += [f'guides/{g["slug"]}.html' for g in load_guides()]
     urls += [f"positions/{p['id']}.html" for p in pos]
     sm = "".join(f"<url><loc>{BASE}/{u}</loc><lastmod>{TODAY.isoformat()}</lastmod></url>" for u in urls)
