@@ -382,14 +382,14 @@ def build_lists(pos):
     return live
 
 
-CUR = {"£": "GBP", "€": "EUR", "$": "USD", "¥": "CNY", "RMB": "CNY", "CNY": "CNY", "EUR": "EUR", "GBP": "GBP", "USD": "USD",
+CUR_CODES = {"£": "GBP", "€": "EUR", "$": "USD", "¥": "CNY", "RMB": "CNY", "CNY": "CNY", "EUR": "EUR", "GBP": "GBP", "USD": "USD",
        "CHF": "CHF", "SEK": "SEK", "NOK": "NOK", "DKK": "DKK", "PLN": "PLN", "zł": "PLN", "CAD": "CAD", "AUD": "AUD"}
 
 
 def salary(text):
     """baseSalary from a stated pay line, only when it has a currency, a number and a period."""
     t = str(text or "")
-    cur = next((v for k, v in CUR.items() if k in t), None)
+    cur = next((v for k, v in CUR_CODES.items() if k in t), None)
     unit = ("YEAR" if re.search(r"annum|year|annual|yearly|p\.a\.", t, re.I) else
             "MONTH" if re.search(r"month", t, re.I) else "HOUR" if re.search(r"hour", t, re.I) else None)
     nums = []
