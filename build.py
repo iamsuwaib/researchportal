@@ -87,6 +87,17 @@ def load_positions():
             p["_status"] = "closed"
         p["_apply"] = p.get("official_url") or p.get("source_url")
         out.append(p)
+    # the same position can arrive from several sources (two Chinese boards, English and Swedish pages):
+    # keep one, preferring the university's own page and a fixed deadline
+    agg = ("boshihoujob.com", "gaoxiaojob.com", "euraxess", "nature.com", "jobs.ac.uk", "academicpositions")
+    best = {}
+    for p in out:
+        k = re.sub(r"\W+", "", (p["title"] + p.get("institution", "")).lower())
+        rank = (any(a in (p.get("official_url") or "") for a in agg), p["_dl"] is None, str(p.get("id")))
+        if k not in best or rank < best[k][0]:
+            best[k] = (rank, p)
+    keep = {id(v[1]) for v in best.values()}
+    out = [p for p in out if id(p) in keep]
     return out
 
 
@@ -202,6 +213,9 @@ def foot():
 
 
 def page(path, title, desc, body, extra_head=""):
+    suffix = f" | {SITE}"
+    if len(title) > 65 and title.endswith(suffix):  # Google shows the site name anyway; keep the useful part visible
+        title = title[: -len(suffix)]
     depth = path.count("/")
     R = "../" * depth
     doc = (head(title, desc, path, extra_head) + f'<main id="main">{body}</main>' + foot()).replace("{R}", R)
@@ -560,11 +574,11 @@ def build_services(pos):
 <h2>Disclaimer</h2>
 <p>We are not the employer and we do not take part in any hiring decision. Details can change after we publish them, so check the official announcement before applying. If you see a mistake, or you are an institution and want a listing changed or removed, email <a href="mailto:{e(contact)}">{e(contact)}</a> and we will act within two working days.</p>
 </div>"""
-    page("about.html", f"About and disclaimer | {SITE}", "How ResearchPortal finds and writes PhD and postdoc listings.", about)
+    page("about.html", f"About and disclaimer | {SITE}", "How ResearchScholarships finds open PhD and postdoc positions, checks official links and explains each one in plain English, plus our editorial standards.", about)
     import legal
     page("privacy.html", f"Privacy policy | {SITE}", "How ResearchScholarships handles personal data, cookies and advertising.",
          legal.privacy(SITE, BASE, contact))
-    page("terms.html", f"Terms of use and refund policy | {SITE}", "Terms of use, service terms and refund policy.",
+    page("terms.html", f"Terms of use and refund policy | {SITE}", "Terms of use for ResearchScholarships, how our paid application services work, delivery times and our refund policy.",
          legal.terms(SITE, BASE, contact, CUR))
     page("contact.html", f"Contact | {SITE}", "Contact ResearchScholarships about listings, services, corrections or partnerships.",
          legal.contact(SITE, contact, CFG.get("order_form_action", ""), re.sub(r"[^0-9]", "", CFG.get("whatsapp_number", ""))))
