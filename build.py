@@ -191,6 +191,7 @@ def foot():
       <a href="{{R}}privacy.html">Privacy policy</a>
       <a href="{{R}}terms.html">Terms and refunds</a>
       <a href="{{R}}feed.xml">RSS feed</a>
+      <a href="{{R}}cookies.html">Cookie policy</a>
       <a href="#" id="cookie-settings">Cookie settings</a>
     </nav>
     <p class="muted small">Every listing is a summary written by us. Details can change, so always check the official announcement before applying. &copy; {yr} {e(SITE)}</p>
@@ -199,7 +200,7 @@ def foot():
 <div class="cookie" id="cookie" hidden role="dialog" aria-labelledby="cookie-h">
   <div>
     <p id="cookie-h"><strong>Your cookie choices</strong></p>
-    <p>We use essential storage to make the site work. With your permission, our advertising partner Google may also use cookies to show and measure ads. <a href="{{R}}privacy.html">Privacy policy</a></p>
+    <p>We use essential storage to make the site work. With your permission, our advertising partner Google may also use cookies to show and measure ads. <a href="{{R}}cookies.html">Cookie policy</a></p>
   </div>
   <div class="cookie-btns">
     <button type="button" data-consent="reject">Reject all</button>
@@ -576,6 +577,8 @@ def build_services(pos):
 </div>"""
     page("about.html", f"About and disclaimer | {SITE}", "How ResearchScholarships finds open PhD and postdoc positions, checks official links and explains each one in plain English, plus our editorial standards.", about)
     import legal
+    page("cookies.html", f"Cookie policy | {SITE}", "Which cookies and similar technologies ResearchScholarships uses, why, for how long, and how to change your cookie choice at any time.",
+         legal.cookies(SITE, CFG.get("contact_email", "")))
     page("privacy.html", f"Privacy policy | {SITE}", "How ResearchScholarships handles personal data, cookies and advertising.",
          legal.privacy(SITE, BASE, contact))
     page("terms.html", f"Terms of use and refund policy | {SITE}", "Terms of use for ResearchScholarships, how our paid application services work, delivery times and our refund policy.",
@@ -673,7 +676,7 @@ def build_status(pos):
 
 
 def build_feeds(pos, live):
-    urls = ["", "phd.html", "postdoc.html", "china.html", "italy.html", "services.html", "about.html", "contact.html", "author.html", "advertise.html", "privacy.html", "terms.html", "guides/index.html", "faq.html"]
+    urls = ["", "phd.html", "postdoc.html", "china.html", "italy.html", "services.html", "about.html", "contact.html", "author.html", "advertise.html", "privacy.html", "cookies.html", "terms.html", "guides/index.html", "faq.html"]
     urls += [f'guides/{g["slug"]}.html' for g in load_guides()]
     urls += [f"positions/{p['id']}.html" for p in pos]
     sm = "".join(f"<url><loc>{BASE}/{u}</loc><lastmod>{TODAY.isoformat()}</lastmod></url>" for u in urls)

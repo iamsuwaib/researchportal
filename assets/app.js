@@ -114,8 +114,10 @@
       ck.hidden = true;
       if (v === "all") loadAds(); else if (document.getElementById("rs-ads-js")) location.reload();
     });
-    var cs = document.getElementById("cookie-settings");
-    if (cs) cs.addEventListener("click", function (ev) { ev.preventDefault(); ck.hidden = false; });
+    ["cookie-settings", "cookie-settings-2"].forEach(function (id) {
+      var cs = document.getElementById(id);
+      if (cs) cs.addEventListener("click", function (ev) { ev.preventDefault(); ck.hidden = false; });
+    });
   }
 
   // Services page: preselect a service / position

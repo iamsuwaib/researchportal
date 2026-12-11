@@ -22,6 +22,7 @@ def privacy(site, base, email):
 <p>We do not ask for, and you should not send us, sensitive information such as passport numbers or health data.</p>
 
 <h2>Cookies and advertising</h2>
+<p>A full list of the cookies we use, and how to change your choice, is in our <a href="cookies.html">cookie policy</a>.</p>
 <p>The site itself works without tracking cookies. Your filter choices and your cookie choice are stored in your own browser only.</p>
 <p>We use or may use Google AdSense to show advertisements. When ads are shown:</p>
 <ul>
@@ -204,3 +205,38 @@ def author(site, email):
 <p>Questions, corrections or partnership ideas: <a href="mailto:{email}">{email}</a> or the <a href="contact.html">contact form</a>.</p>
 </div>"""
     return body, ld
+
+
+def cookies(site, email):
+    return f"""<section class="subhero"><div class="wrap"><h1>Cookie policy</h1><p class="lead">Last updated 11 December 2026</p></div></section>
+<div class="wrap prose-page">
+<p>This page explains which cookies and similar technologies {site} uses, why, and how you can change your choice at any time. It should be read together with our <a href="privacy.html">privacy policy</a>.</p>
+
+<h2>What cookies are</h2>
+<p>Cookies are small text files that a website stores in your browser. Similar technologies, such as your browser's local storage, work in the same way. Some are needed for a site to work; others are used for advertising or measurement and need your consent.</p>
+
+<h2>Your choice</h2>
+<p>When you first visit, a banner lets you choose <strong>Reject all</strong>, <strong>Essential only</strong> or <strong>Accept all</strong>. Nothing except essential storage is used until you choose. You can change your choice at any time with the <a href="#" id="cookie-settings-2">Cookie settings</a> link at the bottom of every page.</p>
+
+<h2>What we use</h2>
+<div class="tbl"><table>
+<thead><tr><th>Name</th><th>Provider</th><th>Purpose</th><th>Type</th><th>Duration</th></tr></thead>
+<tbody>
+<tr><td>rs-consent</td><td>{site}</td><td>Remembers your cookie choice so the banner does not appear on every page.</td><td>Essential (local storage)</td><td>Until you clear your browser data or change your choice</td></tr>
+<tr><td>__cf_bm and similar</td><td>Cloudflare</td><td>Protects the site against bots and abuse. Set only when Cloudflare needs it.</td><td>Essential</td><td>Up to 30 minutes</td></tr>
+<tr><td>Google advertising cookies (for example __gads, __gpi, IDE)</td><td>Google</td><td>Show and measure advertisements, and personalise them if you allow it. Only used if you choose Accept all, and only once advertising is active on the site.</td><td>Advertising</td><td>Up to 13 months</td></tr>
+</tbody></table></div>
+<p>We do not use analytics cookies. If we add privacy-friendly visitor statistics, they will work without cookies and will be listed here.</p>
+
+<h2>Third-party websites</h2>
+<p>Each position links to the official page of the university or research institution. Those websites have their own cookie and privacy policies, which we do not control.</p>
+
+<h2>How to control cookies in your browser</h2>
+<p>Besides our cookie settings, you can block or delete cookies in your browser settings. Blocking essential storage means the banner will appear again on each visit. Learn more about Google's advertising cookies at <a href="https://policies.google.com/technologies/ads" rel="noopener" target="_blank">policies.google.com/technologies/ads</a>.</p>
+
+<h2>Changes to this policy</h2>
+<p>We will update this page when we add or remove a cookie, for example when advertising starts. The date at the top shows the latest version.</p>
+
+<h2>Contact</h2>
+<p>Questions about cookies or privacy: <a href="mailto:{email}">{email}</a>.</p>
+</div>"""
