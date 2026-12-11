@@ -2,9 +2,11 @@
  "feeds_read": 74,
  "feed_items": 416,
  "discovered": 0,
- "finished": "2026-12-11 19:13 UTC",
- "written": 0,
+ "finished": "2026-12-11 19:35 UTC",
+ "written": 1,
  "failed": 0,
- "by_provider": {},
+ "by_provider": {
+  "groq": 1
+ },
  "out_of_quota": []
 }

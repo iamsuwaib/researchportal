@@ -58503,5 +58503,76 @@
   },
   "enriched": true,
   "written_by": "groq:openai/gpt-oss-120b"
+ },
+ {
+  "title": "Fully funded PhD positions in Business Administration, Economics and Finance at Stockholm School of Economics",
+  "type": "PhD",
+  "institution": "Stockholm School of Economics",
+  "department": "Business Administration, Economics, Finance",
+  "city": "Stockholm",
+  "country": "Sweden",
+  "region": "Europe",
+  "field": "Social Sciences & Economics",
+  "funding": "Tax‑free scholarship of SEK 26,000 per month",
+  "duration": "Five years",
+  "deadline": "2027-01-15",
+  "posted": "2026-12-11",
+  "summary": "The Stockholm School of Economics offers 17 fully funded PhD places in Business Administration (8), Economics (5) and Finance (4). The five‑year, tuition‑free programmes start in August 2027 and include a monthly tax‑free stipend of SEK 26,000.",
+  "requirements": [
+   "Meet the specific eligibility criteria for the chosen programme",
+   "Provide all required academic documents through the SSE online portal",
+   "Demonstrate sufficient English proficiency"
+  ],
+  "official_url": "https://hhs.varbi.com/se/what:job/jobID:1001091/",
+  "source_url": "https://hhs.varbi.com/what:rssfeed/",
+  "verified_on": "2026-12-11",
+  "auto": true,
+  "expires": "2027-01-25",
+  "added_on": "2026-12-11",
+  "id": "17-fully-funded-phd-positions-in-business-administration-economics-and-890",
+  "link_ok": true,
+  "full": {
+   "about": "The Stockholm School of Economics (SSE) in Sweden runs three full‑time PhD programmes in Business Administration, Economics and Finance. Each programme lasts five years, is tuition‑free and is taught entirely in English. The aim is to train independent researchers who can generate new knowledge in their fields. Students combine advanced coursework with their own research projects while working closely with internationally recognised faculty.\n\nSSE guarantees financial support for all admitted students, provided they maintain satisfactory academic progress. The scholarship is tax‑free and amounts to SEK 26,000 per month, although the exact amount may be adjusted in later years. The PhD positions begin in August 2027.\n\nThe school emphasises participation in international academic networks, offering opportunities to attend conferences, collaborate with scholars worldwide and publish research findings. Candidates will join vibrant research groups within the Business Administration, Economics and Finance departments.\n\nThe PhD programmes are open to applicants from any country, subject to the programme‑specific eligibility rules outlined on the individual programme web pages.",
+   "duties": [
+    "Attend and pass required coursework and seminars",
+    "Conduct independent research leading to a doctoral dissertation",
+    "Publish research results in peer‑reviewed journals",
+    "Participate in departmental seminars, workshops and conferences"
+   ],
+   "team": "You will be supervised by senior faculty members who are active researchers in their respective fields. Each programme has a dedicated PhD coordinator who assists with academic planning and administrative matters. The research environment includes postdoctoral fellows, senior researchers and a network of international collaborators.",
+   "offer": [
+    "Salary: tax‑free scholarship of SEK 26,000 per month",
+    "Contract: five‑year fully funded PhD position",
+    "Start: August 2027",
+    "Benefits: tuition‑free education, access to university facilities, travel grants for conferences"
+   ],
+   "essential": [
+    "Eligibility according to the specific programme (see programme web page)",
+    "Completed bachelor’s or master’s degree with strong academic record",
+    "Proof of English proficiency (e.g., TOEFL, IELTS) if not a native speaker",
+    "All required documents uploaded to SSE’s online application system"
+   ],
+   "desirable": [
+    "Research experience or publications in the chosen discipline",
+    "Motivation letter outlining research interests aligned with SSE faculty",
+    "References from academic supervisors"
+   ],
+   "how_to_apply": [
+    "Visit the individual programme pages on the SSE website to check eligibility and required documents",
+    "Create an account on SSE’s online application platform",
+    "Upload academic transcripts, CV, research proposal, English test scores and any other requested files",
+    "Submit the application before 23:59 CET on 2027‑01‑15 (late submissions are not accepted)",
+    "Application is free of charge"
+   ],
+   "contact": "phd.admissions@hhs.se (PhD admissions office, Stockholm School of Economics)",
+   "notes": [
+    "Eligibility criteria are programme‑specific; consult the respective programme page for details",
+    "All documents must be in English or accompanied by a certified translation",
+    "The official SSE website and the linked announcement are the final source of information",
+    "Visa and residence permit requirements are not covered in the ad; applicants should check Swedish immigration rules separately"
+   ]
+  },
+  "enriched": true,
+  "written_by": "groq:openai/gpt-oss-120b"
  }
 ]
