@@ -170,7 +170,6 @@ def foot():
       <a href="{{R}}postdoc.html">Postdoc positions</a>
       <a href="{{R}}china.html">China postdocs</a>
       <a href="{{R}}italy.html">Italy PhD</a>
-      <a href="{{R}}archive.html">Closed positions</a>
       <a href="{{R}}services.html">Application help</a>
       <a href="{{R}}about.html">About</a>
       <a href="{{R}}guides/index.html">Guides</a>
@@ -380,10 +379,6 @@ def build_lists(pos):
         "Open PhD calls from Italian universities, taken from the Ministry of University and Research portal (bandi.mur.gov.it) and explained in English. Most Italian PhDs last three years and come with a monthly scholarship. Calls are often written in Italian, so we summarise what matters and link the official call. New to the Italian system? Read our <a href=\"guides/phd-in-italy-complete-guide.html\">complete guide to getting a funded PhD in Italy</a>.",
         {"type": "PhD"}, lambda p: p["type"] == "PhD" and p.get("country") == "Italy", "Open PhD positions and scholarships in Italy, explained in English with deadlines and official links.")
 
-    closed = sorted([p for p in pos if p["_status"] == "closed"], key=lambda p: p["_dl"] or dt.date.min, reverse=True)
-    rows = "\n".join(row(p) for p in closed) or '<p class="muted">No closed positions yet.</p>'
-    page("archive.html", f"Closed positions | {SITE}", "Positions whose deadlines have passed, kept for reference.",
-         f'<section class="subhero"><div class="wrap"><h1>Closed positions</h1><p class="lead">These deadlines have passed. They stay here because labs that hired once often hire again, so they are a good list of groups to contact.</p></div></section><div class="wrap"><div id="jobs" class="static-list">{rows}</div></div>')
     return live
 
 
@@ -664,7 +659,7 @@ def build_status(pos):
 
 
 def build_feeds(pos, live):
-    urls = ["", "phd.html", "postdoc.html", "china.html", "italy.html", "services.html", "about.html", "contact.html", "author.html", "advertise.html", "privacy.html", "terms.html", "archive.html", "guides/index.html", "faq.html"]
+    urls = ["", "phd.html", "postdoc.html", "china.html", "italy.html", "services.html", "about.html", "contact.html", "author.html", "advertise.html", "privacy.html", "terms.html", "guides/index.html", "faq.html"]
     urls += [f'guides/{g["slug"]}.html' for g in load_guides()]
     urls += [f"positions/{p['id']}.html" for p in pos]
     sm = "".join(f"<url><loc>{BASE}/{u}</loc><lastmod>{TODAY.isoformat()}</lastmod></url>" for u in urls)
@@ -707,7 +702,7 @@ def main():
         shutil.rmtree(OUT)
     OUT.mkdir()
     shutil.copytree(ROOT / "assets", OUT / "assets")
-    pos = load_positions()
+    pos = [p for p in load_positions() if p["_status"] != "closed"]  # closed positions are removed from the site
     live = build_lists(pos)
     build_details(pos, live)
     build_services(pos)
