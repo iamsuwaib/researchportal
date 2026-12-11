@@ -387,6 +387,34 @@ def build_lists(pos):
     return live
 
 
+CUR = {"£": "GBP", "€": "EUR", "$": "USD", "¥": "CNY", "RMB": "CNY", "CNY": "CNY", "EUR": "EUR", "GBP": "GBP", "USD": "USD",
+       "CHF": "CHF", "SEK": "SEK", "NOK": "NOK", "DKK": "DKK", "PLN": "PLN", "zł": "PLN", "CAD": "CAD", "AUD": "AUD"}
+
+
+def salary(text):
+    """baseSalary from a stated pay line, only when it has a currency, a number and a period."""
+    t = str(text or "")
+    cur = next((v for k, v in CUR.items() if k in t), None)
+    unit = ("YEAR" if re.search(r"annum|year|annual|yearly|p\.a\.", t, re.I) else
+            "MONTH" if re.search(r"month", t, re.I) else "HOUR" if re.search(r"hour", t, re.I) else None)
+    nums = []
+    for n, k in re.findall(r"(\d[\d,. ]*\d|\d)\s*(k|K)?\b", t):
+        try:
+            v = float(re.sub(r"[ ,]", "", n)) * (1000 if k else 1)
+        except ValueError:
+            continue
+        if (unit == "YEAR" and 5000 <= v <= 500000) or (unit == "MONTH" and 300 <= v <= 50000) or (unit == "HOUR" and 5 <= v <= 500):
+            nums.append(v)
+    if not (cur and unit and nums):
+        return None
+    val = {"@type": "QuantitativeValue", "unitText": unit}
+    if len(nums) >= 2 and nums[1] > nums[0]:
+        val.update(minValue=nums[0], maxValue=nums[1])
+    else:
+        val["value"] = nums[0]
+    return {"@type": "MonetaryAmount", "currency": cur, "value": val}
+
+
 def jsonld(p):
     data = {
         "@context": "https://schema.org/", "@type": "JobPosting",
@@ -395,11 +423,16 @@ def jsonld(p):
         "datePosted": p.get("posted") or p.get("verified_on") or TODAY.isoformat(),
         "employmentType": "FULL_TIME",
         "hiringOrganization": {"@type": "Organization", "name": p.get("institution", ""), "sameAs": "https://" + urlparse(p["_apply"] or "").netloc},
-        "jobLocation": {"@type": "Place", "address": {"@type": "PostalAddress", "addressLocality": p.get("city", ""), "addressCountry": p.get("country", "")}},
+        "jobLocation": {"@type": "Place", "address": {"@type": "PostalAddress", **{k: v for k, v in
+                        (("addressLocality", p.get("city", "")), ("addressCountry", p.get("country", ""))) if v}}},
         "directApply": False,
     }
-    if p["_dl"]:
-        data["validThrough"] = p["_dl"].isoformat() + "T23:59"
+    end = p["_dl"].isoformat() if p["_dl"] else (str(p.get("expires", ""))[:10] if re.match(r"\d{4}-\d{2}-\d{2}", str(p.get("expires", ""))) else "")
+    if end:
+        data["validThrough"] = end + "T23:59"
+    pay = salary(p.get("funding")) or salary((p.get("full") or {}).get("what_you_get") if isinstance(p.get("full"), dict) else "")
+    if pay:
+        data["baseSalary"] = pay
     return '<script type="application/ld+json">' + json.dumps(data, ensure_ascii=False).replace("</", "<\\/") + "</script>"
 
 
