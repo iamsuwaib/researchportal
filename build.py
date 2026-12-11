@@ -348,7 +348,7 @@ def build_lists(pos):
   <div class="wrap hero-in">
     <div class="hero-copy">
       <h1>Find your PhD or postdoc before the deadline finds you.</h1>
-      <p class="lead">We read university announcements from Europe, North America, Asia and China every day and rewrite them in plain English: what the project is, who can apply, how much it pays and when it closes. Then we send you straight to the official page to apply.</p>
+      <p class="lead">Fully funded PhD positions, postdoc jobs and research scholarships. We read university announcements from Europe, North America, Asia and China every day and rewrite them in plain English: what the project is, who can apply, how much it pays and when it closes. Then we send you straight to the official page to apply.</p>
       <form class="hero-search" action="index.html#board" onsubmit="return window.rpHeroSearch && rpHeroSearch(this)">
         <label class="sr" for="hq">Search positions</label>
         <input id="hq" name="q" type="search" placeholder="Try &quot;cancer&quot;, &quot;machine learning&quot; or &quot;Germany&quot;">
@@ -371,28 +371,35 @@ def build_lists(pos):
   </ol>
 </section>"""
     body = hero + f'<div class="wrap" id="board">{listing(live, {})}</div>' + ad_slot() + steps + f'<div class="wrap">{service_banner("")}</div>'
-    page("index.html", f"{SITE}: open PhD and postdoc positions worldwide",
-         f"{len(live)} open PhD and postdoc positions in Europe, North America, Asia and China, summarised in plain English with deadlines and official links.", body)
+    page("index.html", f"{SITE}: fully funded PhD and postdoc positions {TODAY.year + (1 if TODAY.month >= 9 else 0)}",
+         f"{len(live)} open, fully funded PhD positions, postdoc jobs and research scholarships in Europe, North America, Asia and China, explained in plain English with deadlines and official links.", body)
 
-    def sub(path, kind_title, intro, preset, filt, desc):
+    YR = TODAY.year + (1 if TODAY.month >= 9 else 0)  # application season targets next year's intake
+
+    def sub(path, kind_title, intro, preset, filt, desc, seo_title=None):
         items = [p for p in live if filt(p)]
         b = f"""<section class="subhero"><div class="wrap"><h1>{kind_title}</h1><p class="lead">{intro}</p></div></section>
 <div class="wrap" id="board">{listing(items, preset)}</div>{ad_slot()}<div class="wrap">{service_banner('')}</div>"""
-        page(path, f"{kind_title} | {SITE}", desc, b)
+        page(path, (seo_title.format(YR=YR) if seo_title else kind_title) + f" | {SITE}", desc, b)
 
-    sub("phd.html", "Open PhD positions",
+    sub("phd.html", "Fully funded PhD positions",
         "Funded doctoral positions and PhD scholarships, sorted by deadline. Most come with a salary or stipend and cover tuition.",
-        {"type": "PhD"}, lambda p: p["type"] == "PhD", "Funded PhD positions worldwide with deadlines, funding and official links.")
-    sub("postdoc.html", "Open postdoc positions",
+        {"type": "PhD"}, lambda p: p["type"] == "PhD",
+        "Fully funded PhD positions and PhD scholarships for international students in Europe, North America, Asia and China, with stipend, deadline and official link.",
+        "Fully funded PhD positions {YR} for international students")
+    sub("postdoc.html", "Postdoc positions and fellowships",
         "Postdoctoral research positions at universities and institutes, with salary, contract length and deadline at a glance.",
-        {"type": "Postdoc"}, lambda p: p["type"] == "Postdoc", "Open postdoctoral positions worldwide with salary, duration and deadlines.")
+        {"type": "Postdoc"}, lambda p: p["type"] == "Postdoc", "Postdoc jobs and research fellowships worldwide, with salary, contract length, deadline and the official application link, explained in plain English.",
+        "Postdoc positions and fellowships {YR}: postdoctoral jobs worldwide")
     sub("china.html", "Postdoc positions in China",
         "Chinese universities are hiring postdocs in every field, often with high salaries and housing support. We translate the announcements into English so you can understand them without reading Chinese. Most ask for a PhD obtained within the last few years and an age limit of about 35, so check each listing.",
-        {"region": "China"}, lambda p: p["region"] == "China", "English summaries of postdoc recruitment announcements from Chinese universities and institutes.")
+        {"region": "China"}, lambda p: p["region"] == "China", "Postdoctoral jobs at Chinese universities and institutes, translated into English with salary, benefits, age limit, deadline and how to apply as a foreign researcher.",
+        "Postdoc positions in China {YR} for international researchers")
 
-    sub("italy.html", "PhD positions in Italy",
+    sub("italy.html", "Fully funded PhD positions in Italy",
         "Open PhD calls from Italian universities, taken from the Ministry of University and Research portal (bandi.mur.gov.it) and explained in English. Most Italian PhDs last three years and come with a monthly scholarship. Calls are often written in Italian, so we summarise what matters and link the official call. New to the Italian system? Read our <a href=\"guides/phd-in-italy-complete-guide.html\">complete guide to getting a funded PhD in Italy</a>.",
-        {"type": "PhD"}, lambda p: p["type"] == "PhD" and p.get("country") == "Italy", "Open PhD positions and scholarships in Italy, explained in English with deadlines and official links.")
+        {"type": "PhD"}, lambda p: p["type"] == "PhD" and p.get("country") == "Italy", "Fully funded PhD positions in Italy with scholarship, for international students: open calls from Italian universities explained in English, with deadlines and official links.",
+        "Fully funded PhD positions in Italy {YR} (with scholarship)")
 
     return live
 
@@ -603,9 +610,9 @@ def build_guides():
     if not gs:
         return
     cards = "".join(f'<article class="guide-card"><h2><a href="{e(g["slug"])}.html">{e(g["title"])}</a></h2><p>{e(g["desc"])}</p></article>' for g in gs)
-    page("guides/index.html", f"Guides for PhD and postdoc applicants | {SITE}",
+    page("guides/index.html", f"PhD, postdoc and scholarship application guides | {SITE}",
          "Practical, step-by-step guides on scholarships, finding supervisors, emails and CVs, written from real application experience.",
-         f'<section class="subhero"><div class="wrap"><h1>Guides</h1><p class="lead">Step-by-step advice on scholarships, supervisors, emails and CVs, written from real application experience in China and Europe.</p></div></section><div class="wrap prose-page guides">{cards}</div>')
+         f'<section class="subhero"><div class="wrap"><h1>Application guides</h1><p class="lead">Step-by-step advice on PhD and postdoc applications, scholarships, supervisors, emails and CVs, written from real application experience in China and Europe.</p></div></section><div class="wrap prose-page guides">{cards}</div>')
     for g in gs:
         body = (ROOT / "guides" / f'{g["slug"]}.html').read_text(encoding="utf-8")
         others = "".join(f'<li><a href="{e(o["slug"])}.html">{e(o["title"])}</a></li>' for o in gs if o["slug"] != g["slug"] and o.get("topic") == g.get("topic"))
