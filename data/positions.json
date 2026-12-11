@@ -51807,31 +51807,81 @@
   "written_by": "groq:openai/gpt-oss-120b"
  },
  {
-  "title": "PI直招    中国科学院深圳先进技术研究院脑所王立平团队2027年“脑科学-人工智能方向”博士后招收公告    12.11发布         数学,物理学,人工智能,生物医学工程,电子科学与技术,控制科学与工程,计算机科学与技术    1 职位 | 招 若干 人 | 截止日期：详见正文     深圳     查看详情",
+  "title": "Postdoc Positions in Brain Science and Artificial Intelligence",
   "type": "Postdoc",
-  "institution": "PI直招    中国科学院深圳先进技术研究院脑所王立平团队",
-  "department": "",
-  "city": "",
+  "institution": "Shenzhen Institutes of Advanced Technology, Chinese Academy of Sciences",
+  "department": "Brain Cognition and Brain Disease Institute",
+  "city": "Shenzhen",
   "country": "China",
   "region": "China",
-  "field": "Multiple disciplines",
-  "funding": "See official announcement",
-  "duration": "Not stated",
+  "field": "Computer Science & AI",
+  "funding": "300,000 to 450,000 CNY per year before tax (including regional subsidies)",
+  "duration": "2 years",
   "deadline": "Rolling",
   "posted": "2026-12-11",
-  "summary": "A postdoctoral position in China. The full English write-up is being prepared.",
-  "requirements": [],
+  "summary": "The research group led by Liping Wang at the Shenzhen Institutes of Advanced Technology is seeking postdoctoral researchers to work on cutting-edge projects merging neuroscience and artificial intelligence. Selected candidates will focus on areas like intelligent electrophysiological data processing, large-scale AI models, and brain-computer interfaces.",
+  "requirements": [
+   "Hold or be about to complete a PhD degree, normally obtained within the last 3 years",
+   "Aged 35 or younger",
+   "Never completed postdoctoral work within Guangdong Province",
+   "Strong background in computer science, artificial intelligence, electronic engineering, biomedical engineering, or related disciplines",
+   "Good English writing, reading, and communication skills"
+  ],
   "official_url": "https://www.gaoxiaojob.com/announcement/detail/452440.html",
   "source_url": "https://boshihou.gaoxiaojob.com/gonggao",
   "verified_on": "2026-12-11",
   "auto": true,
-  "needs_summary": true,
   "china_portal": "gaoxiaojob.com",
   "added_on": "2026-12-11",
   "id": "pi-2027-12-11-1",
   "expires": "2027-01-25",
   "link_ok": true,
-  "write_tries": 2
+  "write_tries": 2,
+  "full": {
+   "about": "The laboratory centers its investigations on neural circuit mechanisms, brain-computer interactions, and non-invasive neuromodulation technologies. Researchers will utilize state-of-the-art core facilities, including major science infrastructure dedicated to brain analysis and simulation, to carry out end-to-end research from neural signal decoding to intelligent system applications. Team members benefit from a highly collaborative, international multidisciplinary environment with strong publication records in top-tier journals.",
+   "duties": [
+    "Develop intelligent algorithms for analyzing electrophysiological signals such as EEG, MEG, LFP, and spike trains",
+    "Apply large language models and vision-language models to healthcare, brain-computer interfaces, and neuroscience data",
+    "Design hardware or embedded systems for brain-computer interfaces, including low-noise front-end circuits and real-time processing units",
+    "Perform multidisciplinary work combining software and hardware optimization for closed-loop neuromodulation and edge intelligence"
+   ],
+   "team": "The team is led by researcher Liping Wang, a prominent figure in brain science who serves as director of multiple key laboratories and research institutes, and has published extensively in leading international academic journals.",
+   "offer": [
+    "Pre-tax annual comprehensive income averaging between 300,000 and 450,000 CNY",
+    "Standard social insurance packages and housing provident fund contributions",
+    "Performance-based annual bonuses matching regular staff members",
+    "Assistance with on-campus transition housing, postdoctoral apartments, or municipal talent housing"
+   ],
+   "essential": [
+    "PhD degree obtained within the last 3 years",
+    "Maximum age of 35 years old",
+    "No prior postdoctoral employment history inside Guangdong province",
+    "Passion for research, strong dedication, and good communication skills",
+    "Proficiency in English academic reading and writing",
+    "Track record of first-author publications in high-level journals or significant technical achievements"
+   ],
+   "desirable": [
+    "Experience in neural signal processing, AI algorithm deployment, or hardware system development",
+    "Background in topological data analysis or differential geometry",
+    "Possession of strong independent engineering implementation abilities"
+   ],
+   "how_to_apply": [
+    "Merge all application materials into a single PDF file",
+    "Prepare a detailed English and Chinese CV with a complete academic output list",
+    "Include a scanned copy of your PhD certificate or an official graduation proof document",
+    "Provide representative publications or technical achievement papers from the past 5 years",
+    "Send the compiled PDF via email to the contact person, using the subject line format: Postdoc Application + Name + Graduated University + Research Direction + Gaoxiaojob"
+   ],
+   "contact": "Contact person: Teacher Song, Email: h.song@siat.ac.cn",
+   "notes": [
+    "Applicants must not have held a postdoctoral position previously within Guangdong Province",
+    "Candidates can apply for various national and regional talent funds, such as the Postdoctoral Innovation Talent Support Program and international exchange programs",
+    "The official recruitment notice governs all legal and policy details; consult the official posting for absolute accuracy",
+    "Visa and work permit regulations follow official Chinese immigration and local municipal policies"
+   ]
+  },
+  "enriched": true,
+  "written_by": "gemini:gemini-flash-lite-latest"
  },
  {
   "title": "Postdoctoral Researcher in Phage Synthetic Biology",
@@ -55178,7 +55228,7 @@
   "added_on": "2026-12-11",
   "id": "2027-843",
   "expires": "2027-01-25",
-  "link_ok": true,
+  "link_ok": false,
   "full": {
    "about": "The employer is a major medical and research institution featuring thousands of beds, thousands of staff members, and numerous senior experts and national-level talents. It boasts high-tier clinical research capabilities and top-tier comprehensive hospital performance rankings. The institution operates multiple regional campuses and large research facilities, supporting comprehensive investigations ranging from cellular and molecular levels to live animal tracking.",
    "duties": [
@@ -55653,31 +55703,72 @@
   "written_by": "gemini:gemini-flash-lite-latest"
  },
  {
-  "title": "深圳市眼科医院樊宁教授课题组诚招博士后",
+  "title": "Postdoctoral Researcher in Ophthalmology and Vision Science",
   "type": "Postdoc",
-  "institution": "深圳市眼科医院樊宁教授",
-  "department": "",
-  "city": "",
+  "institution": "Shenzhen Eye Hospital",
+  "department": "Ophthalmology",
+  "city": "Shenzhen",
   "country": "China",
   "region": "China",
-  "field": "Multiple disciplines",
-  "funding": "See official announcement",
+  "field": "Life Sciences & Medicine",
+  "funding": "Competitive salary tiers ranging from approximately 420,000 to 800,000 CNY including allowances and performance pay",
   "duration": "Not stated",
   "deadline": "Rolling",
   "posted": "2026-12-11",
-  "summary": "A postdoctoral position in China. The full English write-up is being prepared.",
-  "requirements": [],
+  "summary": "A postdoctoral research position is available in Professor Ning Fan's research group at Shenzhen Eye Hospital. The successful candidate will focus on advanced ophthalmology, vision technology, AI medical applications, and clinical translational research.",
+  "requirements": [
+   "Hold a doctoral degree in a relevant medical or scientific discipline",
+   "Strong background in ophthalmology, vision science, or clinical research",
+   "Demonstrated research capability with relevant academic publications",
+   "Ability to work independently on cutting-edge scientific projects"
+  ],
   "official_url": "http://www.boshihoujob.com/yljgbshzp/136739.html",
   "source_url": "http://www.boshihoujob.com/",
   "verified_on": "2026-12-11",
   "auto": true,
-  "needs_summary": true,
   "china_portal": "boshihoujob.com",
   "added_on": "2026-12-11",
   "id": "-850",
   "expires": "2027-01-25",
   "link_ok": true,
-  "write_tries": 1
+  "write_tries": 1,
+  "full": {
+   "about": "Shenzhen Eye Hospital serves as a prominent clinical, teaching, and research institution specializing in eye care, affiliated with high-level clinical key specialties. Professor Ning Fan leads a team focused on major ophthalmic diseases, innovative surgical instruments, artificial intelligence platforms, multi-modal imaging, and translational clinical studies. The group has secured numerous prestigious research grants and published extensively in leading academic journals.",
+   "duties": [
+    "Conduct translational research on ophthalmic diseases, surgical innovations, and medical devices",
+    "Develop artificial intelligence models and multi-modal imaging platforms for clinical applications",
+    "Investigate clinical outcomes, evidence-based medicine, and pharmaceutical safety and efficacy"
+   ],
+   "team": "The research group is led by Professor Ning Fan, a distinguished clinical expert and academic leader in ophthalmology. The team includes numerous high-level professionals and has successfully mentored a substantial cohort of postdoctoral researchers and graduate students.",
+   "offer": [
+    "Comprehensive annual compensation ranging from approximately 420,000 to 800,000 CNY across different tiers",
+    "Assistance with household registration and housing arrangements",
+    "Subsidized accommodation support provided by the hospital",
+    "Eligible for municipal and regional research funding and living subsidies"
+   ],
+   "essential": [
+    "Doctoral degree in medicine, science, or related fields",
+    "Passion for scientific inquiry and clinical translational research",
+    "Good publication record in peer-reviewed journals"
+   ],
+   "desirable": [
+    "Experience in artificial intelligence and big data analytics in healthcare",
+    "Background in optical engineering, medical device design, or molecular detection technologies"
+   ],
+   "how_to_apply": [
+    "Prepare your complete application materials including your curriculum vitae",
+    "Send your application via email to szykkjk@126.com",
+    "Use the specific email subject format: Application for Postdoctoral Position + Name + Discipline"
+   ],
+   "contact": "For questions regarding the position, contact Professor Fan at 0755-23959560 or Human Resources personnel at 0755-23959523.",
+   "notes": [
+    "Ensure all application materials are submitted accurately according to the specified format",
+    "Refer to the official recruitment announcement for any updates regarding eligibility criteria",
+    "Contact the administrative office directly for detailed inquiries concerning visa and residency arrangements"
+   ]
+  },
+  "enriched": true,
+  "written_by": "gemini:gemini-flash-lite-latest"
  },
  {
   "title": "Postdoctoral Researcher in Ophthalmology and Vision Science",
@@ -57418,30 +57509,75 @@
   "written_by": "gemini:gemini-flash-lite-latest"
  },
  {
-  "title": "清华大学物理系物理学流动站（合作导师段文晖）2026年博士后招聘（二）",
+  "title": "Postdoctoral Position in Physics at Tsinghua University",
   "type": "Postdoc",
-  "institution": "清华大学物理系物理学流动站（合作导师段文晖）",
-  "department": "",
-  "city": "",
+  "institution": "Tsinghua University",
+  "department": "Department of Physics",
+  "city": "Beijing",
   "country": "China",
   "region": "China",
-  "field": "Multiple disciplines",
-  "funding": "See official announcement",
+  "field": "Physics & Mathematics",
+  "funding": "Not stated",
   "duration": "Not stated",
-  "deadline": "Rolling",
+  "deadline": "2027-01-04",
   "posted": "2026-12-11",
-  "summary": "A postdoctoral position in China. The full English write-up is being prepared.",
-  "requirements": [],
-  "official_url": "http://www.boshihoujob.com/gxbsh/beijing/136762.html",
-  "source_url": "http://www.boshihoujob.com/",
+  "summary": "The Department of Physics at Tsinghua University invites applications for a postdoctoral researcher working under the supervision of Professor Wenhui Duan. The successful candidate will engage in advanced research within the physics mobile station focusing on condensed matter physics and related topics. Applicants must hold a doctoral degree and meet specific age and graduation criteria set by the institution.",
+  "requirements": [
+   "Hold a doctoral degree with good moral character and physical health",
+   "Be under 35 years of age",
+   "Have earned the PhD degree generally within the last 3 years"
+  ],
+  "official_url": "https://jobs.tsinghua.edu.cn/project/qhdx/pages/recruit_new/#/post/detail/CD2A277AC9A94E6CB166767C13DE7878",
+  "source_url": "http://www.boshihoujob.com/gxbsh/beijing/136762.html",
   "verified_on": "2026-12-11",
   "auto": true,
-  "needs_summary": true,
   "expires": "2027-01-25",
   "added_on": "2026-12-11",
   "id": "2026-876",
   "link_ok": true,
-  "write_tries": 1
+  "write_tries": 1,
+  "full": {
+   "about": "Tsinghua University is offering a new postdoctoral opportunity within its physics research station. Supervised by Professor Wenhui Duan, this position is designed for ambitious early-career researchers aiming to contribute to cutting-edge scientific investigations in physical sciences. The department provides a vibrant academic environment equipped with resources to support high-level theoretical and computational research.\n\nThe research program covers several exciting directions including dynamic electronic structures, topological properties in low-dimensional systems, novel quantum phenomena in emerging materials, and the application of artificial intelligence for science. Postdoctoral researchers will work closely with leading faculty members and collaborate with peers in a world-class academic setting.",
+   "duties": [
+    "Conduct advanced research on dynamic electronic structures",
+    "Investigate topological properties of low-dimensional systems",
+    "Explore novel quantum phenomena in new material systems",
+    "Apply AI for science methodologies to physical research"
+   ],
+   "team": "The research group is led by Professor Wenhui Duan in the Department of Physics at Tsinghua University. The team focuses on exploring fundamental physics questions and pushing the boundaries of materials science through theoretical and computational approaches.",
+   "offer": [
+    "Competitive research environment",
+    "Standard university postdoctoral benefits",
+    "Guidance from experienced faculty mentorship",
+    "Opportunities for academic growth and networking"
+   ],
+   "essential": [
+    "A completed PhD degree",
+    "Good personal conduct and health",
+    "Age under 35 years",
+    "Graduation from a doctoral program typically within the past three years"
+   ],
+   "desirable": [
+    "Strong publication record",
+    "Background in condensed matter theory or computation",
+    "Experience with AI applications in scientific research"
+   ],
+   "how_to_apply": [
+    "Submit application materials to the department",
+    "Obtain a recommendation from the guiding supervisor and department",
+    "Undergo department review and university review",
+    "Complete health check and receive official admission notification",
+    "Finish formalities to check into the university"
+   ],
+   "contact": "Applicants can reach out to Mr. Yang via email at hr.phys@tsinghua.edu.cn, ensuring the subject line follows the format: Application for Position + Name + Postdoctoral Application. The application window closes on January 4, 2027, with the posting date starting from December 8, 2026.",
+   "notes": [
+    "Check the official Tsinghua University job portal for the final and most accurate details regarding the application process.",
+    "Ensure all email subject lines precisely match the requested format to avoid processing delays.",
+    "Visa and international eligibility rules are determined by the university administration as stated in official guidelines."
+   ]
+  },
+  "enriched": true,
+  "written_by": "gemini:gemini-flash-lite-latest"
  },
  {
   "title": "Postdoctoral Researcher in Parasite Genomics and Host-Parasite Interactions",
@@ -57537,7 +57673,7 @@
   "added_on": "2026-12-11",
   "id": "-878",
   "link_ok": true,
-  "write_tries": 1
+  "write_tries": 2
  },
  {
   "title": "Postdoctoral Research Positions in Economics and Management",
@@ -57607,30 +57743,78 @@
   "written_by": "gemini:gemini-flash-lite-latest"
  },
  {
-  "title": "清华大学药学院生物学流动站（合作导师DINGSHENG）2026年博士后招聘",
+  "title": "Postdoctoral Position in Biology: Cellular Systems and Placental Research at Tsinghua University",
   "type": "Postdoc",
-  "institution": "清华大学药学院生物学流动站（合作导师DINGSHENG）",
-  "department": "",
-  "city": "",
+  "institution": "Tsinghua University",
+  "department": "School of Pharmacy, Biology Postdoctoral Mobile Station",
+  "city": "Beijing",
   "country": "China",
   "region": "China",
-  "field": "Multiple disciplines",
-  "funding": "See official announcement",
+  "field": "Life Sciences & Medicine",
+  "funding": "Not stated",
   "duration": "Not stated",
-  "deadline": "Rolling",
+  "deadline": "2027-01-06",
   "posted": "2026-12-11",
-  "summary": "A postdoctoral position in China. The full English write-up is being prepared.",
-  "requirements": [],
-  "official_url": "http://www.boshihoujob.com/gxbsh/beijing/136758.html",
-  "source_url": "http://www.boshihoujob.com/",
+  "summary": "A postdoctoral researcher position is open at Tsinghua University's School of Pharmacy within the biology mobile station under the supervision of DING SHENG. The project centers on cellular systems engineering, microfluidic platforms, and placental biology research. Eligible candidates with a relevant doctoral degree and strong English communication skills are encouraged to apply by January 6, 2027.",
+  "requirements": [
+   "Hold a PhD degree with good moral character and sound health, generally obtained within the last three years.",
+   "Age 35 or younger.",
+   "Background in pharmacy, biology, medicine, or related fields, with direct experience in cell culture or placental research.",
+   "Strong dedication to research, teamwork skills, and professional English writing and communication abilities."
+  ],
+  "official_url": "https://jobs.tsinghua.edu.cn/project/qhdx/pages/recruit_new/#/post/detail/F15F4592E3614FBDB4B9DF0A0C0A9B3C",
+  "source_url": "http://www.boshihoujob.com/gxbsh/beijing/136758.html",
   "verified_on": "2026-12-11",
   "auto": true,
-  "needs_summary": true,
   "expires": "2027-01-25",
   "added_on": "2026-12-11",
   "id": "dingsheng-2026-dingsheng",
   "link_ok": true,
-  "write_tries": 1
+  "write_tries": 1,
+  "full": {
+   "about": "The School of Pharmacy at Tsinghua University is offering a postdoctoral research opportunity within its biology mobile station, led by supervisor DING SHENG. The research initiative focuses heavily on advanced cellular systems and placental biology. \n\nSelected researchers will drive investigative plans involving complex cellular networks, embryonic development models, and targeted chemical screening platforms. The work aims to shed light on biological mechanisms and create practical biomedical applications.",
+   "duties": [
+    "Develop precise microfluidic systems to control cellular microenvironments and maintain stable growth states for specific cell lineages.",
+    "Build long-term functional models that mimic natural human placentas to study development and barrier functions.",
+    "Apply high-throughput chemical screening tools to discover key signaling pathways related to placental development and evaluate therapeutic potential."
+   ],
+   "team": "The project operates within a collaborative research environment at Tsinghua University's School of Pharmacy, encouraging interdisciplinary innovation and strong teamwork among members.",
+   "offer": [
+    "Competitive academic environment",
+    "Institutional support for professional career growth",
+    "Access to high-end laboratory infrastructure",
+    "Opportunities to publish impactful findings"
+   ],
+   "essential": [
+    "A completed PhD in a relevant scientific discipline",
+    "Under 35 years of age",
+    "Practical laboratory experience in cell biology, microfluidics, or tissue models",
+    "Proficiency in English writing and verbal communication"
+   ],
+   "desirable": [
+    "Familiarity with confocal microscopy, live-cell imaging, and three-dimensional image processing",
+    "Prior publication record in top-tier journals",
+    "Demonstrated independence and proactive problem-solving skills"
+   ],
+   "how_to_apply": [
+    "Submit your application materials online through the designated portal.",
+    "Application materials undergo supervisor and department review.",
+    "Institutional evaluation and procedures are conducted.",
+    "Final admission notices and onboarding formalities are processed by the university.",
+    "The final deadline for applications is January 6, 2027."
+   ],
+   "contact": [
+    "For inquiries, reach out via email to wangd1030@163.com with the subject line formatted as 'Position + Name + Postdoctoral Application'."
+   ],
+   "notes": [
+    "Candidates must meet age and degree requirements as stated by the institution.",
+    "Proficiency in English is required for research communication and writing.",
+    "The official university announcement page serves as the definitive source for any updates.",
+    "Visa and international onboarding regulations follow standard Tsinghua University guidelines."
+   ]
+  },
+  "enriched": true,
+  "written_by": "gemini:gemini-flash-lite-latest"
  },
  {
   "title": "Postdoctoral Position in Control Science and Engineering at Tsinghua University",

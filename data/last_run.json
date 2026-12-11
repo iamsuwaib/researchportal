@@ -1,19 +1,16 @@
 {
  "feeds_read": 74,
- "feed_items": 388,
+ "feed_items": 413,
  "discovered": 0,
- "finished": "2026-12-11 12:20 UTC",
- "written": 58,
- "failed": 11,
+ "finished": "2026-12-11 13:43 UTC",
+ "written": 4,
+ "failed": 1,
  "by_provider": {
-  "cloudflare": 7,
-  "groq": 14,
-  "gemini": 48
+  "gemini": 4
  },
  "out_of_quota": [
   "cerebras",
   "cloudflare",
-  "groq",
   "mistral"
  ]
 }
