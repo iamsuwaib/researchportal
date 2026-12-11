@@ -57650,30 +57650,75 @@
   "written_by": "gemini:gemini-flash-lite-latest"
  },
  {
-  "title": "复旦大学认知障碍多学科交叉融合课题组长期招聘科研助理、博士后",
+  "title": "Multidisciplinary Cognitive Disorders Research Group Postdoctoral Positions",
   "type": "Postdoc",
-  "institution": "复旦大学认知障碍多学科交叉融合",
-  "department": "",
-  "city": "",
+  "institution": "Fudan University",
+  "department": "Cognitive Disorders Multidisciplinary Integration Research Group",
+  "city": "Shanghai",
   "country": "China",
   "region": "China",
-  "field": "Multiple disciplines",
-  "funding": "See official announcement",
-  "duration": "Not stated",
+  "field": "Life Sciences & Medicine",
+  "funding": "250,000 - 500,000+ CNY per year",
+  "duration": "2 years (with potential renewal up to 4 years)",
   "deadline": "Rolling",
   "posted": "2026-12-11",
-  "summary": "A postdoctoral position in China. The full English write-up is being prepared.",
-  "requirements": [],
+  "summary": "Fudan University seeks multiple postdoctoral researchers to join a multidisciplinary team focusing on cognitive disorders, brain science, and artificial intelligence applications. Successful candidates will engage in cutting-edge clinical cohorts, bioinformatics, multi-omics, and neuroimaging intelligence analyses.",
+  "requirements": [
+   "Hold a PhD from a top 100 global university or a renowned research institution, with strong first-authored publications",
+   "Be in good health, of good character, and under 35 years of age (exceptions up to 38 for exceptional candidates)",
+   "Demonstrate research experience in neuroscience, artificial intelligence, bioinformatics, epidemiology, or related fields",
+   "Possess strong coding skills in languages such as Python, MATLAB, or R, alongside good English reading and writing abilities"
+  ],
   "official_url": "http://www.boshihoujob.com/gxbsh/shanghai/136760.html",
   "source_url": "http://www.boshihoujob.com/",
   "verified_on": "2026-12-11",
   "auto": true,
-  "needs_summary": true,
   "expires": "2027-01-25",
   "added_on": "2026-12-11",
   "id": "-878",
   "link_ok": true,
-  "write_tries": 2
+  "write_tries": 2,
+  "full": {
+   "about": "The research group brings together top experts across clinical medicine, epidemiology, computer science, and basic science to tackle major brain diseases like Alzheimer's disease. Supported by premier national platforms such as the National Medical Center for Neurological Diseases and the National Key Laboratory of Brain Function and Brain Diseases, the team manages extensive biomedical databases and large-scale community cohorts.\n\nPostdocs will have access to world-class research facilities and strong international collaborations, including opportunities for visiting exchanges at top institutions like the University of Cambridge and the University of Oxford. The environment is structured to foster major breakthroughs in neurodegenerative disease diagnostics, digital phenotyping, and translational medicine.",
+   "duties": [
+    "Build and manage longitudinal cohorts and multi-dimensional biomarker datasets for clinical trials and precision medicine",
+    "Develop machine learning and large model algorithms for early screening, intelligent diagnosis, and personalized interventions",
+    "Investigate disease mechanisms and identify therapeutic targets using multi-omics data and artificial intelligence",
+    "Build neuroimaging foundation models and quantitative assessment systems using multi-modal MRI and PET scans",
+    "Perform preclinical validations utilizing cell and animal models to accelerate translational drug discovery"
+   ],
+   "team": "The mentoring team features distinguished leaders and principal investigators specializing in neurology, nutritional epidemiology, neuroimaging intelligence, and neural coding. They hold numerous grants from national key research programs and maintain exceptional publication records in premier academic journals.",
+   "offer": [
+    "Pre-tax annual salary ranging from 250,000 to over 500,000 CNY",
+    "Internal lab research fund support ranging from 100,000 to 200,000 CNY for promising projects",
+    "Assistance with postdoctoral apartment housing and children's schooling arrangements",
+    "Priority consideration for permanent faculty tracks at Fudan University upon successful completion"
+   ],
+   "essential": [
+    "Doctoral degree in clinical medicine, statistical epidemiology, public health, neurosciences, artificial intelligence, bioinformatics, or a related discipline",
+    "Proficiency in programming languages like Python, MATLAB, or R",
+    "Demonstrated ability to carry out independent research with high-level written and spoken English proficiency"
+   ],
+   "desirable": [
+    "Prior research experience analyzing multi-omics or neuroimaging datasets",
+    "Track record of publishing first-authored papers in top-tier international journals"
+   ],
+   "how_to_apply": [
+    "Prepare a comprehensive curriculum vitae, full copies of representative papers, a summary of past research work, and contact details for at least two referees.",
+    "Send the application materials via email to jintai_yu@fudan.edu.cn.",
+    "Carbon copy (CC) the email to xiang_gao@fudan.edu.cn, wcheng.fdu@gmail.com, pyuan@fudan.edu.cn, jiayou@fudan.edu.cn, and yaruzhang@fudan.edu.cn.",
+    "Include the subject line: '应聘博士后+姓名+博士后招聘网'."
+   ],
+   "contact": "Inquiries should be directed via email to Professor Jintai Yu and the co-mentors at jintai_yu@fudan.edu.cn.",
+   "notes": [
+    "Applicants must ensure compliance with all standard Chinese postdoctoral admission guidelines and age restrictions.",
+    "Language proficiency requirements specify strong English literacy and communication skills for academic output.",
+    "The official announcement portal serves as the authoritative reference for complete recruitment policies.",
+    "Visa regulations and work permit arrangements should be verified directly through university administrative channels."
+   ]
+  },
+  "enriched": true,
+  "written_by": "gemini:gemini-flash-lite-latest"
  },
  {
   "title": "Postdoctoral Research Positions in Economics and Management",
@@ -58313,5 +58358,150 @@
   },
   "enriched": true,
   "written_by": "gemini:gemini-flash-lite-latest"
+ },
+ {
+  "title": "Postdoctoral Research Fellow – Sterol Metabolism in Wild Bees",
+  "type": "Postdoc",
+  "institution": "University of Southampton",
+  "department": "School of Biological Sciences",
+  "city": "Southampton",
+  "country": "United Kingdom",
+  "region": "Europe",
+  "field": "Life Sciences & Medicine",
+  "funding": "£37,369 pro rata per annum",
+  "duration": "20 months (part‑time)",
+  "deadline": "2026-12-18",
+  "posted": "2026-12-11",
+  "summary": "The University of Southampton seeks a post‑doctoral researcher to study how dietary sterols affect the growth of wild bees. The role is funded by BBSRC, lasts 20 months on a part‑time basis, and involves laboratory work and collaboration with the Royal Botanic Gardens, Kew.",
+  "requirements": [
+   "PhD in biology, analytical chemistry or a related discipline",
+   "Experience with omics data and bee nutrition/behaviour experiments",
+   "Proven record of contributions to peer‑reviewed papers",
+   "Strong written and spoken English skills"
+  ],
+  "official_url": "https://jobs.soton.ac.uk/Vacancy.aspx?ref=3568826BJ",
+  "source_url": "https://jobs.soton.ac.uk/RSS/rss.aspx?cat=282",
+  "verified_on": "2026-12-11",
+  "auto": true,
+  "added_on": "2026-12-11",
+  "id": "research-fellow-in-sterol-metabolism-3568826bj-university-of-southampt",
+  "link_ok": true,
+  "full": {
+   "about": "The School of Biological Sciences hosts a dynamic, cross‑disciplinary community that tackles global issues at the plant‑biology and food‑security interface. This position is part of a BBSRC‑supported project titled “The Significance of Dietary Pollen Sterols for Wild Bee Development”, led by Dr Daniel Stabler together with Professor Phil Stevenson at Kew. The fellow will investigate sterol composition across bee developmental stages using LC/MS, design and test specialised diets, and carry out behavioural assays and tissue dissections. Results will be analysed, interpreted and written up for high‑impact publications.\n\nThe role is based at the Highfield campus of the University of Southampton, with some time expected to be spent at the Royal Botanic Gardens, Kew, to support collaborative aspects of the project. The university promotes an inclusive workplace, flexible hours, generous holiday entitlement and additional closure days.\n",
+   "duties": [
+    "Lead experiments on how dietary sterols influence wild‑bee development",
+    "Characterise sterol profiles in different life stages using LC/MS",
+    "Develop and evaluate controlled diets for laboratory bee colonies",
+    "Perform behavioural tests, tissue dissections and sample preparation",
+    "Analyse data, interpret findings and contribute to scientific papers"
+   ],
+   "team": "You will join a multidisciplinary team of plant biologists, chemists and ecologists, working closely with Dr Stabler at Southampton and Professor Stevenson at Kew. The environment encourages independent work as well as joint problem‑solving across institutions.",
+   "offer": [
+    "Salary: £37,369 pro rata per annum (part‑time)",
+    "Fixed‑term contract for 20 months (17.5 hours/week)",
+    "Start date: Not stated – to be agreed with the hiring manager",
+    "Benefits: inclusive culture, flexible working, generous holiday allowance and university closure days"
+   ],
+   "essential": [
+    "PhD in a relevant biological or analytical chemistry field",
+    "Hands‑on experience with omics‑type datasets",
+    "Track record of running nutritional and behavioural experiments with bees",
+    "Ability to work both independently and within an interdisciplinary group",
+    "Fluent English communication, written and oral"
+   ],
+   "desirable": [
+    "Experience with LC/MS or similar analytical techniques",
+    "Previous collaboration with botanical or ecological research centres",
+    "Knowledge of bee physiology and development"
+   ],
+   "how_to_apply": [
+    "Prepare a CV, a cover letter outlining research experience, and contact details of three referees",
+    "Submit the documents through the university’s online application portal (link above) before 18 December 2026",
+    "Ensure the cover letter mentions the reference code 3568826BJ"
+   ],
+   "contact": "Dr Daniel Stabler – d.stabler@soton.ac.uk",
+   "notes": [
+    "The position is open to international candidates; visa eligibility follows UK immigration rules as described on the official page",
+    "English proficiency is required for both written and spoken communication",
+    "All details, including start date and visa support, are confirmed on the university’s official job listing"
+   ]
+  },
+  "enriched": true,
+  "written_by": "groq:openai/gpt-oss-120b"
+ },
+ {
+  "title": "PhD in Automated Bayesian Model Discovery (MetaBayes) at Donders Centre for Cognition, Radboud University",
+  "type": "PhD",
+  "institution": "Radboud University",
+  "department": "Uncertainty in Complex Systems lab, Donders Centre for Cognition",
+  "city": "Nijmegen",
+  "country": "Netherlands",
+  "region": "Europe",
+  "field": "Computer Science & AI",
+  "funding": "€3,204 gross per month (38‑hour week) first year, rising to €4,051 in fourth year; 8 % holiday allowance, 8.3 % year‑end bonus, extra vacation days",
+  "duration": "1.5 years initial contract, possible extension to a total of 4 years after performance review",
+  "deadline": "Rolling",
+  "posted": "2026-12-11",
+  "summary": "The project develops scalable inference methods for MetaBayes, a technique that searches over Bayesian models to find the most suitable one for a given scientific problem. The PhD candidate will work on mathematical foundations, Monte‑Carlo algorithms and efficient implementation using the JAX library within a collaborative research group.",
+  "requirements": [
+   "MSc in computer science, data science, AI, applied mathematics or a related field",
+   "Strong background in probability, linear algebra and calculus",
+   "Experience with advanced Monte‑Carlo methods such as Sequential Monte‑Carlo or Reversible Jump",
+   "Proficiency in Python and the JAX framework",
+   "Ability to work independently and communicate clearly"
+  ],
+  "official_url": "https://ru.varbi.com/en/what:job/jobID:996101/",
+  "source_url": "https://ru.varbi.com/what:rssfeed/",
+  "verified_on": "2026-12-11",
+  "auto": true,
+  "expires": "2027-01-25",
+  "added_on": "2026-12-11",
+  "id": "phd-position-metabayes-automated-bayesian-model-discovery-at-the-donde",
+  "link_ok": true,
+  "full": {
+   "about": "The Donders Institute for Brain, Cognition and Behaviour at Radboud University is a leading interdisciplinary research centre with more than 700 scientists. Within the Uncertainty in Complex Systems lab, the MetaBayes project aims to treat the statistical model itself as an unknown and use Bayesian principles to discover the best model for a task. This approach promises more robust analyses across many empirical sciences.\n\nThe PhD work focuses on creating efficient algorithms that can explore the huge space of possible Bayesian models. The candidate will study systematic search strategies, desirable inductive biases, and computational tricks to make the search tractable. The research will combine rigorous statistical theory with high‑performance software development.\n\nSuccessful candidates will join a vibrant international team, benefit from state‑of‑the‑art facilities, and be part of a supportive environment where English is the working language. The institute values collaboration across disciplines such as psychology, neuroscience, and computer science.",
+   "duties": [
+    "Design and implement scalable inference algorithms for searching over Bayesian model spaces",
+    "Analyse theoretical properties of proposed methods and assess their statistical performance",
+    "Develop efficient code using JAX and integrate it into existing machine‑learning pipelines",
+    "Collaborate with lab members to apply the methods to real scientific data sets",
+    "Document research progress and prepare publications and presentations"
+   ],
+   "team": "The project is supervised by Dr Max Hinne, who leads the Uncertainty in Complex Systems lab. The lab brings together experts in statistics, machine learning and cognitive neuroscience, offering a multidisciplinary perspective. Researchers from the broader Donders Centre for Cognition provide additional expertise in perception, decision‑making and natural computing.",
+   "offer": [
+    "Starting gross salary €3,204 per month (38‑hour week), increasing to €4,051 in the fourth year (salary scale P)",
+    "Full‑time (1.0 FTE) temporary contract, initially 1.5 years with a possible extension to a total of 4 years after a performance review",
+    "8 % holiday allowance, 8.3 % year‑end bonus, and the option of 30 or 41 vacation days per year",
+    "Access to modern research facilities, training opportunities and a collaborative international environment"
+   ],
+   "essential": [
+    "MSc degree in a relevant quantitative discipline",
+    "Solid knowledge of probability theory and numerical methods",
+    "Hands‑on experience with Monte‑Carlo techniques",
+    "Proficiency in Python and JAX",
+    "Good written and spoken English"
+   ],
+   "desirable": [
+    "Background in Bayesian statistics or probabilistic programming",
+    "Experience with scientific computing on GPUs",
+    "Familiarity with neuroscience or other empirical domains"
+   ],
+   "how_to_apply": [
+    "Submit the application through the online button on the official job page",
+    "Address the cover letter to the contact person (initials VH)",
+    "Upload the following documents: CV, cover letter, academic transcript, and a short essay describing the main challenges of MetaBayes and possible solutions",
+    "First interview round scheduled for 15 January, second round for 29 January",
+    "Planned start date: 1 March 2027"
+   ],
+   "contact": "For questions, email the contact person (initials VH) using the address provided on the application page. The Donders Institute’s recruitment office can also be reached for general inquiries.",
+   "notes": [
+    "The position is open to international candidates; no specific visa restrictions are mentioned in the ad, but applicants must arrange their own residence permit if required",
+    "All communications and documentation must be in English",
+    "The official university page is the final source for any updates or changes to the application process",
+    "Salary figures are gross amounts before taxes and social contributions"
+   ]
+  },
+  "enriched": true,
+  "written_by": "groq:openai/gpt-oss-120b"
  }
 ]
