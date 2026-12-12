@@ -58789,5 +58789,1736 @@
   },
   "enriched": true,
   "written_by": "groq:openai/gpt-oss-120b"
+ },
+ {
+  "title": "MCAST celebrates its first two doctoral graduates",
+  "type": "PhD",
+  "institution": "Malta College of Arts, Science and Technology",
+  "department": "",
+  "city": "",
+  "country": "Malta",
+  "region": "Other",
+  "field": "Humanities & Arts",
+  "funding": "See official announcement",
+  "duration": "Not stated",
+  "deadline": "Rolling",
+  "posted": "2026-12-02",
+  "summary": "A doctoral opportunity at Malta College of Arts, Science and Technology on the topic \"MCAST celebrates its first two doctoral graduates\". Funding, eligibility and how to apply are set out in the official announcement, so read it in full before applying.",
+  "requirements": [],
+  "official_url": "https://mcast.edu.mt/2026/12/02/mcast-celebrates-its-first-two-doctoral-graduates/",
+  "source_url": "https://www.mcast.edu.mt/vacancies/rss",
+  "verified_on": "2026-12-12",
+  "auto": true,
+  "expires": "2027-01-16",
+  "added_on": "2026-12-12",
+  "id": "mcast-celebrates-its-first-two-doctoral-graduates-malta-college-of-art",
+  "link_ok": true,
+  "hidden": true
+ },
+ {
+  "title": "PhD In AI-Driven Decision Support for Cardiac Surgery",
+  "type": "PhD",
+  "institution": "Eindhoven University of Technology",
+  "department": "",
+  "city": "",
+  "country": "Netherlands",
+  "region": "Europe",
+  "field": "Computer Science & AI",
+  "funding": "See official announcement",
+  "duration": "Not stated",
+  "deadline": "Rolling",
+  "posted": "2026-12-09",
+  "summary": "A doctoral opportunity at Eindhoven University of Technology on the topic \"PhD In AI-Driven Decision Support for Cardiac Surgery\". Funding, eligibility and how to apply are set out in the official announcement, so read it in full before applying.",
+  "requirements": [],
+  "official_url": "https://tue.varbi.com/en/what:job/jobID:1000270/",
+  "source_url": "https://tue.varbi.com/what:rssfeed/",
+  "verified_on": "2026-12-12",
+  "auto": true,
+  "needs_summary": true,
+  "expires": "2027-01-23",
+  "added_on": "2026-12-12",
+  "id": "phd-in-ai-driven-decision-support-for-cardiac-surgery-eindhoven-univer",
+  "link_ok": true,
+  "write_tries": 1
+ },
+ {
+  "title": "PhD in Hybrid Mechanistic‑AI Modeling for Coronary Artery Disease",
+  "type": "PhD",
+  "institution": "Eindhoven University of Technology",
+  "department": "Cardiovascular Biomechanics group, Eindhoven University of Technology",
+  "city": "Eindhoven",
+  "country": "Netherlands",
+  "region": "Europe",
+  "field": "Life Sciences & Medicine",
+  "funding": "€3,204–€4,051 gross per month (scale P) plus 8% holiday allowance, 8.3% year‑end bonus, pension and other benefits",
+  "duration": "4 years (full‑time)",
+  "deadline": "Rolling",
+  "posted": "2026-12-09",
+  "summary": "The project develops explainable digital‑twin and hybrid AI tools to aid clinicians in treating coronary artery disease. The PhD candidate will work within the OHS‑IMPACT consortium, linking mechanistic cardiovascular models with patient data and large‑language‑model techniques. The position is based at TU/e and includes regular visits to Catharina Hospital.",
+  "requirements": [
+   "Master’s degree in a quantitative field such as Applied Mathematics, Biomedical Engineering, Physics or Computer Science",
+   "Strong background in mathematical modelling and computational methods",
+   "Excellent written and spoken English (C1)",
+   "Ability to work in interdisciplinary teams and communicate with clinicians",
+   "Motivation to supervise BSc/MSc students"
+  ],
+  "official_url": "https://tue.varbi.com/en/what:job/jobID:1000263/",
+  "source_url": "https://tue.varbi.com/what:rssfeed/",
+  "verified_on": "2026-12-12",
+  "auto": true,
+  "expires": "2027-01-23",
+  "added_on": "2026-12-12",
+  "id": "phd-in-next-generation-mechanistic-ai-hybrid-modeling-for-coronary-art",
+  "link_ok": true,
+  "full": {
+   "about": "The PhD will join the OHS‑IMPACT project, a multi‑partner effort aiming to improve decision support for coronary artery disease. Research focuses on creating a scalable hybrid framework that merges mechanistic cardiovascular simulations, digital twins, clinical datasets and emerging AI, including large language models and agentic systems. The work will directly support the coronary Heart Team in choosing treatments and evaluating discharge readiness.\n\nThe candidate will be embedded in the Cardiovascular Biomechanics group at TU/e, collaborating with engineers, mathematicians and clinicians. Through the consortium, close interaction with researchers at Catharina Hospital and the Netherlands Heart Registration is expected, with regular on‑site visits to the hospital.\n\nThe position offers a blend of fundamental method development and real‑world clinical application, providing a clear pathway to impact personalized cardiovascular care.\n\nTU/e provides a vibrant, green campus close to the city centre, with extensive support for international researchers, including a staff immigration team and an expat tax scheme.",
+   "duties": [
+    "Develop hybrid mechanistic‑AI models that combine physiological simulations with patient data",
+    "Create explainable decision‑support tools for treatment selection and discharge planning",
+    "Integrate large‑language‑model and agentic AI techniques into the modelling pipeline",
+    "Validate the framework using clinical data from Catharina Hospital and the Netherlands Heart Registration",
+    "Collaborate with clinicians, engineers and data scientists across the consortium",
+    "Supervise and mentor undergraduate and master’s students"
+   ],
+   "team": "The research environment brings together experts in cardiovascular biomechanics, computational modelling, data science and clinical cardiology. The OHS‑IMPACT consortium links TU/e, Catharina Hospital and the Netherlands Heart Registration, fostering a strong interdisciplinary network.\n\nRegular meetings, joint workshops and on‑site hospital visits ensure tight collaboration between methodological developers and end‑users.",
+   "offer": [
+    "Gross monthly salary €3,204 (year 1) rising to €4,051 (year 4)",
+    "Full‑time employment for four years with a nine‑month interim review",
+    "8% holiday allowance and 8.3% year‑end bonus",
+    "Pension scheme (ABP) with TU/e covering 70% of premiums",
+    "Standard 29‑day annual leave, extendable to 41 days with flexible hours",
+    "Access to on‑campus childcare, sports centre, mental‑health platform OpenUp and commuting allowance",
+    "Support from a staff immigration team and an expat tax compensation scheme"
+   ],
+   "essential": [
+    "Master’s degree in a relevant quantitative discipline",
+    "Quantitative and programming skills (e.g., Python, MATLAB, Julia)",
+    "Strong analytical and mathematical reasoning ability",
+    "Proficiency in English (C1)",
+    "Interest in interdisciplinary research and clinical collaboration"
+   ],
+   "desirable": [
+    "Experience with physiological or biomechanical modelling",
+    "Background in machine learning or hybrid data‑driven/mechanistic methods",
+    "Familiarity with digital twins, explainable AI or clinical decision‑support systems",
+    "Experience handling clinical or biomedical datasets"
+   ],
+   "how_to_apply": [
+    "Consult the official TU/e job page linked above for the exact application procedure",
+    "Prepare a curriculum vitae, a motivation letter, academic transcripts and proof of English proficiency",
+    "Upload the required documents through the TU/e online application system before the deadline indicated on the site"
+   ],
+   "contact": "",
+   "notes": [
+    "Applicants must hold a master’s degree and demonstrate C1‑level English proficiency as stated in the ad",
+    "International candidates can use the university’s Staff Immigration Team and the Expat Scheme for visa and tax support",
+    "All eligibility and language requirements are defined by the employer; the official TU/e page is the final source of truth",
+    "The position is open to candidates from any nationality, provided they meet the academic criteria"
+   ]
+  },
+  "enriched": true,
+  "written_by": "groq:openai/gpt-oss-120b"
+ },
+ {
+  "title": "Postdoctoral Researcher in Agentic AI and Clinical Data Infrastructure",
+  "type": "Postdoc",
+  "institution": "Eindhoven University of Technology",
+  "department": "",
+  "city": "Eindhoven",
+  "country": "Netherlands",
+  "region": "Europe",
+  "field": "Computer Science & AI",
+  "funding": "Not stated",
+  "duration": "Not stated",
+  "deadline": "Rolling",
+  "posted": "2026-12-09",
+  "summary": "The position supports the OHS‑IMPACT project to build next‑generation, AI‑enabled clinical data infrastructure for cardiovascular care. The researcher will design scalable data pipelines, integrate multimodal health data, and develop agentic AI tools for research and decision support across a national hospital network.",
+  "requirements": [
+   "PhD in Biomedical Engineering, Data Science, AI, Clinical Informatics or related field",
+   "Proven experience with AI/ML methods applied to healthcare data",
+   "Strong programming skills in Python and modern data‑processing tools",
+   "Ability to design, implement and maintain scalable data pipelines for complex clinical data",
+   "Excellent written and spoken English and strong stakeholder communication"
+  ],
+  "official_url": "https://tue.varbi.com/en/what:job/jobID:1000189/",
+  "source_url": "https://tue.varbi.com/what:rssfeed/",
+  "verified_on": "2026-12-12",
+  "auto": true,
+  "expires": "2027-01-23",
+  "added_on": "2026-12-12",
+  "id": "postdoc-in-agentic-ai-and-clinical-data-infrastructures-eindhoven-univ",
+  "link_ok": true,
+  "full": {
+   "about": "The role is part of the OHS‑IMPACT consortium, a collaboration between Eindhoven University of Technology, Catharina Hospital and the Netherlands Heart Registration. The project aims to create an operational heart‑care support system that uses intelligent, model‑based advice for risk assessment and discharge readiness. As a postdoctoral researcher you will extend the national DCVA Health Data Hub, enabling the integration of ECG signals, medical imaging, wearable sensor data, registry information and unstructured clinical text.\n\nYour work will focus on building secure, reusable data pipelines and AI‑enabled components that turn multimodal patient data into actionable insights for clinicians and researchers. All developments must comply with the legal, ethical and quality‑management standards of the Netherlands Heart Registration, ensuring trustworthy and reproducible outcomes.\n\nYou will be embedded in the OHS‑IMPACT consortium while holding a formal appointment at TU/e, spending a substantial portion of your time within the NHR ecosystem and the broader Dutch Cardiovascular Alliance network. Collaboration with PhD candidates, an EngD trainee, clinicians, data scientists and IT specialists across the Netherlands is a core part of the position.\n\nThe infrastructure you help create will support nationwide AI applications, improve quality monitoring, and accelerate data‑driven cardiovascular research and clinical practice in the Netherlands.",
+   "duties": [
+    "Design and implement scalable data pipelines for multimodal cardiovascular data",
+    "Extend and maintain the DCVA Health Data Hub infrastructure",
+    "Develop agentic AI systems that combine patient data, clinical knowledge and AI methods",
+    "Collaborate with clinicians, epidemiologists, data analysts and IT staff to translate research questions into data solutions",
+    "Ensure all work follows legal, ethical and quality‑management frameworks"
+   ],
+   "team": "The OHS‑IMPACT team brings together engineers, clinicians, epidemiologists and data scientists from TU/e, Catharina Hospital and the Netherlands Heart Registration. You will work closely with fellow PhD candidates, an EngD trainee, and a wide range of healthcare professionals across the national cardiovascular network.",
+   "offer": [
+    "salary: Not stated",
+    "contract: Not stated",
+    "start: Not stated",
+    "benefits: Not stated"
+   ],
+   "essential": [
+    "PhD in a relevant discipline",
+    "Experience with AI/ML in healthcare contexts",
+    "Proficiency in Python and data‑engineering ecosystems",
+    "Track record of building scalable data pipelines",
+    "Fluent English (spoken and written)"
+   ],
+   "desirable": [
+    "Experience with clinical data platforms, federated or registry‑based infrastructures",
+    "Work with multimodal data such as ECG, imaging, wearables and free‑text notes",
+    "Knowledge of large language models or agentic AI systems",
+    "Familiarity with health‑data standards, privacy regulations and quality‑management systems",
+    "Previous collaboration with hospitals or national health networks"
+   ],
+   "how_to_apply": [
+    "Visit the official job page at https://tue.varbi.com/en/what:job/jobID:1000189/",
+    "Follow the application instructions provided there, including submission of CV, motivation letter, publication list and contact details of references",
+    "Submit all required documents before the deadline indicated on the page"
+   ],
+   "contact": "",
+   "notes": [
+    "The position requires excellent English; no other language is mentioned",
+    "Eligibility follows Dutch research‑visa rules; check the official page for details on non‑EU applicants",
+    "All information, especially regarding application steps and deadlines, is final on the university’s official website",
+    "Visa and work‑permit regulations are not covered in the ad; consult Dutch immigration authorities if needed"
+   ]
+  },
+  "enriched": true,
+  "written_by": "groq:openai/gpt-oss-120b"
+ },
+ {
+  "title": "PhD in atomistic modelling of residual stresses in thin films",
+  "type": "PhD",
+  "institution": "Eindhoven University of Technology",
+  "department": "Mechanics of Materials, Department of Mechanical Engineering",
+  "city": "Eindhoven",
+  "country": "Netherlands",
+  "region": "Europe",
+  "field": "Engineering",
+  "funding": "€3,204–€4,051 gross per month (scale P) plus 8% holiday allowance and 8.3% year‑end bonus",
+  "duration": "4 years full‑time",
+  "deadline": "Rolling",
+  "posted": "2026-12-07",
+  "summary": "The project investigates how atomic‑scale mechanisms generate residual stresses in semiconductor thin films. Using atomistic simulations, the PhD candidate will link microscopic defects to macroscopic film reliability and help design more robust devices.",
+  "requirements": [
+   "Master’s degree in materials science, physics, mechanical engineering or a related field",
+   "Strong knowledge of thermo‑mechanics of solids or material science",
+   "Experience with atomistic or continuum modelling of materials",
+   "Programming skills (Python, MATLAB, C++) and interest in machine learning",
+   "Fluent English (C1 level) and ability to work in an interdisciplinary team"
+  ],
+  "official_url": "https://tue.varbi.com/en/what:job/jobID:999039/",
+  "source_url": "https://tue.varbi.com/what:rssfeed/",
+  "verified_on": "2026-12-12",
+  "auto": true,
+  "expires": "2027-01-21",
+  "added_on": "2026-12-12",
+  "id": "phd-on-fundamental-understanding-of-residual-stresses-in-thin-films-by",
+  "link_ok": true,
+  "full": {
+   "about": "Thin films are key components of modern semiconductor technologies, but residual stresses that arise during deposition can cause deformation, cracking or delamination. This PhD project aims to develop a computational framework that captures the atomistic origins of these stresses and connects them to larger‑scale mechanical behaviour. The research will cover various film materials, deposition conditions and modelling approaches, giving the candidate freedom to define the exact direction of the work. Results are expected to provide physically based guidelines for processing and design of more reliable thin‑film stacks, especially for high‑aspect‑ratio structures such as 3D NAND memory.\n\nThe successful candidate will join the Mechanics of Materials group in the Mechanical Engineering department. Supervision is provided by Dr. Lei Zhang, Prof. Olaf van der Sluis and Prof. Johan Hoefnagels, whose expertise spans atomistic and continuum simulations, experimental micromechanics and material science. The PhD is part of the Beethoven programme, which aims to train top talent in STEM fields and strengthen collaborations with industry.",
+   "duties": [
+    "Develop and validate atomistic simulation methods for thin‑film deposition",
+    "Analyse how point defects, grain boundaries and interfaces influence stress evolution",
+    "Link atomistic findings to continuum thermo‑mechanical models",
+    "Publish research in peer‑reviewed journals and present at conferences",
+    "Participate in teaching activities (10‑15% of workload) and supervise junior students"
+   ],
+   "team": "The supervision team combines computational experts (Dr. Zhang), experimental micromechanics specialists (Prof. van der Sluis) and materials scientists (Prof. Hoefnagels). The group works closely with industrial partners in the Brainport region, offering a strong link between academic research and real‑world applications.",
+   "offer": [
+    "Gross monthly salary €3,204 (year 1) rising to €4,051 (year 4) on scale P",
+    "Full‑time 4‑year contract with a nine‑month interim review",
+    "8% holiday allowance, 8.3% year‑end bonus, pension contribution (TU/e pays 70%)",
+    "Standard 29 days annual leave (flexible up to 41 days), childcare facilities, sports centre access",
+    "Support for commuting, home‑office and internet costs, mental‑health platform OpenUp",
+    "Staff Immigration Team and Expat tax‑compensation scheme for international candidates"
+   ],
+   "essential": [
+    "Master’s degree in a relevant discipline",
+    "Background in thermo‑mechanics or material science",
+    "Experience with atomistic or continuum modelling",
+    "Programming proficiency (Python, MATLAB, C++)",
+    "English at C1 level"
+   ],
+   "desirable": [
+    "Familiarity with machine‑learning techniques for materials modelling",
+    "Previous experience in collaborative projects with industry"
+   ],
+   "how_to_apply": [
+    "Prepare a CV, a motivation letter, and copies of academic transcripts",
+    "Submit the documents through the TU/e online recruitment portal (link above)",
+    "Provide contact details of two academic references",
+    "Application deadline is not fixed; apply as soon as possible"
+   ],
+   "contact": "For questions, email the recruitment team at the address provided on the official TU/e job page.",
+   "notes": [
+    "The position requires fluent spoken and written English (minimum C1 level).",
+    "International candidates can use the university’s Staff Immigration Team and Expat Scheme for visa and tax support.",
+    "All details, especially application deadlines and required documents, are final on the official TU/e job page.",
+    "The university follows the Dutch Collective Labour Agreement for universities; salary and benefits are fixed by that agreement."
+   ]
+  },
+  "enriched": true,
+  "written_by": "groq:openai/gpt-oss-120b"
+ },
+ {
+  "title": "PhD in Multi‑Physics Modelling of Atrial Fibrillation and Thrombus Formation",
+  "type": "PhD",
+  "institution": "Eindhoven University of Technology",
+  "department": "Cardiovascular Biomechanics (TU/e)",
+  "city": "Eindhoven",
+  "country": "Netherlands",
+  "region": "Europe",
+  "field": "Life Sciences & Medicine",
+  "funding": "€3,204–€4,051 gross per month (scale P) plus 8 % holiday allowance, 8.3 % year‑end bonus and standard Dutch university benefits",
+  "duration": "4 years full‑time",
+  "deadline": "Rolling",
+  "posted": "2026-12-05",
+  "summary": "The project aims to build a fully coupled electro‑mechano‑fluid model of the human atria to understand how electrical disturbances, tissue mechanics and blood flow interact and lead to clot formation in atrial fibrillation. The PhD candidate will develop and test numerical methods, work with patient‑specific data, and collaborate with clinicians and engineers.",
+  "requirements": [
+   "Master’s degree in Applied Mathematics, Biomedical Engineering, Mechanical Engineering, Applied Physics or a related discipline",
+   "Strong background in mathematical modelling, continuum mechanics and/or fluid dynamics",
+   "Ability to perform deep mathematical analysis and handle open‑ended research problems",
+   "Excellent written and spoken English (C1 level)",
+   "Motivation to teach and supervise BSc/MSc students"
+  ],
+  "official_url": "https://tue.varbi.com/en/what:job/jobID:998616/",
+  "source_url": "https://tue.varbi.com/what:rssfeed/",
+  "verified_on": "2026-12-12",
+  "auto": true,
+  "expires": "2027-01-19",
+  "added_on": "2026-12-12",
+  "id": "phd-in-multi-physics-modelling-of-atrial-fibrillation-and-thrombus-for",
+  "link_ok": true,
+  "full": {
+   "about": "Atrial fibrillation is the most common sustained heart rhythm disorder and a major cause of stroke. During the irregular rhythm, blood flow in the atria slows down, especially in the left atrial appendage, creating conditions for clot formation. Existing clinical risk scores rely mainly on patient characteristics and do not capture the underlying physics of the problem. This PhD project will create a comprehensive computational framework that couples electrical activation, tissue deformation and blood flow in realistic atrial geometries.\n\nThe candidate will implement reaction‑diffusion models for electrophysiology, anisotropic hyper‑elastic models for atrial wall mechanics, and incompressible Navier‑Stokes equations for moving‑domain haemodynamics. Fluid‑structure interaction will link the wall and the blood. The work also includes quantifying stasis‑related indicators such as residence time and wall shear stress, and developing reduced coagulation models. The research will be carried out within the interdisciplinary Cardiovascular Biomechanics group, together with clinicians from Catharina Hospital and Maastricht UMC+.\n\nResults are expected to improve mechanistic insight into stroke risk and to support the evaluation of pacing strategies or other treatments for atrial fibrillation. The PhD student will present findings at international conferences and may co‑supervise undergraduate and master students.",
+   "duties": [
+    "Develop and validate a fully coupled electro‑mechano‑fluid model of the human atria",
+    "Design and analyse numerical coupling strategies, ensuring stability and efficiency",
+    "Implement patient‑specific simulations using clinical imaging data",
+    "Quantify haemodynamic markers of thrombosis and explore reduced coagulation models",
+    "Collaborate with clinicians and engineers, present results at conferences, and assist in teaching"
+   ],
+   "team": "The PhD candidate will join the Cardiovascular Biomechanics group at TU/e, a team of engineers, mathematicians, physicists and clinicians working on patient‑specific cardiovascular modelling. Close cooperation with Catharina Hospital and Maastricht UMC+ provides access to clinical data and ensures the models stay relevant for medical practice.",
+   "offer": [
+    "Full‑time employment for four years with a nine‑month interim review",
+    "Gross monthly salary from €3,204 (year 1) to €4,051 (year 4) according to the Dutch university collective labour agreement",
+    "8 % holiday allowance, 8.3 % year‑end bonus, pension contribution (TU/e pays 70 % of premium), generous leave options and flexible working hours",
+    "Access to on‑campus childcare, sports centre, training programmes and a modern technical infrastructure",
+    "Opportunity to teach (10‑15 % of time) and supervise BSc/MSc students"
+   ],
+   "essential": [
+    "Master’s degree in a quantitative engineering or science field",
+    "Proficiency in mathematical modelling and numerical methods for continuum mechanics or fluid dynamics",
+    "Strong analytical and problem‑solving skills",
+    "Excellent English communication (C1)",
+    "Willingness to work in an interdisciplinary, collaborative environment"
+   ],
+   "desirable": [
+    "Experience with finite‑element software such as Ansys or FEniCS",
+    "Programming skills in Python, MATLAB, Julia or similar",
+    "Background in high‑performance or parallel computing",
+    "Familiarity with cardiac physiology or clinical data handling"
+   ],
+   "how_to_apply": [
+    "Visit the official job page at https://tue.varbi.com/en/what:job/jobID:998616/",
+    "Prepare a CV, a motivation letter describing research interests and fit, a list of references, and copies of relevant diplomas",
+    "Upload the documents through the online application system before the deadline indicated on the page (if any)",
+    "Await confirmation of receipt and possible further instructions from the recruitment team"
+   ],
+   "contact": "Not stated in the advertisement; please refer to the official link for contact details",
+   "notes": [
+    "English proficiency at C1 level is required; no other language is mentioned",
+    "Salary and benefits follow the Dutch university collective labour agreement; visa and residence permit rules are not described in the ad",
+    "The official university page is the final source for application deadlines and procedures",
+    "International candidates should verify their eligibility to work in the Netherlands based on the university’s hiring policies"
+   ]
+  },
+  "enriched": true,
+  "written_by": "groq:openai/gpt-oss-120b"
+ },
+ {
+  "title": "PhD in Probe Development and Super‑Resolution Imaging of Nanoparticles",
+  "type": "PhD",
+  "institution": "Eindhoven University of Technology",
+  "department": "Biomedical Engineering",
+  "city": "Eindhoven",
+  "country": "Netherlands",
+  "region": "Europe",
+  "field": "Life Sciences & Medicine",
+  "funding": "€3,204–€4,051 gross per month (scale P) plus 8% holiday allowance and 8.3% year‑end bonus",
+  "duration": "4 years (full‑time)",
+  "deadline": "Rolling",
+  "posted": "2026-12-05",
+  "summary": "The project aims to create new fluorescent probes and micro‑fluidic workflows for super‑resolution microscopy of both synthetic and biological nanoparticles. It is part of the NWO Open Technology Programme NANOLIGHT consortium, linking university researchers with industry and hospitals.",
+  "requirements": [
+   "Master’s degree in biomedical engineering, biophysics or a related molecular life‑science field",
+   "Experience with fluorescent probes, luminescence assays, nanoparticles or microscopy (preferred)",
+   "Strong research attitude and ability to work in interdisciplinary teams",
+   "Fluent spoken and written English (C1)"
+  ],
+  "official_url": "https://tue.varbi.com/en/what:job/jobID:998617/",
+  "source_url": "https://tue.varbi.com/what:rssfeed/",
+  "verified_on": "2026-12-12",
+  "auto": true,
+  "expires": "2027-01-19",
+  "added_on": "2026-12-12",
+  "id": "phd-in-probes-and-imaging-workflows-for-super-resolution-analysis-of-b",
+  "link_ok": true,
+  "full": {
+   "about": "The PhD will be embedded in the NANOLIGHT consortium, an NWO Open Technology Programme that brings together several PhD candidates, postdoctoral researchers, companies and hospitals. The focus is on developing analytical biosensing assays for biomedical nanoparticles, ranging from synthetic lipid carriers used in mRNA vaccines to extracellular vesicles that serve as diagnostic tools.\n\nYou will design and test new fluorescent probes, optimise labelling strategies, and integrate micro‑fluidic sample preparation with super‑resolution microscopy. The work will be carried out at the TU/e campus in Eindhoven, a green, international environment close to the city centre and the high‑tech Brainport region.\n\nThe department of Biomedical Engineering provides a multidisciplinary setting where engineering meets life sciences, with strong links to hospitals and industry. The PhD is fully funded for four years, with a performance review after nine months, and includes teaching responsibilities (10‑15% of the contract).",
+   "duties": [
+    "Develop and customise fluorescent probes for super‑resolution microscopy",
+    "Design and implement assay workflows including labelling, micro‑fluidic handling and sample preparation",
+    "Perform super‑resolution imaging on synthetic and biological nanoparticles supplied by consortium partners",
+    "Analyse imaging data and optimise protocols for sensitivity and resolution",
+    "Collaborate with industrial partners and hospital collaborators to test real‑world samples"
+   ],
+   "team": "You will join a small group of PhD candidates and postdocs within the NANOLIGHT project, supervised by senior researchers in chemical biology and microscopy. The consortium also includes partners from industry and clinical hospitals, providing access to cutting‑edge technology and real samples. Regular meetings and joint workshops foster a collaborative, interdisciplinary atmosphere.\n\nThe department’s staff immigration team and HR advisors support international scholars throughout the relocation and visa process.",
+   "offer": [
+    "Gross monthly salary €3,204 (year 1) rising to €4,051 (year 4) according to Dutch university scale P",
+    "8% holiday allowance and 8.3% year‑end bonus",
+    "Pension scheme (ABP) with 70 % employer contribution",
+    "Paid maternity/paternity leave, partially paid parental leave",
+    "Standard 29 vacation days (up to 41 with flexible hours)",
+    "Access to on‑campus childcare, sports centre, mental‑health platform OpenUp",
+    "Travel, home‑office and internet allowance",
+    "Staff Immigration Team and Expat tax compensation scheme for non‑EU candidates"
+   ],
+   "essential": [
+    "Master’s degree in a relevant field",
+    "Research‑oriented mindset",
+    "Ability to work in interdisciplinary teams",
+    "Fluent English (C1)"
+   ],
+   "desirable": [
+    "Hands‑on experience with fluorescent probes or luminescence assays",
+    "Background in nanoparticle research or micro‑fluidics",
+    "Previous teaching or mentoring experience"
+   ],
+   "how_to_apply": [
+    "Prepare a CV, a motivation letter describing your interest and relevant experience, and copies of academic transcripts",
+    "Send the documents by email to the hiring manager Lorenzo Albertazzi (l.albertazzi@tue.nl) and copy HR advisor Joyce Mulder (j.f) as indicated in the ad",
+    "Visit the official TU/e job page for any additional application steps or portal links",
+    "Submit the application before the deadline (if later announced)"
+   ],
+   "contact": "Lorenzo Albertazzi – hiring manager, l.albertazzi@tue.nl; HR advisor Joyce Mulder – j.f (email incomplete in ad, refer to TU/e HR page)",
+   "notes": [
+    "English proficiency at C1 level is required",
+    "International candidates can use the university’s Staff Immigration Team and Expat Scheme for visa and tax support",
+    "All official details (salary, contract length, benefits) are governed by the Collective Labour Agreement for Dutch Universities",
+    "The final application procedure is described on the university’s official job page; follow that source for any updates"
+   ]
+  },
+  "enriched": true,
+  "written_by": "groq:openai/gpt-oss-120b"
+ },
+ {
+  "title": "PhD in Super-Resolution microscopy of clinical biopsies for AI-driven precision medicine",
+  "type": "PhD",
+  "institution": "Eindhoven University of Technology",
+  "department": "",
+  "city": "",
+  "country": "Netherlands",
+  "region": "Europe",
+  "field": "Computer Science & AI",
+  "funding": "See official announcement",
+  "duration": "Not stated",
+  "deadline": "Rolling",
+  "posted": "2026-12-05",
+  "summary": "A doctoral opportunity at Eindhoven University of Technology on the topic \"PhD in Super-Resolution microscopy of clinical biopsies for AI-driven precision medicine\". Funding, eligibility and how to apply are set out in the official announcement, so read it in full before applying.",
+  "requirements": [],
+  "official_url": "https://tue.varbi.com/en/what:job/jobID:998618/",
+  "source_url": "https://tue.varbi.com/what:rssfeed/",
+  "verified_on": "2026-12-12",
+  "auto": true,
+  "needs_summary": true,
+  "expires": "2027-01-19",
+  "added_on": "2026-12-12",
+  "id": "phd-in-super-resolution-microscopy-of-clinical-biopsies-for-ai-driven",
+  "link_ok": true,
+  "write_tries": 1
+ },
+ {
+  "title": "PhD in Hardware‑Accelerated Edge AI",
+  "type": "PhD",
+  "institution": "Eindhoven University of Technology",
+  "department": "Mathematics and Computer Science",
+  "city": "Eindhoven",
+  "country": "Netherlands",
+  "region": "Europe",
+  "field": "Computer Science & AI",
+  "funding": "€3,204–€4,051 gross base salary per month (scale P), plus 8 % holiday allowance and 8.3 % year‑end bonus",
+  "duration": "4 years (full‑time)",
+  "deadline": "Rolling",
+  "posted": "2026-12-04",
+  "summary": "The Interconnected Resource‑aware Intelligent Systems (IRIS) cluster at TU/e offers a four‑year PhD to develop energy‑efficient AI accelerators for edge devices. The project combines approximate computing, digital circuit design, and AI‑hardware co‑design, and includes teaching duties and collaboration with industry partners.",
+  "requirements": [
+   "Master’s degree in Computer Science, AI, Electrical/Electronic Engineering, Microelectronics or a related field",
+   "Experience with AI frameworks (e.g., PyTorch) or digital design tools (e.g., Vivado, Design Compiler, OpenROAD)",
+   "Programming or HDL skills such as C/C++, Python, Verilog/SystemVerilog, CUDA or Triton",
+   "Strong English communication (C1 level) and ability to work in a research team"
+  ],
+  "official_url": "https://tue.varbi.com/en/what:job/jobID:997821/",
+  "source_url": "https://tue.varbi.com/what:rssfeed/",
+  "verified_on": "2026-12-12",
+  "auto": true,
+  "expires": "2027-01-18",
+  "added_on": "2026-12-12",
+  "id": "phd-on-hardware-accelerated-edge-ai-eindhoven-university-of-technology",
+  "link_ok": true,
+  "full": {
+   "about": "The IRIS cluster focuses on resource‑aware intelligent systems and is part of the Mathematics and Computer Science department at Eindhoven University of Technology. The PhD candidate will investigate how to make AI chips smaller, faster and less power‑hungry by using approximate computing techniques. Research will span circuit‑level approximations, accelerator architecture, software‑hardware co‑design, and prototype implementation on FPGA or ASIC.\n\nThe position is embedded in an interdisciplinary environment that collaborates closely with high‑tech companies in the Brainport Eindhoven region. The candidate will also contribute to teaching activities, such as assisting courses and co‑supervising Master’s students, and will work with both academic and industrial partners.",
+   "duties": [
+    "Conduct original research on hardware‑accelerated edge AI and publish in top conferences or journals",
+    "Design and evaluate approximate arithmetic circuits and AI accelerator architectures",
+    "Develop software‑hardware co‑design methods and prototype implementations on FPGA/ASIC",
+    "Collaborate with group members, faculty, and external partners",
+    "Assist with teaching tasks and supervise Master’s students as needed"
+   ],
+   "team": "The IRIS cluster brings together experts in computer engineering, artificial intelligence and digital design. It is located within the Mathematics and Computer Science department, which hosts more than 140 scientific staff and 250 PhD candidates. The cluster works closely with industry partners in the Brainport technology hub, providing a strong applied research context.",
+   "offer": [
+    "Salary: €3,204–€4,051 gross base per month (scale P) plus statutory 8 % holiday allowance and 8.3 % year‑end bonus",
+    "Full‑time contract for four years with a nine‑month interim review",
+    "Pension scheme (ABP) with 70 % employer contribution",
+    "Generous leave (29 days standard, up to 41 days with flexible hours)",
+    "Access to on‑campus childcare, sports centre, mental‑health support (OpenUp), and commuting/remote‑work allowances",
+    "Support from a Staff Immigration Team and an Expat tax‑compensation scheme for international hires"
+   ],
+   "essential": [
+    "Master’s degree in a relevant discipline",
+    "Hands‑on experience with AI model development or digital circuit design tools",
+    "Proficiency in at least one programming language or hardware description language listed above",
+    "Fluent written and spoken English (C1 level)"
+   ],
+   "desirable": [
+    "Experience with both software AI frameworks and hardware design tools",
+    "Knowledge of approximate computing concepts",
+    "Previous publications in AI hardware or related fields"
+   ],
+   "how_to_apply": [
+    "Click the “Apply” button on the official job page",
+    "Upload a cover letter explaining motivation and fit",
+    "Upload a curriculum vitae (CV) with education, work experience and publications",
+    "Upload copies of academic transcripts and degree certificates",
+    "Provide any additional documents requested by the online system",
+    "Submit the application before the deadline (Rolling – apply as soon as possible)"
+   ],
+   "contact": "For questions, email the IRIS Secretary at wsinsan@tue.nl (subject line: “Hardware‑Accelerated Edge AI”).",
+   "notes": [
+    "The position is open to international candidates; English proficiency (C1) is required, Dutch is not.",
+    "TU/e provides immigration assistance and an Expat tax‑compensation scheme for non‑EU applicants.",
+    "All official details, including exact start date and any missing application documents, are on the university’s announcement page."
+   ]
+  },
+  "enriched": true,
+  "written_by": "groq:openai/gpt-oss-120b"
+ },
+ {
+  "title": "PhD in Hybrid Observers for Neuromorphic and High-Performance State Estimation",
+  "type": "PhD",
+  "institution": "Eindhoven University of Technology",
+  "department": "",
+  "city": "",
+  "country": "Netherlands",
+  "region": "Europe",
+  "field": "Computer Science & AI",
+  "funding": "See official announcement",
+  "duration": "Not stated",
+  "deadline": "Rolling",
+  "posted": "2026-12-02",
+  "summary": "A doctoral opportunity at Eindhoven University of Technology on the topic \"PhD in Hybrid Observers for Neuromorphic and High-Performance State Estimation\". Funding, eligibility and how to apply are set out in the official announcement, so read it in full before applying.",
+  "requirements": [],
+  "official_url": "https://tue.varbi.com/en/what:job/jobID:997320/",
+  "source_url": "https://tue.varbi.com/what:rssfeed/",
+  "verified_on": "2026-12-12",
+  "auto": true,
+  "needs_summary": true,
+  "expires": "2027-01-16",
+  "added_on": "2026-12-12",
+  "id": "phd-in-hybrid-observers-for-neuromorphic-and-high-performance-state-es",
+  "link_ok": true,
+  "write_tries": 1
+ },
+ {
+  "title": "Postdoctoral Researcher in Cyber‑Physical Wireless Security",
+  "type": "Postdoc",
+  "institution": "Eindhoven University of Technology",
+  "department": "Mathematics and Computer Science (M&CS)",
+  "city": "Eindhoven",
+  "country": "Netherlands",
+  "region": "Europe",
+  "field": "Computer Science & AI",
+  "funding": "€4,422‑€5,760 gross base salary per month (scale 10, step 4‑5) plus 8% holiday allowance and 8.3% year‑end bonus",
+  "duration": "2 years (full‑time)",
+  "deadline": "Rolling",
+  "posted": "2026-12-01",
+  "summary": "The university seeks a postdoctoral researcher to develop AI‑driven and physical‑layer methods that protect wireless IoT devices from emerging attacks. The role is part of the CHRONICLE project and combines signal processing, cybersecurity, and wireless communications. The position offers a two‑year contract with a Dutch university salary and extensive employee benefits.",
+  "requirements": [
+   "PhD in Computer Science, Electrical/Information Engineering, Cybersecurity or a closely related field",
+   "Demonstrated ability to produce high‑quality academic outputs",
+   "Strong written and spoken English proficiency"
+  ],
+  "official_url": "https://tue.varbi.com/en/what:job/jobID:997006/",
+  "source_url": "https://tue.varbi.com/what:rssfeed/",
+  "verified_on": "2026-12-12",
+  "auto": true,
+  "expires": "2027-01-15",
+  "added_on": "2026-12-12",
+  "id": "postdoc-in-cyber-physical-wireless-security-eindhoven-university-of-te",
+  "link_ok": true,
+  "full": {
+   "about": "The successful candidate will join the CHRONICLE project, which aims to create new defenses against physical‑layer threats such as radio‑frequency fingerprint identification and unauthorized device localisation. Research will involve designing algorithms, building prototypes, and performing experimental evaluations on real hardware. The work sits at the intersection of artificial intelligence, wireless networking, signal processing and security, and will contribute to safer IoT deployments in sectors like healthcare and transport.\n\nYou will work in an interdisciplinary environment together with faculty members, industry partners and other postdoctoral researchers at TU/e. The department hosts more than 140 scientists and collaborates closely with the high‑tech Brainport region, providing access to state‑of‑the‑art labs and a vibrant research community.\n\nThe position is based on the green campus of Eindhoven University of Technology, a short walk from the central train station, and includes access to on‑site childcare, sports facilities and mental‑health support services.",
+   "duties": [
+    "Design and implement AI‑based defenses against hostile RF fingerprinting",
+    "Develop physical‑layer techniques to limit illicit wireless localisation",
+    "Create and test prototype platforms in realistic settings",
+    "Publish results in peer‑reviewed venues and present at conferences",
+    "Mentor PhD and MSc students and collaborate with interdisciplinary teams"
+   ],
+   "team": "You will report to Dr. Savio Sciancalepore, a senior researcher in the department, and cooperate with colleagues from the security and wireless networking groups. The project also involves external partners from industry and other academic institutions, offering a broad network for knowledge exchange.\n\nThe department’s postdoc association and the university’s staff immigration office provide additional support for career development and relocation.\n\n",
+   "offer": [
+    "Salary according to Dutch university collective agreement (scale 10, €4,422‑€5,760 gross per month)",
+    "Full‑time 2‑year contract with possibility of extension",
+    "8 % holiday allowance, 8.3 % year‑end bonus",
+    "Standard 29 days annual leave (up to 41 days with flexible hours)",
+    "Pension via ABP (TU/e pays 70 % of premium)",
+    "Access to training programmes, on‑campus sports centre, childcare and 24/7 mental‑health platform",
+    "Partial reimbursement for commuting, home‑office and internet costs",
+    "Support for relocation, tax‑free expat scheme and staff immigration assistance"
+   ],
+   "essential": [
+    "PhD completed in a relevant discipline",
+    "Proven track record of scholarly publications",
+    "Ability to plan and execute research projects independently",
+    "Excellent English communication skills"
+   ],
+   "desirable": [
+    "Experience with AI methods for signal analysis",
+    "Background in wireless communication standards and IoT security",
+    "Previous mentorship of graduate students",
+    "Familiarity with experimental hardware platforms"
+   ],
+   "how_to_apply": [
+    "Click the ‘apply’ button on the official job page",
+    "Upload a cover letter explaining motivation and fit",
+    "Upload a CV with a complete publication list and three references",
+    "Upload a separate PDF listing up to five selected publications",
+    "Submit all documents before the closing date (if not stated, apply as soon as possible)"
+   ],
+   "contact": "Dr. Savio Sciancalepore – email: s.sciancalepore@tue.nl",
+   "notes": [
+    "International candidates can use the university’s Staff Immigration Team for visa support",
+    "The Expat Scheme may provide tax benefits for non‑EU hires",
+    "All communications and documentation must be in English as stated in the ad",
+    "The official TU/e career page is the final source for any updates"
+   ]
+  },
+  "enriched": true,
+  "written_by": "groq:openai/gpt-oss-120b"
+ },
+ {
+  "title": "PhD in IoT Security – AI‑driven methods for Battery Management Systems",
+  "type": "PhD",
+  "institution": "Eindhoven University of Technology",
+  "department": "Mathematics and Computer Science (M&CS)",
+  "city": "Eindhoven",
+  "country": "Netherlands",
+  "region": "Europe",
+  "field": "Computer Science & AI",
+  "funding": "€3,204–€4,051 gross base salary per month (full‑time) plus 8% holiday allowance and 8.3% year‑end bonus, in line with Dutch university collective agreement",
+  "duration": "4 years (full‑time)",
+  "deadline": "Rolling",
+  "posted": "2026-12-01",
+  "summary": "The university seeks a PhD candidate to develop AI‑based techniques that automatically infer and enforce network policies for IoT devices, focusing on battery‑management systems. The research combines cybersecurity, data analysis, and software inspection, and will be carried out within the ITEA4 AIonBMS project.",
+  "requirements": [
+   "Master’s degree in Computer Science, Engineering or a related field",
+   "Research‑oriented mindset with ability to work across disciplines",
+   "Willingness to engage in teaching activities and mentor students",
+   "Fluent spoken and written English (C1 level)"
+  ],
+  "official_url": "https://tue.varbi.com/en/what:job/jobID:997007/",
+  "source_url": "https://tue.varbi.com/what:rssfeed/",
+  "verified_on": "2026-12-12",
+  "auto": true,
+  "expires": "2027-01-15",
+  "added_on": "2026-12-12",
+  "id": "phd-in-iot-security-eindhoven-university-of-technology",
+  "link_ok": true,
+  "full": {
+   "about": "Eindhoven University of Technology offers a four‑year, full‑time PhD position that tackles the security of Internet‑of‑Things devices. The project is part of the ITEA4 AIonBMS initiative, which aims to create smart, secure battery‑management systems for modern energy storage. You will design AI‑driven methods that analyse source code, firmware, network traces and documentation to automatically derive safe communication policies for IoT hardware. The work will be validated on real‑world datasets and will contribute to scientific publications and open‑source tools, helping protect critical digital and energy infrastructure.\n\nThe position is embedded in the Mathematics and Computer Science department, a vibrant community of over 140 researchers and 250 PhD candidates. The department collaborates closely with industry partners in the Brainport Eindhoven region, providing a rich environment for applied research and technology transfer.",
+   "duties": [
+    "Develop novel AI algorithms to model and predict IoT device network behaviour",
+    "Analyse source code, firmware binaries, traffic logs and technical manuals as evidence sources",
+    "Design and evaluate automatic policy‑generation techniques for battery‑management systems",
+    "Validate methods on real devices and datasets",
+    "Publish research results in peer‑reviewed venues and share artefacts openly",
+    "Participate in teaching activities (10‑15% of workload) and supervise students"
+   ],
+   "team": "You will work together with researchers specialised in IoT security, networked‑systems security and AI, as well as industrial partners from the high‑tech ecosystem around Eindhoven. The interdisciplinary team encourages close collaboration, regular seminars and joint publications.",
+   "offer": [
+    "Salary according to Dutch university scale P (€3,204–€4,051 gross per month) plus statutory holiday and year‑end bonuses",
+    "Four‑year full‑time contract with a performance review after nine months",
+    "Comprehensive benefits: pension scheme, paid parental leave, generous vacation (29‑41 days), flexible working hours",
+    "Access to on‑campus sports centre, childcare, mental‑health support (OpenUp), commuting and home‑office allowances",
+    "Support from a Staff Immigration Team and an Expat tax‑compensation scheme for non‑EU candidates"
+   ],
+   "essential": [
+    "Master’s degree in a relevant discipline",
+    "Strong research orientation and interdisciplinary collaboration skills",
+    "Motivation to teach and mentor students",
+    "C1‑level English proficiency"
+   ],
+   "desirable": [],
+   "how_to_apply": [
+    "Click the \"Apply\" button on the official job page",
+    "Upload a cover letter describing your motivation and fit for the project",
+    "Upload an up‑to‑date CV, copies of academic transcripts and any other requested documents",
+    "Submit the application through the online portal before the deadline indicated on the website"
+   ],
+   "contact": "Dr. Savio Sciancalepore – s.sciancalepore@tue.nl",
+   "notes": [
+    "English at C1 level is required for both research and teaching duties",
+    "International candidates can receive assistance from the university’s Staff Immigration Team and may benefit from the Expat tax‑compensation scheme",
+    "All conditions of employment follow the Collective Labour Agreement for Dutch Universities; the official website contains the definitive details",
+    "Visa and residence‑permit requirements depend on the applicant’s nationality and are handled by the university’s immigration office"
+   ]
+  },
+  "enriched": true,
+  "written_by": "groq:openai/gpt-oss-120b"
+ },
+ {
+  "title": "Senior Research Scientist in Sustainable Polymer Chemistry and Materials",
+  "type": "Postdoc",
+  "institution": "Eindhoven University of Technology",
+  "department": "",
+  "city": "",
+  "country": "Netherlands",
+  "region": "Europe",
+  "field": "Computer Science & AI",
+  "funding": "See official announcement",
+  "duration": "Not stated",
+  "deadline": "Rolling",
+  "posted": "2026-12-01",
+  "summary": "A postdoctoral research role at Eindhoven University of Technology working on \"Senior Research Scientist in Sustainable Polymer Chemistry and Materials\". Funding, eligibility and how to apply are set out in the official announcement, so read it in full before applying.",
+  "requirements": [],
+  "official_url": "https://tue.varbi.com/en/what:job/jobID:997024/",
+  "source_url": "https://tue.varbi.com/what:rssfeed/",
+  "verified_on": "2026-12-12",
+  "auto": true,
+  "expires": "2027-01-15",
+  "added_on": "2026-12-12",
+  "id": "senior-research-scientist-in-sustainable-polymer-chemistry-and-materia",
+  "link_ok": true,
+  "hidden": true
+ },
+ {
+  "title": "3 PhD Positions in Formulation and Processing of Multilayer Polymer Coatings",
+  "type": "PhD",
+  "institution": "Eindhoven University of Technology",
+  "department": "",
+  "city": "",
+  "country": "Netherlands",
+  "region": "Europe",
+  "field": "Computer Science & AI",
+  "funding": "See official announcement",
+  "duration": "Not stated",
+  "deadline": "Rolling",
+  "posted": "2026-12-01",
+  "summary": "A doctoral opportunity at Eindhoven University of Technology on the topic \"3 PhD Positions in Formulation and Processing of Multilayer Polymer Coatings\". Funding, eligibility and how to apply are set out in the official announcement, so read it in full before applying.",
+  "requirements": [],
+  "official_url": "https://tue.varbi.com/en/what:job/jobID:997021/",
+  "source_url": "https://tue.varbi.com/what:rssfeed/",
+  "verified_on": "2026-12-12",
+  "auto": true,
+  "needs_summary": true,
+  "expires": "2027-01-15",
+  "added_on": "2026-12-12",
+  "id": "3-phd-positions-in-formulation-and-processing-of-multilayer-polymer-co",
+  "link_ok": true,
+  "write_tries": 1
+ },
+ {
+  "title": "PhD positions in Intelligent Materials for Haptics and Robotics",
+  "type": "PhD",
+  "institution": "Eindhoven University of Technology",
+  "department": "Department of Chemical Engineering and Chemistry",
+  "city": "Eindhoven",
+  "country": "Netherlands",
+  "region": "Europe",
+  "field": "Engineering",
+  "funding": "€3,204 – €4,051 gross base salary per month (scale P) plus 8% holiday allowance and 8.3% year‑end bonus",
+  "duration": "4 years (full‑time)",
+  "deadline": "Rolling",
+  "posted": "2026-12-01",
+  "summary": "The research group of Danqing Liu at TU/e offers three doctoral positions to develop smart materials that can produce controllable touch and mechanical feedback for robotics and haptic systems. The work combines material science, soft actuation, device engineering and control, and includes experimental design, prototype testing and scientific publishing.",
+  "requirements": [
+   "Master’s degree in materials science, mechanical, electrical, chemical engineering, applied physics or a related field",
+   "Solid understanding of smart or responsive materials together with interest in robotics or haptics",
+   "Hands‑on experience in experimental research, material development or device prototyping",
+   "Ability to plan experiments, analyse data and solve research problems independently and in a team",
+   "Fluent English communication skills"
+  ],
+  "official_url": "https://tue.varbi.com/en/what:job/jobID:997009/",
+  "source_url": "https://tue.varbi.com/what:rssfeed/",
+  "verified_on": "2026-12-12",
+  "auto": true,
+  "expires": "2027-01-15",
+  "added_on": "2026-12-12",
+  "id": "3-phd-positions-in-intelligent-materials-eindhoven-university-of-techn",
+  "link_ok": true,
+  "full": {
+   "about": "The PhD projects focus on creating intelligent materials that can generate precise tactile and mechanical outputs, which will be integrated into haptic and robotic interfaces. Candidates will work on linking responsive material behavior with soft actuation, sensing electronics and control algorithms, and will build functional demonstrators to test interaction performance. The research sits at the intersection of materials science, mechanics and device engineering, offering a multidisciplinary environment with colleagues specialized in haptics, interactive systems and material development. Results are expected to be shared through peer‑reviewed articles and conference presentations, contributing to the broader field of human‑machine interaction.",
+   "duties": [
+    "Design and synthesize responsive material systems",
+    "Develop soft actuation and sensing components",
+    "Integrate materials with electronic control and device architecture",
+    "Plan and execute experiments to evaluate tactile and mechanical responses",
+    "Analyse data, write scientific papers and present findings"
+   ],
+   "team": "You will join Danqing Liu’s group within the Department of Chemical Engineering and Chemistry, collaborating with researchers who have expertise in material chemistry, haptic technology and robotics. The group works closely with other labs and industry partners in the Brainport Eindhoven region, providing a rich network for interdisciplinary exchange.",
+   "offer": [
+    "Salary according to Dutch university collective agreement (scale P), €3,204–€4,051 gross per month",
+    "Full‑time contract for four years with a review after nine months",
+    "Standard Dutch university benefits: pension scheme, paid parental leave, 8% holiday allowance, 8.3% year‑end bonus",
+    "Flexible working hours, up to 41 vacation days per year",
+    "Access to on‑campus sports centre, childcare, mental‑health platform OpenUp, commuting and home‑office allowances",
+    "Support from a staff immigration team and the Expat tax‑compensation scheme for non‑EU candidates"
+   ],
+   "essential": [
+    "Master’s degree in a relevant discipline",
+    "Knowledge of intelligent or responsive materials",
+    "Experience with experimental research or prototype development",
+    "Strong English written and spoken skills",
+    "Motivation to work on tactile and robotic applications"
+   ],
+   "desirable": [
+    "Familiarity with liquid crystal polymers or other soft responsive materials",
+    "Experience in actuation mechanisms, sensing electronics or control programming",
+    "Background in human‑machine interaction or haptic perception",
+    "Ability to code for data acquisition or device control"
+   ],
+   "how_to_apply": [
+    "Prepare a CV, a motivation letter describing your research interests, copies of academic transcripts and any relevant publications or project reports",
+    "Send the complete application to Dr. Danqing Liu at danqing.liu@tue.nl",
+    "Include the subject line \"PhD – Intelligent Materials\" and attach all documents as PDF files",
+    "Check the university’s recruitment webpage for any additional forms or instructions",
+    "Submit the application before the deadline indicated on the official posting (if not specified, apply as soon as possible)"
+   ],
+   "contact": "Dr. Danqing Liu – email: danqing.liu@tue.nl – for questions about the position or application procedure",
+   "notes": [
+    "The position is open to international candidates; TU/e provides a staff immigration service and an Expat tax‑compensation scheme",
+    "All communication and documentation must be in English as stated in the ad",
+    "The official university page is the final source for any updates on eligibility, visa requirements or application deadlines",
+    "Applicants should verify the salary range and benefits on the TU/e website, as they follow the Dutch university collective labour agreement"
+   ]
+  },
+  "enriched": true,
+  "written_by": "groq:openai/gpt-oss-120b"
+ },
+ {
+  "title": "PhD in Sprayable Fire‑Protective Coating for Safer Construction",
+  "type": "PhD",
+  "institution": "Eindhoven University of Technology (TU/e)",
+  "department": "Building Materials Group (Department of Civil Engineering & Architecture)",
+  "city": "Eindhoven",
+  "country": "Netherlands",
+  "region": "Europe",
+  "field": "Engineering",
+  "funding": "Salary according to Dutch university collective agreement (scale P, €3,204–€4,051 gross per month) plus 8% holiday allowance and 8.3% year‑end bonus",
+  "duration": "4 years (full‑time)",
+  "deadline": "Rolling",
+  "posted": "2026-11-27",
+  "summary": "The project, funded by the Dutch Research Council (NWO), aims to create a lightweight, spray‑printable fire‑protective coating using industrial ladle slag. The PhD candidate will develop the material, test its performance, and model its fire behaviour, working in an interdisciplinary team with strong industry links.",
+  "requirements": [
+   "Master’s degree in Civil Engineering, Materials Science, Chemistry or related field",
+   "Knowledge of cement‑based building materials and high‑temperature research (machine‑learning experience is a plus)",
+   "Research‑oriented attitude and ability to work in an interdisciplinary team",
+   "Fluent English (C1 level, e.g., IELTS 7.0 or TOEFL 90)",
+   "Willingness to contribute to teaching and student supervision"
+  ],
+  "official_url": "https://tue.varbi.com/en/what:job/jobID:995635/",
+  "source_url": "https://tue.varbi.com/what:rssfeed/",
+  "verified_on": "2026-12-12",
+  "auto": true,
+  "expires": "2027-01-11",
+  "added_on": "2026-12-12",
+  "id": "phd-on-sprayable-fire-protective-coating-for-safer-construction-eindho",
+  "link_ok": true,
+  "full": {
+   "about": "The research belongs to a four‑year NWO‑funded programme that seeks to bring a novel fire‑protective coating to market. The coating will be produced by 3D spray‑printing and will use ladle slag from Tata Steel IJmuiden as the main raw material. The project will study how industrial cooling and weathering affect the slag’s cementitious properties, propose processing guidelines, and develop an eco‑activating system to accelerate geopolymerisation. Carbon dioxide will be explored as a mechanical foaming agent to improve fire resistance while reducing carbon emissions. Numerical models from nano‑ to macro‑scale will be created to predict fire behaviour under various scenarios.\n\nThe candidate will join the Building Materials Group, which hosts 23 PhD students, 5 post‑docs and several senior professors. The group focuses on sustainable, circular building materials derived from secondary raw materials such as slags, fly ash, nano‑silica, and recycled aggregates. Research combines experimental work and modelling, and the laboratory is equipped for physical, chemical, mechanical and environmental testing. Close collaborations exist with industry partners and other research institutes both in the Netherlands and abroad.",
+   "duties": [
+    "Investigate the influence of cooling and weathering on ladle slag cementitious properties",
+    "Develop processing guidelines to maximise cementitious performance",
+    "Design an eco‑activating system to enhance geopolymer binder reaction rates",
+    "Apply CO₂ as a mechanical foaming agent and assess fire‑extinguishing and emission benefits",
+    "Explore 3D spray‑printing techniques for flexible application on complex substrates",
+    "Conduct laboratory and field tests of the coating’s fire performance and durability",
+    "Create multi‑scale thermal‑physical‑mechanical models to predict in‑situ fire response",
+    "Collaborate with industrial partners and contribute to teaching activities"
+   ],
+   "team": "The Building Materials Group is part of the Department of Civil Engineering & Architecture at TU/e. It comprises 23 PhD candidates, 5 post‑docs, one assistant professor, two associate professors and two full professors. The group works on sustainable building materials, integrating experimental studies with modelling, and maintains strong links with the building‑material industry and international research networks.",
+   "offer": [
+    "Salary according to Dutch university collective agreement (scale P, €3,204–€4,051 gross per month)",
+    "Full‑time 4‑year contract with a nine‑month intermediate assessment",
+    "8% holiday allowance and 8.3% year‑end bonus",
+    "Standard 29 days annual leave (flexible up to 41 days)",
+    "Pension scheme (ABP) with TU/e covering 70% of premiums",
+    "Access to on‑campus childcare, sports centre, mental‑health platform OpenUp, and commuting/remote‑work allowance",
+    "Support from a Staff Immigration Team and the Expat tax‑compensation scheme for non‑EU candidates"
+   ],
+   "essential": [
+    "Master’s degree in a relevant discipline (Civil Engineering, Materials Science, Chemistry, etc.)",
+    "Understanding of cement and concrete materials, preferably with high‑temperature research experience",
+    "Research‑driven mindset and ability to work across disciplines",
+    "Fluent spoken and written English (C1 level)",
+    "Motivation to engage in teaching and student supervision"
+   ],
+   "desirable": [
+    "Experience with machine‑learning methods applied to material science",
+    "Previous collaboration with industrial partners",
+    "Interest in developing numerical fire‑modelling tools"
+   ],
+   "how_to_apply": [
+    "Visit the official TU/e job page at the link provided",
+    "Create an account in the TU/e recruitment system",
+    "Upload a CV, a motivation letter, copies of diplomas and transcripts, and proof of English proficiency (IELTS/TOEFL score)",
+    "Submit the application online; the position is open until filled (rolling deadline)"
+   ],
+   "contact": "For further information, refer to the contact details on the official TU/e job page linked above.",
+   "notes": [
+    "International candidates must meet the English C1 requirement and may need a work permit; TU/e provides a Staff Immigration Team to assist.",
+    "The salary and benefits follow the Dutch Collective Labour Agreement for Universities; exact figures depend on the candidate’s experience within the scale P range.",
+    "All application documents must be submitted in English.",
+    "The official TU/e announcement is the definitive source for any updates or clarifications."
+   ]
+  },
+  "enriched": true,
+  "written_by": "groq:openai/gpt-oss-120b"
+ },
+ {
+  "title": "PhD in Chemistry – Luminescent Electricity Generating Objects (L.E.G.O.)",
+  "type": "PhD",
+  "institution": "Eindhoven University of Technology",
+  "department": "Department of Chemical Engineering & Chemistry",
+  "city": "Eindhoven",
+  "country": "Netherlands",
+  "region": "Europe",
+  "field": "Chemistry & Materials",
+  "funding": "€3,204 – €4,051 gross base salary per month (scale P) plus 8% holiday allowance and 8.3% year‑end bonus",
+  "duration": "4 years (full‑time)",
+  "deadline": "Rolling",
+  "posted": "2026-11-23",
+  "summary": "The project develops three‑dimensional, Lego‑like luminescent solar concentrator blocks that can generate electricity or drive chemical reactions using sunlight. The PhD candidate will design, fabricate and test modular plastic blocks with integrated perovskite photovoltaic cells and micro‑fluidic reactors, collaborating with industry partners and other research groups.",
+  "requirements": [
+   "Master’s degree in Chemistry, Physics or Mechanical Engineering",
+   "Fluent spoken and written English (C1)",
+   "Motivation to work in an interdisciplinary team and with industrial partners",
+   "Willingness to develop teaching skills and supervise students",
+   "Positive, innovative attitude and research‑oriented mindset"
+  ],
+  "official_url": "https://tue.varbi.com/en/what:job/jobID:993719/",
+  "source_url": "https://tue.varbi.com/what:rssfeed/",
+  "verified_on": "2026-12-12",
+  "auto": true,
+  "expires": "2027-01-07",
+  "added_on": "2026-12-12",
+  "id": "phd-in-chemistry-on-luminescent-electricity-generating-objects-l-e-g-o",
+  "link_ok": true,
+  "full": {
+   "about": "The research group Stimuli‑responsive Functional/Optical Materials and Devices (SFD/SOD) at TU/e focuses on advanced optical materials for sustainable energy applications. The L.E.G.O. project aims to create modular, click‑together plastic blocks that harvest sunlight via luminescent solar concentrators, convert it to electricity with edge‑mounted perovskite cells, and optionally drive micro‑flow chemistry. The work combines materials synthesis, injection‑moulded part design, optics, photovoltaics and microfluidics, and will involve collaboration with Prof. René Janssen’s lab, Block and Code (Canada), and Prof. Tim Noel (UvA). The PhD will also contribute to educational kits that demonstrate solar energy concepts to the public.",
+   "duties": [
+    "Design and fabricate injection‑moulded plastic blocks with integrated luminescent dyes",
+    "Integrate edge‑mounted perovskite photovoltaic cells and test electrical performance",
+    "Develop micro‑fluidic channels for sun‑driven chemical synthesis",
+    "Characterise optical, electrical and chemical properties of the prototypes",
+    "Collaborate with industrial partners and other academic groups",
+    "Participate in teaching activities (10‑15% of time) and supervise junior students"
+   ],
+   "team": "The SFD/SOD group is a diverse, international team within the Department of Chemical Engineering & Chemistry. It works closely with Prof. René Janssen’s laboratory, the Canadian company Block and Code, and Prof. Tim Noel at the University of Amsterdam. The environment is collaborative, with strong links to high‑tech industry in the Brainport Eindhoven region.",
+   "offer": [
+    "Salary according to Dutch university collective labour agreement (scale P) €3,204‑€4,051 gross per month",
+    "8% holiday allowance and 8.3% year‑end bonus",
+    "Pension scheme (ABP) with 70% employer contribution",
+    "Paid maternity/paternity leave, parental leave and other statutory benefits",
+    "29‑41 days annual leave (flexible hours)",
+    "Access to on‑campus childcare, sports centre, mental‑health platform OpenUp",
+    "Travel, home‑office and internet allowance",
+    "Support from a Staff Immigration Team and Expat tax scheme for international hires"
+   ],
+   "essential": [
+    "Master’s degree in a relevant field (Chemistry, Physics or Mechanical Engineering)",
+    "Fluent English (C1)",
+    "Research‑oriented mindset and ability to work interdisciplinary",
+    "Willingness to engage in teaching and student supervision"
+   ],
+   "desirable": [
+    "Experience with luminescent solar concentrators or perovskite photovoltaics",
+    "Knowledge of injection moulding or micro‑fluidic fabrication",
+    "Previous collaboration with industry partners"
+   ],
+   "how_to_apply": [
+    "Visit the official TU/e job page at the link provided",
+    "Create an account on the TU/e recruitment portal",
+    "Upload a CV, a motivation letter, copies of academic transcripts and proof of English proficiency",
+    "Submit the application before the deadline (if any) indicated on the portal"
+   ],
+   "contact": "For specific questions, refer to the contact information on the official TU/e job page (link above) or contact the SFD/SOD research group at Eindhoven University of Technology. The university’s HR department can also assist international applicants.",
+   "notes": [
+    "Applicants must be fluent in English (C1) as stated in the ad",
+    "International candidates can use the university’s Staff Immigration Team and Expat tax scheme",
+    "The official TU/e job page is the final source for application details and deadlines",
+    "The position is a full‑time PhD contract of four years, funded according to the Dutch university collective labour agreement"
+   ]
+  },
+  "enriched": true,
+  "written_by": "groq:openai/gpt-oss-120b"
+ },
+ {
+  "title": "PhD in Computer Architecture for Real‑Time Edge AI",
+  "type": "PhD",
+  "institution": "Eindhoven University of Technology",
+  "department": "Electrical Engineering – Electronic Systems group",
+  "city": "Eindhoven",
+  "country": "Netherlands",
+  "region": "Europe",
+  "field": "Computer Science & AI",
+  "funding": "Salary according to Dutch university collective agreement, scale P (€3,204–€4,051 gross per month) plus 8 % holiday allowance and 8.3 % year‑end bonus",
+  "duration": "Four‑year full‑time contract with a review after nine months",
+  "deadline": "Rolling",
+  "posted": "2026-11-23",
+  "summary": "The project aims to create new processor designs that let large AI models run on edge devices while meeting strict timing, power and memory limits. It is part of the FIND programme, a collaboration between Dutch universities, industry partners and research institutes.",
+  "requirements": [
+   "Master’s degree in Computer/Electrical Engineering, Embedded Systems or a related field",
+   "Solid knowledge of computer architecture, digital design and real‑time systems",
+   "Experience with hardware accelerators such as FPGAs, GPUs or SoCs",
+   "Ability to work in a multidisciplinary team and communicate in English (C1 level)"
+  ],
+  "official_url": "https://tue.varbi.com/en/what:job/jobID:994060/",
+  "source_url": "https://tue.varbi.com/what:rssfeed/",
+  "verified_on": "2026-12-12",
+  "auto": true,
+  "expires": "2027-01-07",
+  "added_on": "2026-12-12",
+  "id": "phd-in-computer-architecture-for-real-time-ai-at-the-edge-eindhoven-un",
+  "link_ok": true,
+  "full": {
+   "about": "The research belongs to the Electronic Systems group within the Electrical Engineering department of TU/e. The group focuses on design automation and embedded computing and hosts many professors, post‑docs and PhD candidates. The FIND initiative, funded by the Dutch government and industry, brings together five universities, eleven companies and two knowledge institutes to adapt foundation AI models for high‑tech Dutch industry. This PhD will concentrate on creating novel processor architectures that allow large AI models to operate predictably on edge hardware, addressing latency, energy use and memory pressure.\n\nThe work will involve joint optimisation of algorithms and hardware, exploring techniques such as token merging, sparsity handling and quantisation together with accelerator design. Prototypes will be built and tested together with a leading semiconductor‑manufacturing partner, demonstrating deterministic AI inference on embedded platforms used in sectors like health technology, smart industry and autonomous mobility.",
+   "duties": [
+    "Design and model new computer‑architecture concepts for real‑time AI inference on edge devices",
+    "Investigate co‑optimisation of model compression methods and hardware datapaths",
+    "Prototype and evaluate designs on platforms such as FPGAs, GPUs and near‑memory accelerators",
+    "Collaborate with industrial partners to validate solutions on real‑world workloads",
+    "Contribute to teaching activities (10‑15 % of time) and mentor junior students"
+   ],
+   "team": "The candidate will join the Electronic Systems group, which includes six full professors, three associate professors, several assistant professors, post‑docs and around forty PhD/EngD researchers. The project is closely linked with ASMPT, a global supplier of semiconductor‑manufacturing equipment, providing access to industrial use cases and hardware platforms.",
+   "offer": [
+    "Full‑time employment for four years under the Dutch university collective labour agreement",
+    "Base salary on scale P (€3,204–€4,051 gross per month) plus statutory holiday pay and year‑end bonus",
+    "Pension scheme (ABP) with 70 % employer contribution",
+    "Generous leave (29 days standard, up to 41 days with flexible hours)",
+    "Access to on‑campus childcare, sports centre, mental‑health support and commuting allowance",
+    "Support from a dedicated staff‑immigration team and an expatriate tax‑compensation scheme"
+   ],
+   "essential": [
+    "Master’s degree in a relevant engineering discipline",
+    "Strong background in computer architecture and digital design",
+    "Hands‑on experience with hardware acceleration technologies",
+    "Proficiency in English (C1) for both spoken and written communication"
+   ],
+   "desirable": [
+    "Familiarity with deep‑learning frameworks such as PyTorch or TensorFlow",
+    "Experience in low‑power design or hardware‑software co‑design",
+    "Interest in teaching and supervising students"
+   ],
+   "how_to_apply": [
+    "Visit the official TU/e job page linked above",
+    "Submit the application through the online portal",
+    "Provide a curriculum vitae, a motivation letter, academic transcripts and references as requested on the site",
+    "Observe the deadline indicated on the portal (if any); otherwise applications are considered on a rolling basis"
+   ],
+   "contact": "For further information, reach out to the Electronic Systems group at TU/e; the specific contact details are available on the official job page.",
+   "notes": [
+    "English at C1 level is required; all documentation and communication will be in English.",
+    "International candidates can use the university’s staff‑immigration service and may benefit from the Expat tax scheme.",
+    "Visa and work‑permit eligibility follow Dutch regulations; the university will assist with the necessary paperwork.",
+    "The official TU/e job posting is the final source for any updates or changes."
+   ]
+  },
+  "enriched": true,
+  "written_by": "groq:openai/gpt-oss-120b"
+ },
+ {
+  "title": "PhD Reliability Assessment of Failure Modes in Reclaimed Steel Structures",
+  "type": "PhD",
+  "institution": "Eindhoven University of Technology",
+  "department": "",
+  "city": "",
+  "country": "Netherlands",
+  "region": "Europe",
+  "field": "Computer Science & AI",
+  "funding": "See official announcement",
+  "duration": "Not stated",
+  "deadline": "Rolling",
+  "posted": "2026-11-19",
+  "summary": "A doctoral opportunity at Eindhoven University of Technology on the topic \"PhD Reliability Assessment of Failure Modes in Reclaimed Steel Structures\". Funding, eligibility and how to apply are set out in the official announcement, so read it in full before applying.",
+  "requirements": [],
+  "official_url": "https://tue.varbi.com/en/what:job/jobID:992846/",
+  "source_url": "https://tue.varbi.com/what:rssfeed/",
+  "verified_on": "2026-12-12",
+  "auto": true,
+  "needs_summary": true,
+  "expires": "2027-01-03",
+  "added_on": "2026-12-12",
+  "id": "phd-reliability-assessment-of-failure-modes-in-reclaimed-steel-structu",
+  "link_ok": true,
+  "write_tries": 1
+ },
+ {
+  "title": "Postdoctoral Researcher on Hydration Reactions in Cement‑Slag Systems",
+  "type": "Postdoc",
+  "institution": "Eindhoven University of Technology",
+  "department": "Building Materials group, TU/e",
+  "city": "Eindhoven",
+  "country": "Netherlands",
+  "region": "Europe",
+  "field": "Engineering",
+  "funding": "€4,422‑€5,760 gross base salary per month (scale 10, step 4‑5) plus 8% holiday allowance and 8.3% year‑end bonus",
+  "duration": "2 years",
+  "deadline": "Rolling",
+  "posted": "2026-11-19",
+  "summary": "The position supports experimental work on how future steel‑making slags interact with cement, aiming to develop circular building materials. It is part of the M2i SLAK project, a collaboration between TU/e and several industry partners, and includes supervision of PhD candidates and opportunities for conferences.",
+  "requirements": [
+   "PhD in materials science, engineering, geology, chemistry or related field",
+   "Strong experimental skills and experience with material characterisation",
+   "Ability to work independently and communicate in English",
+   "Motivation for circular‑economy research"
+  ],
+  "official_url": "https://tue.varbi.com/en/what:job/jobID:993020/",
+  "source_url": "https://tue.varbi.com/what:rssfeed/",
+  "verified_on": "2026-12-12",
+  "auto": true,
+  "expires": "2027-01-03",
+  "added_on": "2026-12-12",
+  "id": "postdoc-in-fundamentals-of-hydration-reactions-in-cement-ferrous-slag",
+  "link_ok": true,
+  "full": {
+   "about": "The postdoc will design and perform laboratory experiments that monitor the hydration of cement‑slag mixtures. Techniques such as quantitative X‑ray diffraction, isothermal calorimetry, ion‑selective electrodes and fluid extraction will be used to track reaction progress. Results will feed a parallel modelling effort carried out by another postdoctoral researcher.\n\nThe role is embedded in the Building Materials group, which hosts around twenty PhD students, two postdocs and several professors. The group operates a modern laboratory shared with the Departments of Chemical Engineering, Chemistry and Mechanical Engineering, and works closely with industry partners like Tata Steel, Heidelberg Materials, ECOCEM and Pelt & Hooykaas.\n\nIn addition to experimental work, the postdoc will co‑supervise three PhD students, contribute to project meetings with industry, and present findings at conferences. The position offers a full‑time contract for two years, with a salary aligned to the Dutch university collective agreement and a comprehensive benefits package.",
+   "duties": [
+    "Plan and execute hydration experiments on cement‑slag systems",
+    "Collect and analyse data using Q‑XRD, calorimetry, ion‑selective electrodes and related methods",
+    "Collaborate with the modelling postdoc to integrate experimental results",
+    "Supervise and mentor three PhD students",
+    "Prepare reports, scientific papers and conference presentations"
+   ],
+   "team": "The Building Materials group consists of roughly 20 PhD candidates, two postdoctoral researchers, one assistant professor, two associate professors and two full professors. The group focuses on sustainable, safe and circular construction materials and benefits from state‑of‑the‑art testing facilities that are also used by the neighbouring chemical‑engineering and mechanical‑engineering departments.",
+   "offer": [
+    "Salary: €4,422‑€5,760 gross per month (scale 10)",
+    "Contract: full‑time, 2‑year fixed term",
+    "Start: as agreed with the candidate, typically soon after the hiring decision",
+    "Benefits: 8% holiday allowance, 8.3% year‑end bonus, up to 41 vacation days, ABP pension (TU/e pays 70%), training programmes, on‑campus childcare, sports centre access, mental‑health support via OpenUp, parental leave, commuting allowance, relocation assistance, Expat tax scheme"
+   ],
+   "essential": [
+    "PhD degree in a relevant discipline",
+    "Proven experimental skills with cement, slag or related materials",
+    "Fluent written and spoken English"
+   ],
+   "desirable": [
+    "Experience with XRD, XRF, SEM, FTIR or mechanical testing",
+    "Background in thermodynamic modelling of fluid phases",
+    "Previous postdoctoral or research staff experience",
+    "Record of publications and conference talks",
+    "Leadership or teaching experience"
+   ],
+   "how_to_apply": [
+    "Visit the official link and follow the online application procedure",
+    "Upload a CV, a motivation letter highlighting relevant experience, proof of English proficiency and copies of the PhD diploma",
+    "Provide a list of publications and any relevant certificates",
+    "Submit the application before the deadline (if not stated, apply as soon as possible)"
+   ],
+   "contact": "For questions, refer to the contact information on the TU/e job page linked above (HR or project coordinator email provided there)",
+   "notes": [
+    "English proficiency must be demonstrated through certificates, coursework or English‑language publications",
+    "International candidates can use the university’s Staff Immigration Team and may benefit from the Expat tax scheme and relocation allowance",
+    "The salary follows the Dutch university collective agreement; exact amount depends on step within scale 10",
+    "All details on employment conditions are final on the official TU/e website"
+   ]
+  },
+  "enriched": true,
+  "written_by": "groq:openai/gpt-oss-120b"
+ },
+ {
+  "title": "Postdoctoral Researcher – Hydration Reactions in Cement‑Ferrous Slag Systems (Fluid‑Phase Modelling)",
+  "type": "Postdoc",
+  "institution": "Eindhoven University of Technology",
+  "department": "Building Materials group, TU/e",
+  "city": "Eindhoven",
+  "country": "Netherlands",
+  "region": "Europe",
+  "field": "Engineering",
+  "funding": "€4,422–€5,760 gross base per month (scale 10, step 4) plus 8% holiday allowance and 8.3% year‑end bonus",
+  "duration": "2 years full‑time",
+  "deadline": "Rolling",
+  "posted": "2026-11-19",
+  "summary": "The position supports the transition to carbon‑neutral steelmaking by studying how future slags can be used in cement and concrete. It combines laboratory data with thermodynamic software to understand slag reactivity, and includes supervision of three PhD candidates.",
+  "requirements": [
+   "PhD in material science, chemistry, geology, engineering or a related field",
+   "Experience with modelling fluid‑solid phase equilibria (e.g., GEMS, FactSage, EQ3, PHREEQC)",
+   "Ability to work independently and communicate well in an international team",
+   "Proficiency in English, both written and spoken",
+   "Capability to supervise and mentor PhD students"
+  ],
+  "official_url": "https://tue.varbi.com/en/what:job/jobID:993022/",
+  "source_url": "https://tue.varbi.com/what:rssfeed/",
+  "verified_on": "2026-12-12",
+  "auto": true,
+  "expires": "2027-01-03",
+  "added_on": "2026-12-12",
+  "id": "postdoc-in-fundamentals-of-hydration-reactions-in-cement-ferrous-slag-914",
+  "link_ok": true,
+  "full": {
+   "about": "The project is part of the Materials Innovation Institute (M2i) SLAK programme, a collaboration between TU/e and industry partners such as Tata Steel IJmuiden, Heidelberg Materials, ECOCEM and Pelt & Hooykaas. Its goal is to explore new types of slag that will become available as the steel and cement sectors move toward the European Green Deal targets. The postdoctoral researcher will interpret experimental results using thermodynamic equilibrium software, expand the modelling tools, and help build a fundamental understanding of slag chemistry in cementitious systems.\n\nThe successful candidate will join the Building Materials group, which hosts around twenty PhD students, two postdocs, and several professors. The group operates a modern laboratory for physical, chemical, mechanical and environmental testing, and collaborates closely with the Departments of Chemical Engineering, Chemistry and Mechanical Engineering. Regular interaction with industry partners and opportunities to present at conferences are integral parts of the role.",
+   "duties": [
+    "Interpret lab data on slag‑cement reactions through phase‑equilibrium modelling",
+    "Develop and adapt software tools such as GEMS, FactSage, EQ3, PHREEQC",
+    "Collaborate with a second postdoc who conducts the experimental work",
+    "Supervise three PhD students involved in the SLAK project",
+    "Participate in meetings with industry partners and present findings at conferences"
+   ],
+   "team": "You will work alongside a second postdoc focused on experiments, three PhD candidates already hired for the SLAK project, and a multidisciplinary faculty team that includes assistant, associate and full professors. The group’s close ties to industry and other research institutes provide a vibrant, international environment.\n\nThe university offers a staff immigration team to assist non‑EU researchers, as well as extensive training, childcare, sports facilities and mental‑health support.\n",
+   "offer": [
+    "Salary according to the Dutch university collective agreement (scale 10, step 4): €4,422–€5,760 gross per month",
+    "Full‑time 2‑year contract with 8% holiday allowance and 8.3% year‑end bonus",
+    "Flexible working hours (standard 29 days leave, up to 41 days with a 2‑hour weekly increase)",
+    "Pension contribution (TU/e pays 70%)",
+    "Access to training programmes, on‑campus childcare, sports centre, mental‑health platform and parental leave benefits"
+   ],
+   "essential": [
+    "PhD degree in a relevant discipline",
+    "Proven experience with thermodynamic or phase‑equilibrium modelling",
+    "Strong written and spoken English",
+    "Ability to work independently and within a multicultural team",
+    "Experience supervising students or junior researchers"
+   ],
+   "desirable": [
+    "Background in building or geological materials",
+    "Hands‑on experience with techniques such as XRD, XRF, SEM, FTIR, ion‑selective electrodes",
+    "Previous postdoctoral or staff‑member experience",
+    "Record of publications and conference presentations",
+    "Leadership or teaching experience"
+   ],
+   "how_to_apply": [
+    "Prepare a CV, a motivation letter, a list of publications, proof of English proficiency and copies of your PhD diploma",
+    "Submit the complete application through the TU/e job portal (link provided above) before the advertised deadline or as soon as possible, since the posting is rolling",
+    "Ensure all documents are in English and clearly indicate your eligibility to work in the Netherlands",
+    "If you have questions, use the contact information on the official job page"
+   ],
+   "contact": "For further information, refer to the official TU/e job posting at the link above or contact the TU/e Postdoc Office via the university’s HR portal",
+   "notes": [
+    "Applicants must hold a PhD (or equivalent Doctor title) to be considered",
+    "A high level of English is required; provide certificates, coursework or published papers as evidence",
+    "International candidates can receive assistance from the university’s Staff Immigration Team and may be eligible for the Expat tax scheme and relocation allowance",
+    "The official TU/e job page contains the final and authoritative details; always verify there before applying"
+   ]
+  },
+  "enriched": true,
+  "written_by": "groq:openai/gpt-oss-120b"
+ },
+ {
+  "title": "Postdoctoral researcher in CFD of oxidation catalysts for maritime methanol engines",
+  "type": "Postdoc",
+  "institution": "Eindhoven University of Technology",
+  "department": "Power & Flow, Department of Mechanical Engineering",
+  "city": "Eindhoven",
+  "country": "Netherlands",
+  "region": "Europe",
+  "field": "Engineering",
+  "funding": "€4,422–€5,760 gross base salary per month (scale 10, step 4) plus 8% holiday allowance and 8.3% year‑end bonus",
+  "duration": "1 year (full‑time)",
+  "deadline": "Rolling",
+  "posted": "2026-11-17",
+  "summary": "The university seeks a post‑doctoral researcher to develop multi‑scale CFD models of a new oxidation catalyst that reduces methanol and formaldehyde emissions from maritime engines. The work combines catalyst‑scale flow, transport, and surface chemistry to guide design of greener marine propulsion systems.",
+  "requirements": [
+   "PhD in Mechanical or Chemical Engineering or related field",
+   "Strong knowledge of fluid dynamics and reaction kinetics",
+   "Record of publications in reputable journals or conferences",
+   "Proficiency in English, both written and spoken",
+   "Ability to work with industry and academic partners"
+  ],
+  "official_url": "https://tue.varbi.com/en/what:job/jobID:992039/",
+  "source_url": "https://tue.varbi.com/what:rssfeed/",
+  "verified_on": "2026-12-12",
+  "auto": true,
+  "expires": "2027-01-01",
+  "added_on": "2026-12-12",
+  "id": "postdoc-in-computational-fluid-dynamics-of-oxidation-catalyst-for-mari",
+  "link_ok": true,
+  "full": {
+   "about": "The Power & Flow group at TU/e focuses on clean combustion and process technologies, aiming to meet rising energy needs while reducing emissions. One of its main themes is the use of sustainable fuels such as green methanol in ship engines. The project targets the development of an advanced oxidation catalyst that can efficiently remove unburned methanol and formaldehyde from exhaust gases.\n\nThe successful candidate will join an interdisciplinary team of engineers and scientists, collaborate with industrial partners, and contribute to a high‑impact research line that supports the decarbonisation of maritime transport.",
+   "duties": [
+    "Create detailed CFD models that link catalyst‑scale flow with surface chemistry",
+    "Simulate reacting flows and transport processes using software such as CONVERGE, STAR‑CCM+, ANSYS Fluent or OpenFOAM",
+    "Analyse simulation results to provide design recommendations for next‑generation catalysts",
+    "Collaborate with industry experts and academic colleagues to validate models",
+    "Prepare scientific publications and present findings at conferences"
+   ],
+   "team": "The Power & Flow section belongs to the Mechanical Engineering department and works closely with other groups focusing on combustion, fuels and environmental technologies. Researchers in the team have strong ties to high‑tech companies in the Brainport region, offering a vibrant mix of academic and industrial perspectives.",
+   "offer": [
+    "Salary according to Dutch university collective agreement (scale 10, €4,422–€5,760 gross per month)",
+    "8 % holiday allowance and 8.3 % year‑end bonus",
+    "Standard 29 days of paid leave, extendable to 41 days with flexible hours",
+    "Pension contribution (TU/e pays 70 % of premium)",
+    "Access to training, sports centre, childcare, mental‑health support and relocation assistance"
+   ],
+   "essential": [
+    "PhD in a relevant engineering discipline",
+    "Experience with CFD of reacting flows or catalytic systems",
+    "Solid background in fluid dynamics and reaction kinetics",
+    "Published research in top venues",
+    "Fluent English communication skills"
+   ],
+   "desirable": [
+    "Hands‑on use of CONVERGE, STAR‑CCM+, ANSYS Fluent or OpenFOAM",
+    "Experience working with industry partners",
+    "Leadership or project coordination experience"
+   ],
+   "how_to_apply": [
+    "Submit the application via the online apply button on the official job page",
+    "Upload a cover letter explaining motivation and fit",
+    "Upload a CV with a full publication list and contact details for three references",
+    "Provide up to five self‑selected best publications",
+    "Make sure all documents are complete; incomplete applications may be rejected",
+    "Application deadline is open until the position is filled"
+   ],
+   "contact": "Hiring manager: Dr. ir. Xander Seykens (X.L.J.Seykens@tue.nl). General HR queries: hrservices.me@tue.nl",
+   "notes": [
+    "The position is open to international candidates; TU/e offers immigration support and an expat tax scheme",
+    "English is the required working language; no other language is mentioned",
+    "Salary follows the Dutch university collective agreement; exact amount depends on step within scale 10",
+    "The official university page is the final source for any updates or changes"
+   ]
+  },
+  "enriched": true,
+  "written_by": "groq:openai/gpt-oss-120b"
+ },
+ {
+  "title": "PhD on Intelligent Gate Drivers for Silicon‑Carbide Power Semiconductors",
+  "type": "PhD",
+  "institution": "Eindhoven University of Technology",
+  "department": "Electrical Engineering",
+  "city": "Eindhoven",
+  "country": "Netherlands",
+  "region": "Europe",
+  "field": "Engineering",
+  "funding": "€3,204–€4,051 gross base salary per month (scale P, plus 8% holiday allowance and 8.3% year‑end bonus)",
+  "duration": "4 years (full‑time)",
+  "deadline": "Rolling",
+  "posted": "2026-11-16",
+  "summary": "The project aims to embed real‑time models and intelligence into gate drivers for silicon‑carbide power devices, supporting the transition to renewable energy and electric transport. The PhD candidate will develop models, sensor networks, wireless links and a prototype driver, working within the ERC‑funded PELCom consortium at TU/e.",
+  "requirements": [
+   "Master’s degree in power electronics or electrical engineering with a focus on power electronics",
+   "Strong interest in SiC devices, gate drivers and real‑time modelling",
+   "Experience with simulation tools such as MATLAB/Simulink, PLECS or SPICE",
+   "Good command of English (C1 level) and ability to work independently"
+  ],
+  "official_url": "https://tue.varbi.com/en/what:job/jobID:991163/",
+  "source_url": "https://tue.varbi.com/what:rssfeed/",
+  "verified_on": "2026-12-12",
+  "auto": true,
+  "expires": "2026-12-31",
+  "added_on": "2026-12-12",
+  "id": "phd-in-intelligent-gate-drivers-for-silicon-carbide-power-semiconducto",
+  "link_ok": true,
+  "full": {
+   "about": "The position belongs to the ERC‑funded Power Electronics As Edge Computing Grid Components (PELCom) project, which seeks to turn SiC‑based converters into smart, data‑processing units. You will be a member of the Electromechanics and Power Electronics (EPE) group in the Department of Electrical Engineering, supervised by Prof. Dimosthenis Peftitsis. Your work will combine modelling, embedded hardware design and experimental validation to create an intelligent active gate driver that can sense, compute and adapt its switching behaviour on‑chip.\n\nThe research team includes several PhD students working on related power‑electronics topics, offering a collaborative environment and regular exchanges with industrial partners. Your contributions will help improve the efficiency and reliability of power converters that are essential for renewable‑energy integration and electric‑vehicle charging.",
+   "duties": [
+    "Create electrical, thermal and reliability models suitable for real‑time execution on platforms such as FPGAs or DSPs",
+    "Design a minimal sensor suite and determine which signals are needed for model fitting",
+    "Develop a wireless communication protocol linking the smart gate driver to the main converter controller",
+    "Build and test a prototype intelligent gate driver with embedded real‑time algorithms"
+   ],
+   "team": "The EPE group hosts a diverse set of researchers, including PhD candidates, post‑docs and senior staff, all focusing on power‑electronics, control and embedded systems. Collaboration with the broader PELCom consortium and industry partners is encouraged, providing opportunities for joint publications and technology transfer.",
+   "offer": [
+    "Salary according to Dutch university collective agreement (scale P, €3,204–€4,051 gross per month)",
+    "Full‑time contract for four years with a nine‑month interim review",
+    "Benefits: 8% holiday allowance, 8.3% year‑end bonus, pension scheme, generous leave, childcare facilities, sports centre access, mental‑health support, commuting allowance and Expat tax scheme"
+   ],
+   "essential": [
+    "Master’s degree in a relevant field",
+    "Interest in SiC power devices and gate‑driver technology",
+    "Proficiency with circuit simulation tools",
+    "Fluent written and spoken English"
+   ],
+   "desirable": [
+    "Hands‑on lab experience with power‑electronics prototypes",
+    "Knowledge of PCB design, analogue/digital circuits",
+    "Programming experience on FPGA or DSP platforms",
+    "Experience in embedded algorithm development"
+   ],
+   "how_to_apply": [
+    "Prepare a CV, a motivation letter and copies of diplomas/transcripts",
+    "Submit the documents through the TU/e online recruitment portal (link above)",
+    "The application deadline is not fixed; submissions are accepted on a rolling basis"
+   ],
+   "contact": "For questions, email the recruitment team at recruitment@tue.nl or contact Prof. Dimosthenis Peftitsis (dimosthenis.peftitsis@tue.nl).",
+   "notes": [
+    "The position is open to international candidates; a work‑permit will be arranged by the university’s Staff Immigration Team",
+    "English proficiency at C1 level is required; no additional language is mentioned",
+    "All official details are on the university’s recruitment page; refer to it for the final terms"
+   ]
+  },
+  "enriched": true,
+  "written_by": "groq:openai/gpt-oss-120b"
+ },
+ {
+  "title": "PhD in Information Theory (Electrical Engineering)",
+  "type": "PhD",
+  "institution": "Eindhoven University of Technology (TU/e)",
+  "department": "Electrical Engineering (EE) Department",
+  "city": "Eindhoven",
+  "country": "Netherlands",
+  "region": "Europe",
+  "field": "Engineering",
+  "funding": "€3,204–€4,051 gross base salary per month (scale P) plus 8% holiday allowance and 8.3% year‑end bonus",
+  "duration": "4 years",
+  "deadline": "Rolling",
+  "posted": "2026-11-09",
+  "summary": "The TU/e ICT Lab seeks a PhD researcher to study the information‑theoretic foundations of sensing systems, focusing on robustness and security. The four‑year, full‑time position is funded by an NWO Vidi grant and supervised by Dr. Hamdi Joudeh.",
+  "requirements": [
+   "MSc in Electrical Engineering or a closely related field",
+   "Strong interest in information theory (Shannon or network)",
+   "Solid mathematical background in probability and statistics",
+   "Coursework or research experience in information theory",
+   "English proficiency at C1 level"
+  ],
+  "official_url": "https://tue.varbi.com/en/what:job/jobID:988634/",
+  "source_url": "https://tue.varbi.com/what:rssfeed/",
+  "verified_on": "2026-12-12",
+  "auto": true,
+  "expires": "2026-12-24",
+  "added_on": "2026-12-12",
+  "id": "phd-in-information-theory-eindhoven-university-of-technology",
+  "link_ok": true,
+  "full": {
+   "about": "The Information and Communication Theory (ICT) Lab within the Electrical Engineering Department at Eindhoven University of Technology offers a four‑year PhD position. The research is part of an NWO Vidi grant led by Dr. Hamdi Joudeh and aims to define fundamental performance limits for sensing systems, with an emphasis on robustness and security. The candidate will help develop theoretical models, derive trade‑offs, and propose design principles for future sensing technologies. In addition to research, the PhD student will take part in teaching activities and contribute to the lab’s collaborative environment.",
+   "duties": [
+    "Conduct original research on information‑theoretic aspects of sensing systems",
+    "Derive performance limits and trade‑offs under robustness and security constraints",
+    "Collaborate closely with the PI and other lab members",
+    "Participate in teaching (10‑15% of workload) and supervise students where needed",
+    "Publish results in peer‑reviewed journals and present at conferences"
+   ],
+   "team": "The ICT Lab is an interdisciplinary group that combines expertise in information theory, signal processing, and communications. Dr. Hamdi Joudeh, an associate professor, leads the team and works closely with industry partners in the Brainport region. The lab benefits from a vibrant international community of PhD candidates, postdocs, and senior researchers.",
+   "offer": [
+    "Salary: €3,204–€4,051 gross base per month (scale P)",
+    "Contract: Full‑time, 4‑year appointment with a nine‑month interim review",
+    "Start: As soon as possible after recruitment",
+    "Benefits: 8% holiday allowance, 8.3% year‑end bonus, pension scheme (ABP) with 70% employer contribution, generous leave (29–41 days), childcare facilities, sports centre access, mental‑health support (OpenUp), commuting and home‑office allowance, staff immigration team and Expat tax scheme"
+   ],
+   "essential": [
+    "MSc degree in Electrical Engineering or related discipline",
+    "Strong mathematical background (probability, statistics)",
+    "Coursework or research experience in information theory",
+    "Interest in robustness and security of sensing systems",
+    "English C1 proficiency"
+   ],
+   "desirable": [
+    "Knowledge of statistical signal processing or radar processing",
+    "Experience with programming languages used in research (e.g., MATLAB, Python)"
+   ],
+   "how_to_apply": [
+    "Prepare a detailed CV",
+    "Write a brief cover letter stating motivation and suitability",
+    "Attach copies of diplomas, transcripts, MSc thesis and any relevant papers",
+    "Provide contact details of two references",
+    "Submit all documents via the online apply button on the official link before the deadline (rolling)"
+   ],
+   "contact": "Dr. Hamdi Joudeh (Associate Professor) – h.joudeh@tue.nl; HR inquiries – HRServices.ee@tue.nl",
+   "notes": [
+    "The position is open to international candidates; TU/e provides a staff immigration team and an Expat tax compensation scheme",
+    "English language proficiency at C1 level is required for both research and teaching duties",
+    "Visa and residence permit procedures are handled by the university’s immigration office – applicants should consult the official TU/e website for exact requirements",
+    "All official details (salary, contract, start date) are confirmed on the university’s announcement page"
+   ]
+  },
+  "enriched": true,
+  "written_by": "groq:openai/gpt-oss-120b"
+ },
+ {
+  "title": "Postdoctoral researcher in information theory at Eindhoven University of Technology",
+  "type": "Postdoc",
+  "institution": "Eindhoven University of Technology",
+  "department": "Electrical Engineering",
+  "city": "Eindhoven",
+  "country": "Netherlands",
+  "region": "Europe",
+  "field": "Engineering",
+  "funding": "€4,422–€5,760 gross base salary per month (scale 10, step 4)",
+  "duration": "2 years",
+  "deadline": "Rolling",
+  "posted": "2026-11-09",
+  "summary": "The university seeks a post‑doctoral researcher to study the theoretical limits of sensing systems, focusing on robustness and security. The role is funded by an NWO Vidi grant, lasts two years, and offers a competitive Dutch university salary.",
+  "requirements": [
+   "PhD in Electrical Engineering or a closely related discipline",
+   "Research background in information theory (Shannon or network)",
+   "Strong record of peer‑reviewed publications",
+   "Good command of written and spoken English",
+   "Ability to work independently"
+  ],
+  "official_url": "https://tue.varbi.com/en/what:job/jobID:988671/",
+  "source_url": "https://tue.varbi.com/what:rssfeed/",
+  "verified_on": "2026-12-12",
+  "auto": true,
+  "expires": "2026-12-24",
+  "added_on": "2026-12-12",
+  "id": "postdoc-in-information-theory-eindhoven-university-of-technology",
+  "link_ok": true,
+  "full": {
+   "about": "The Information and Communication Theory (ICT) Lab in the Electrical Engineering department will host a new post‑doctoral researcher. The position is part of a project financed by the Dutch Research Council (NWO) under a Vidi grant. The research aims to uncover fundamental performance limits and trade‑offs for sensing technologies, with particular attention to making them robust and secure. The exact research topic will be shaped together with the principal investigator, Dr. Hamdi Joudeh, based on the candidate’s expertise and interests.\n\nThe successful applicant will develop an independent research line while collaborating closely with the PI and other members of the ICT Lab. The environment is interdisciplinary, situated on a green campus in the high‑tech Brainport region, and offers access to a broad international network of researchers and industry partners.",
+   "duties": [
+    "Conduct original research on information‑theoretic aspects of sensing systems",
+    "Derive performance bounds and design guidelines for robust and secure sensing",
+    "Publish results in top‑tier journals and conferences",
+    "Present findings within the lab and at external meetings",
+    "Contribute to the lab’s scientific activities and mentor junior members"
+   ],
+   "team": "The ICT Lab is led by Associate Professor Hamdi Joudeh and includes several PhD candidates, post‑docs, and research engineers. The group works on topics ranging from communication theory to signal processing and collaborates with industry partners in the Brainport ecosystem. The new post‑doc will become an integral part of this vibrant research community.",
+   "offer": [
+    "Salary according to Dutch university collective agreement (scale 10, €4,422–€5,760 gross per month)",
+    "8 % holiday allowance and 8.3 % year‑end bonus",
+    "Standard 29 days of leave, extendable to 41 days with flexible hours",
+    "Pension scheme (TU/e pays 70 % of premium)",
+    "Access to training programmes, on‑campus childcare, sports centre, mental‑health support, and parental‑leave benefits",
+    "Relocation assistance, tax‑compensation (Expat Scheme) and immigration support for international hires"
+   ],
+   "essential": [
+    "PhD in Electrical Engineering or related field",
+    "Experience in information theory research",
+    "Publication record in reputable journals or conferences",
+    "Fluency in English (both written and spoken)",
+    "Demonstrated research independence"
+   ],
+   "desirable": [
+    "Knowledge of statistical signal processing or radar techniques",
+    "Experience with secure communication systems",
+    "Familiarity with Dutch research funding landscape"
+   ],
+   "how_to_apply": [
+    "Submit the application through the online ‘apply’ button on the official job page",
+    "Upload a detailed CV, a short motivation letter, copies of diplomas and transcripts, and contact details of two referees",
+    "Ensure all documents are complete; incomplete applications may be rejected",
+    "Application will be screened promptly after submission",
+    "The position starts as soon as possible after recruitment"
+   ],
+   "contact": "For questions about the research project, email Dr. Hamdi Joudeh at h.joudeh@tue.nl. For administrative queries, contact HR at HRServices.ee@tue.nl.",
+   "notes": [
+    "The posting does not specify a fixed deadline; applications are accepted on a rolling basis",
+    "English is the required working language; no other language proficiency is mentioned",
+    "International candidates can rely on the university’s Staff Immigration Team for visa support",
+    "All official terms (salary, benefits, start date) are defined on the university’s career page and take precedence over this summary"
+   ]
+  },
+  "enriched": true,
+  "written_by": "groq:openai/gpt-oss-120b"
+ },
+ {
+  "title": "PhD in Sustainable PFAS‑Free Polymer Synthesis for High‑Performance Applications",
+  "type": "PhD",
+  "institution": "Eindhoven University of Technology",
+  "department": "Department of Chemical Engineering and Chemistry",
+  "city": "Eindhoven",
+  "country": "Netherlands",
+  "region": "Europe",
+  "field": "Chemistry & Materials",
+  "funding": "€3,204–€4,051 gross base salary per month (scale P) plus 8% holiday allowance and 8.3% year‑end bonus",
+  "duration": "4 years full‑time",
+  "deadline": "Rolling",
+  "posted": "2026-11-04",
+  "summary": "The project aims to create new fluorine‑free thermoplastic polymers that match the performance of PFAS‑based materials while being environmentally sustainable. The PhD candidate will design, synthesize, and thoroughly characterize novel polymer architectures in a collaborative, international setting at TU/e.",
+  "requirements": [
+   "BSc and MSc in Chemistry with strong organic or polymer chemistry background",
+   "Experience in synthesis and characterization of organic molecules or polymers",
+   "Excellent written and spoken English",
+   "Strong analytical, problem‑solving and creative skills"
+  ],
+  "official_url": "https://tue.varbi.com/en/what:job/jobID:987064/",
+  "source_url": "https://tue.varbi.com/what:rssfeed/",
+  "verified_on": "2026-12-12",
+  "auto": true,
+  "expires": "2026-12-19",
+  "added_on": "2026-12-12",
+  "id": "phd-in-synthesis-of-sustainable-pfas-free-polymers-for-high-performanc",
+  "link_ok": true,
+  "full": {
+   "about": "The research tackles the urgent need to replace PFAS in high‑performance applications such as automotive, aerospace and sealing systems. By exploring how molecular architecture and surface segregation influence surface energy, thermal stability and mechanical strength, the project will generate fundamental design rules for sustainable thermoplastics. The work will be performed in the Polymer Performance Materials group, part of the Institute for Complex Molecular Systems, and is embedded in the HARFF project funded by the Dutch Polymer Institute.\n\nThe PhD candidate will work under Prof. Željko Tomović and Dr. Catarina Esteves, collaborating with industrial partners Envalior, SKF, Teijin Aramid and SABIC Specialties. The environment combines scientific curiosity with a hands‑on approach, offering personal guidance while encouraging independent ideas.\n\nThe position starts on 1 January 2027 and includes a four‑year full‑time contract with an intermediate assessment after nine months. Teaching duties account for 10‑15 % of the workload.\n\nTU/e provides a green campus, modern facilities, extensive training, childcare, sports centre access, mental‑health support and a dedicated Staff Immigration Team for international hires.",
+   "duties": [
+    "Design and synthesize novel fluorine‑free polymer architectures",
+    "Characterize polymers using chemical, structural, thermal, rheological and mechanical methods",
+    "Investigate surface and interfacial properties to achieve low surface energy",
+    "Analyse structure‑property relationships and develop design principles",
+    "Present results to academic and industrial partners"
+   ],
+   "team": "You will join a multidisciplinary team of polymer chemists, chemical engineers and material scientists within the Department of Chemical Engineering and Chemistry. The broader Institute for Complex Molecular Systems links researchers across polymer science, offering a vibrant, international community.\n\nIndustrial partners from Envalior, SKF, Teijin Aramid and SABIC Specialties provide application‑driven perspectives and potential future collaborations.",
+   "offer": [
+    "Salary: €3,204–€4,051 gross base per month (scale P)",
+    "Contract: 4‑year full‑time PhD appointment with 9‑month interim review",
+    "Start date: 1 January 2027",
+    "Benefits: 8% holiday allowance, 8.3% year‑end bonus, pension (ABP) with 70% employer contribution, generous leave, childcare, sports centre access, mental‑health support, commuting/remote‑work allowance, Expat tax scheme"
+   ],
+   "essential": [
+    "BSc + MSc in Chemistry (organic or polymer focus)",
+    "Proven experience in synthesis and characterization of organic molecules or polymers",
+    "Fluent English (oral and written)"
+   ],
+   "desirable": [
+    "Interest in application‑oriented research",
+    "Team‑spirit and enjoyment of international, collaborative environments",
+    "Scientific presentation and writing skills"
+   ],
+   "how_to_apply": [
+    "Submit your application through the TU/e job portal (link above)",
+    "Upload a CV, cover letter explaining motivation and fit, copies of academic transcripts and degree certificates",
+    "Provide a short scientific writing sample (as requested in the selection process)",
+    "Application deadline is not specified; apply as soon as possible"
+   ],
+   "contact": "For further information, contact the Polymer Performance Materials group at TU/e (contact details are provided on the official job page).",
+   "notes": [
+    "The position is open to international candidates; TU/e offers a Staff Immigration Team and an Expat tax compensation scheme",
+    "English proficiency is required; no other language is mentioned",
+    "Eligibility follows Dutch university PhD regulations; the official TU/e page contains the final details"
+   ]
+  },
+  "enriched": true,
+  "written_by": "groq:openai/gpt-oss-120b"
+ },
+ {
+  "title": "Postdoctoral Researcher, Mathematical Modelling, Computational Neuroscience and Biomedical Imaging",
+  "type": "Postdoc",
+  "institution": "St. Petersburg State University of Economics and Finance",
+  "department": "",
+  "city": "",
+  "country": "Russian Federation",
+  "region": "Other",
+  "field": "Computer Science & AI",
+  "funding": "See official announcement",
+  "duration": "Not stated",
+  "deadline": "Rolling",
+  "posted": "2026-12-02",
+  "summary": "A postdoctoral research role at St. Petersburg State University of Economics and Finance working on \"Postdoctoral Researcher, Mathematical Modelling, Computational Neuroscience and Biomedical Imaging\". Funding, eligibility and how to apply are set out in the official announcement, so read it in full before applying.",
+  "requirements": [],
+  "official_url": "https://uef.varbi.com/en/what:job/jobID:995048/",
+  "source_url": "https://uef.varbi.com/what:rssfeed/",
+  "verified_on": "2026-12-12",
+  "auto": true,
+  "needs_summary": true,
+  "expires": "2027-01-16",
+  "added_on": "2026-12-12",
+  "id": "postdoctoral-researcher-mathematical-modelling-computational-neuroscie",
+  "link_ok": true,
+  "write_tries": 1
+ },
+ {
+  "title": "Doctoral Researcher (PhD Student), Plant Molecular Physiology in Forest Ecosystems",
+  "type": "PhD",
+  "institution": "St. Petersburg State University of Economics and Finance",
+  "department": "",
+  "city": "",
+  "country": "Russian Federation",
+  "region": "Other",
+  "field": "Computer Science & AI",
+  "funding": "See official announcement",
+  "duration": "Not stated",
+  "deadline": "Rolling",
+  "posted": "2026-11-25",
+  "summary": "A doctoral opportunity at St. Petersburg State University of Economics and Finance on the topic \"Doctoral Researcher (PhD Student), Plant Molecular Physiology in Forest Ecosystems\". Funding, eligibility and how to apply are set out in the official announcement, so read it in full before applying.",
+  "requirements": [],
+  "official_url": "https://uef.varbi.com/en/what:job/jobID:992182/",
+  "source_url": "https://uef.varbi.com/what:rssfeed/",
+  "verified_on": "2026-12-12",
+  "auto": true,
+  "needs_summary": true,
+  "expires": "2027-01-09",
+  "added_on": "2026-12-12",
+  "id": "doctoral-researcher-phd-student-plant-molecular-physiology-in-forest-e",
+  "link_ok": true,
+  "write_tries": 1
+ },
+ {
+  "title": "Doctoral Researcher in Drug Delivery for Age‑Related Macular Degeneration (MSCA‑DN)",
+  "type": "PhD",
+  "institution": "University of Eastern Finland",
+  "department": "School of Pharmacy, Faculty of Health Science",
+  "city": "Kuopio",
+  "country": "Finland",
+  "region": "Europe",
+  "field": "Life Sciences & Medicine",
+  "funding": "approx. EUR 4,190 per month (gross) including mobility allowance; up to EUR 4,738 with family allowance",
+  "duration": "3 years",
+  "deadline": "2026-12-14",
+  "posted": "2026-11-10",
+  "summary": "The University of Eastern Finland seeks a motivated PhD candidate to develop long‑acting intravitreal drug formulations for age‑related macular degeneration. The three‑year, fully funded position offers training in advanced drug‑delivery techniques, animal studies, and computational modelling within a European doctoral network.",
+  "requirements": [
+   "Master’s degree in life sciences, pharmacy, chemistry or related field",
+   "Fluent English, both spoken and written",
+   "Experience with quantitative chemical analysis and biological research"
+  ],
+  "official_url": "https://uef.varbi.com/en/what:job/jobID:988006/",
+  "source_url": "https://uef.varbi.com/what:rssfeed/",
+  "verified_on": "2026-12-12",
+  "auto": true,
+  "expires": "2026-12-25",
+  "added_on": "2026-12-12",
+  "id": "doctoral-researcher-phd-student-pathomechanisms-and-novel-drug-optimiz",
+  "link_ok": true,
+  "full": {
+   "about": "The project belongs to the PANDORA Doctoral Network, which investigates disease mechanisms and new therapies for age‑related macular degeneration. The successful candidate will join the School of Pharmacy at the Faculty of Health Sciences and will be enrolled in the university’s Doctoral Programme in Health Sciences. Research will focus on creating hydrogel and nanoparticle systems that stay in the eye longer and release drugs in a controlled way. The work combines laboratory experiments, animal pharmacokinetic studies, and computer‑based data analysis.\n\nThe position provides access to a broad European expert community covering gene therapy, pharmacology, bioinformatics, disease modelling and imaging. Short‑term visits to partner labs are part of the training, allowing the PhD student to gain experience in complementary techniques and to build a strong professional network.",
+   "duties": [
+    "Design and produce hydrogel and nano‑based ocular drug carriers",
+    "Characterise formulations using microfluidics, rheology, nanoparticle tracking and related methods",
+    "Perform cell‑culture assays to assess toxicity and drug potency",
+    "Carry out animal pharmacokinetic experiments and analyse samples by LC‑MS/MS",
+    "Apply computational tools to model drug release and pharmacokinetic profiles",
+    "Write scientific articles and present results at conferences"
+   ],
+   "team": "The candidate will be supervised by senior researchers in the School of Pharmacy and will collaborate with scientists from other European institutions participating in the PANDORA network. The consortium includes experts in complement inhibition, antioxidant therapy, anti‑inflammatory drugs and mitochondrial modulators, offering a multidisciplinary environment.\n\nRegular meetings, joint workshops and secondments to partner laboratories will support the PhD student’s development and integration into the wider research community.",
+   "offer": [
+    "Gross salary approx. EUR 4,190 per month (including mobility allowance)",
+    "Potential increase to EUR 4,738 per month if family allowance applies",
+    "Fixed‑term contract for three years starting 1 February 2027 (or agreed date)",
+    "Access to university staff benefits, flexible multi‑location work, occupational health care and training opportunities"
+   ],
+   "essential": [
+    "Master’s (or equivalent) in life sciences, pharmacy, chemistry or a closely related discipline",
+    "Strong command of English, both oral and written",
+    "Hands‑on experience in quantitative chemical analysis and biological research"
+   ],
+   "desirable": [
+    "Background in animal experiments, biomaterials or nanomedicine",
+    "Knowledge of retinal biology or pharmacology",
+    "Experience with computational pharmacology or modelling"
+   ],
+   "how_to_apply": [
+    "Prepare a CV, a cover letter describing motivation and research interests, a copy of the Master’s diploma, and any relevant publications or supporting documents",
+    "Upload the documents through the university’s online application portal linked on the official page",
+    "Submit the complete application no later than 14 December 2026"
+   ],
+   "contact": "Not stated",
+   "notes": [
+    "Applicants must not have lived or worked in Finland for more than 12 months during the three years before the start date, unless due to compulsory service or refugee status",
+    "Candidates must not already hold a doctoral degree (including defended theses not yet formally awarded)",
+    "English proficiency is required as stated in the ad",
+    "The official university page is the definitive source for any further details"
+   ]
+  },
+  "enriched": true,
+  "written_by": "groq:openai/gpt-oss-120b"
  }
 ]
