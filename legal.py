@@ -17,7 +17,6 @@ def privacy(site, base, email):
 <li><strong>When you browse:</strong> our hosting provider, Cloudflare, processes technical data such as your IP address, browser type and the pages you request, to deliver the site and protect it from attacks. We see only anonymous, aggregated statistics (for example, the number of visits per page). We do not use this data to identify you.</li>
 <li><strong>When you subscribe to our newsletter:</strong> your email address, used only to send you new positions. Every email has an unsubscribe link.</li>
 <li><strong>When you order a service or contact us:</strong> your name, email address, the documents you choose to share (such as your CV) and your message. We use them only to deliver the service you asked for and to reply to you.</li>
-<li><strong>Payments:</strong> handled by our payment provider (Stripe). We never see or store your card details.</li>
 </ul>
 <p>We do not ask for, and you should not send us, sensitive information such as passport numbers or health data.</p>
 
@@ -38,7 +37,6 @@ def privacy(site, base, email):
 <li><strong>Cloudflare</strong> (hosting, security, privacy-friendly visitor statistics)</li>
 <li><strong>Google Fonts</strong> (text fonts loaded from Google's servers)</li>
 <li><strong>Google AdSense</strong> (advertising, once active)</li>
-<li><strong>Stripe</strong> (payments for services)</li>
 <li>An email newsletter and form provider, if you subscribe or use our forms</li>
 </ul>
 <p>Each provider handles data under its own privacy policy. Some are based outside the European Union and use legally recognised safeguards for international transfers.</p>
@@ -76,7 +74,7 @@ def terms(site, base, email, cur):
 <ul>
 <li>Our CV review, cover letter, research proposal and application package services give feedback and writing help. They do not guarantee admission, an interview, funding or a job offer.</li>
 <li>Delivery times start once payment is received and we have all the documents we need. If we expect a delay, we will tell you before the deadline.</li>
-<li>Each service includes the number of revisions stated on the <a href="services.html">services page</a>.</li>
+<li>Each service includes the number of revisions stated in the service description at the time of purchase.</li>
 <li>You are responsible for the accuracy of the information in your documents. We will not invent qualifications, publications or experience.</li>
 </ul>
 
@@ -112,7 +110,7 @@ def terms(site, base, email, cur):
 def contact(site, email, form_action, whatsapp):
     action = f'action="{form_action}" method="post"' if form_action else f'action="mailto:{email}" method="post" enctype="text/plain"'
     wa = f'<li>WhatsApp: <a href="https://wa.me/{whatsapp}">message us</a></li>' if whatsapp else ""
-    return f"""<section class="subhero"><div class="wrap"><h1>Contact us</h1><p class="lead">Questions about a listing, a service order, a correction or a takedown request. We usually reply within one working day.</p></div></section>
+    return f"""<section class="subhero"><div class="wrap"><h1>Contact us</h1><p class="lead">Questions about a listing, a correction or a takedown request. We usually reply within one working day.</p></div></section>
 <div class="wrap">
   <section class="order">
     <div>
@@ -129,7 +127,7 @@ def contact(site, email, form_action, whatsapp):
     <form class="order-form" {action}>
       <label>Your name<input name="name" required autocomplete="name"></label>
       <label>Email<input name="email" type="email" required autocomplete="email"></label>
-      <label>Subject<select name="subject"><option>Question about a listing</option><option>Service order</option><option>Correction or takedown</option><option>Partnership or advertising</option><option>Other</option></select></label>
+      <label>Subject<select name="subject"><option>Question about a listing</option><option>Correction or takedown</option><option>Partnership or advertising</option><option>Other</option></select></label>
       <label>Message<textarea name="message" rows="6" required></textarea></label>
       <button class="btn btn-sun" type="submit">Send message</button>
       <p class="muted small">By sending this form you agree that we use your details to reply to you, as described in our <a href="privacy.html">privacy policy</a>.</p>
@@ -197,7 +195,6 @@ def author(site, email):
 <h2>What I do on this site</h2>
 <ul>
 <li>I write the guides on applying for PhD and postdoc positions, based on my own applications in Europe and China.</li>
-<li>I personally deliver the <a href="services.html">CV reviews, cover letters and application packages</a>.</li>
 <li>I oversee how listings are collected and written. Listings are summarised with the help of AI tools from the official announcements, checked automatically against the original ad, and always link to the official page, which remains the final word.</li>
 </ul>
 

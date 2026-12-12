@@ -89,5 +89,6 @@
     "mistral",
     "cloudflare",
     "gemini"
-  ]
+  ],
+  "services_enabled": false
 }

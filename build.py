@@ -15,6 +15,7 @@ ROOT = Path(__file__).resolve().parent
 OUT = ROOT / "site"
 CFG = json.loads((ROOT / "config.json").read_text(encoding="utf-8"))
 SITE = CFG["site_name"]
+SERVICES = CFG.get("services_enabled", True)  # paid application help; off until relaunch
 BASE = CFG["base_url"].rstrip("/")
 CUR = CFG.get("currency_symbol", "€")
 
@@ -144,8 +145,7 @@ def head(title, desc, path, extra=""):
       <a href="{{R}}china.html">China postdocs</a>
       <a href="{{R}}italy.html">Italy PhD</a>
       <a href="{{R}}guides/index.html">Guides</a>
-      <a href="{{R}}services.html" class="nav-cta">Get application help</a>
-    </nav>
+{{SVC_NAV}}    </nav>
   </div>
 </header>
 """
@@ -181,8 +181,7 @@ def foot():
       <a href="{{R}}postdoc.html">Postdoc positions</a>
       <a href="{{R}}china.html">China postdocs</a>
       <a href="{{R}}italy.html">Italy PhD</a>
-      <a href="{{R}}services.html">Application help</a>
-      <a href="{{R}}about.html">About</a>
+{{SVC_FOOT}}      <a href="{{R}}about.html">About</a>
       <a href="{{R}}guides/index.html">Guides</a>
       <a href="{{R}}faq.html">FAQ</a>
       <a href="{{R}}author.html">Founder</a>
@@ -219,7 +218,10 @@ def page(path, title, desc, body, extra_head=""):
         title = title[: -len(suffix)]
     depth = path.count("/")
     R = "../" * depth
-    doc = (head(title, desc, path, extra_head) + f'<main id="main">{body}</main>' + foot()).replace("{R}", R)
+    doc = (head(title, desc, path, extra_head) + f'<main id="main">{body}</main>' + foot())
+    doc = doc.replace("{SVC_NAV}", '      <a href="{R}services.html" class="nav-cta">Get application help</a>\n' if SERVICES else "")
+    doc = doc.replace("{SVC_FOOT}", '      <a href="{R}services.html">Application help</a>\n' if SERVICES else "")
+    doc = doc.replace("{R}", R)
     f = OUT / path
     f.parent.mkdir(parents=True, exist_ok=True)
     f.write_text(doc, encoding="utf-8")
@@ -309,6 +311,8 @@ def ad_slot():
 
 
 def service_banner(R, pid=""):
+    if not SERVICES:
+        return ""
     q = f"?position={pid}" if pid else ""
     return f"""<aside class="help">
   <div>
@@ -566,7 +570,8 @@ def build_services(pos):
     </form>
   </section>
 </div>"""
-    page("services.html", f"CV review, cover letters and application help | {SITE}",
+    if SERVICES:
+      page("services.html", f"CV review, cover letters and application help | {SITE}",
          "CV review, cover letters, research proposal feedback and Chinese postdoc application packages, done by a researcher.", body)
 
     about = f"""<section class="subhero"><div class="wrap"><h1>About {e(SITE)}</h1></div></section>
@@ -574,7 +579,7 @@ def build_services(pos):
 <h2>What we do</h2>
 <p>Academic job ads are scattered across thousands of university websites, written in many languages and full of jargon. We collect open PhD and postdoc positions, check each announcement, and write a short summary in plain English: the topic, the requirements, the funding and the deadline.</p>
 <h2>Who runs this site</h2>
-<p>{e(SITE)} was founded and is run by <a href="author.html">Dr. Sohaib Khan</a>, a postdoctoral researcher at the University of Gdańsk with a PhD (with honours) from the University of Rome Tor Vergata and 12 peer-reviewed publications. He has studied and worked in Pakistan, China, Italy and Poland, and knows first-hand how confusing international applications can be. The application services are delivered by him personally, not by an anonymous agency.</p>
+<p>{e(SITE)} was founded and is run by <a href="author.html">Dr. Sohaib Khan</a>, a postdoctoral researcher at the University of Gdańsk with a PhD (with honours) from the University of Rome Tor Vergata and 12 peer-reviewed publications. He has studied and worked in Pakistan, China, Italy and Poland, and knows first-hand how confusing international applications can be.</p>
 <h2>How listings are written</h2>
 <p>Listings are written with the help of AI tools, which turn each official announcement into a structured, plain-English write-up. Every write-up is checked automatically for completeness and against copying the original wording. Facts such as the institution, salary and deadline come from the announcement, every listing links to the official page, and that page is always the final word. Positions leave the main list automatically when the deadline passes.</p>
 <h2>Positions in China</h2>
@@ -615,6 +620,8 @@ def build_guides():
          f'<section class="subhero"><div class="wrap"><h1>Application guides</h1><p class="lead">Step-by-step advice on PhD and postdoc applications, scholarships, supervisors, emails and CVs, written from real application experience in China and Europe.</p></div></section><div class="wrap prose-page guides">{cards}</div>')
     for g in gs:
         body = (ROOT / "guides" / f'{g["slug"]}.html').read_text(encoding="utf-8")
+        if not SERVICES:  # hide "we offer a CV review" notes while services are paused
+            body = re.sub(r'<p class="note">[^<]*(?:<(?!/p>)[^<]*)*services\.html.*?</p>', "", body, flags=re.S)
         others = "".join(f'<li><a href="{e(o["slug"])}.html">{e(o["title"])}</a></li>' for o in gs if o["slug"] != g["slug"] and o.get("topic") == g.get("topic"))
         ld = {"@context": "https://schema.org", "@type": "Article", "headline": g["title"], "description": g["desc"],
               "dateModified": g["updated"], "datePublished": g.get("published", g["updated"]),
@@ -683,7 +690,7 @@ def build_status(pos):
 
 
 def build_feeds(pos, live):
-    urls = ["", "phd.html", "postdoc.html", "china.html", "italy.html", "services.html", "about.html", "contact.html", "author.html", "advertise.html", "privacy.html", "cookies.html", "terms.html", "guides/index.html", "faq.html"]
+    urls = ["", "phd.html", "postdoc.html", "china.html", "italy.html", "about.html", "contact.html", "author.html", "advertise.html", "privacy.html", "cookies.html", "terms.html", "guides/index.html", "faq.html"]
     urls += [f'guides/{g["slug"]}.html' for g in load_guides()]
     urls += [f"positions/{p['id']}.html" for p in pos]
     sm = "".join(f"<url><loc>{BASE}/{u}</loc><lastmod>{TODAY.isoformat()}</lastmod></url>" for u in urls)

@@ -14,8 +14,6 @@ We also publish practical academic career guides informed by real international 
 
 Yes. Visitors can browse academic opportunities, read our career guides and access official application links free of charge.
 
-Optional personalized application support services may be available separately for a fee.
-
 ### Is ResearchScholarships affiliated with any university or government organization?
 
 No. ResearchScholarships.org is an independent platform and is not officially affiliated with the universities, research institutions, government agencies or funding organizations featured on our website.
@@ -332,8 +330,6 @@ Always verify the fee through the official institution website and use only auth
 
 No. University and scholarship application fees should be paid directly through the official channels specified by the institution.
 
-Any optional ResearchScholarships application support service is separate from university application fees.
-
 ### Does receiving a scholarship guarantee a student visa?
 
 No. Academic admission and scholarship funding do not automatically guarantee visa approval.
@@ -360,44 +356,6 @@ Be cautious of advertisements that:
 - Claim that immediate payment is required to secure a scholarship.
 
 Always verify academic opportunities through the official university, research institution or funding organization.
-
-## Application support services
-
-### Does ResearchScholarships provide personalized application assistance?
-
-Optional application support services may be available for applicants who require assistance with academic CVs, motivation letters, research proposals, supervisor communication or application preparation.
-
-Visit our Application Help page for current service descriptions and applicable fees.
-
-https://researchscholarships.org/services
-
-### Do I need to purchase application support to apply for a position?
-
-No. All applicants can access the official application links independently.
-
-Purchasing an optional application support service is not required to apply for any opportunity featured on ResearchScholarships.org.
-
-### Can ResearchScholarships guarantee that I will receive a scholarship or academic position?
-
-No. We do not guarantee university admission, scholarship funding, postdoctoral employment, interview invitations or visa approval.
-
-Our role is to provide information, practical guidance and optional application preparation support.
-
-All final decisions remain with the relevant institutions and authorities.
-
-### Can ResearchScholarships submit applications on my behalf?
-
-Applicants should refer to the specific description of any available application support service.
-
-Unless explicitly agreed otherwise, applicants remain responsible for submitting their own applications, verifying the accuracy of their documents and meeting official deadlines.
-
-### What is your refund policy?
-
-Refund conditions for optional paid services are explained in our Terms and Refunds policy.
-
-https://researchscholarships.org/terms
-
-Applicants should review the applicable service conditions before purchasing.
 
 ## Website privacy, advertising and corrections
 
@@ -443,7 +401,7 @@ https://researchscholarships.org/author
 
 ### How can I contact ResearchScholarships?
 
-For general enquiries, vacancy corrections, institutional collaborations, advertising opportunities and application support, please visit our Contact page.
+For general enquiries, vacancy corrections, institutional collaborations, and advertising opportunities, please visit our Contact page.
 
 https://researchscholarships.org/contact
 
