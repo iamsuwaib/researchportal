@@ -157,19 +157,6 @@ def foot():
     form_action = e(news) if news else f"mailto:{e(CFG['contact_email'])}?subject=Subscribe%20to%20weekly%20positions"
     method = "post" if news else "get"
     return f"""
-<section class="news" aria-labelledby="news-h">
-  <div class="wrap news-in">
-    <div>
-      <h2 id="news-h">New positions every Monday</h2>
-      <p>One email a week with the best new openings and the ones closing soon. Unsubscribe any time.</p>
-    </div>
-    <form class="news-form" action="{form_action}" method="{method}">
-      <label class="sr" for="news-email">Email address</label>
-      <input id="news-email" type="email" name="email" placeholder="you@university.edu" required>
-      <button type="submit">Subscribe</button>
-    </form>
-  </div>
-</section>
 <footer class="foot">
   <div class="wrap foot-in">
     <div>
@@ -594,7 +581,7 @@ def build_services(pos):
          legal.contact(SITE, contact, CFG.get("order_form_action", ""), re.sub(r"[^0-9]", "", CFG.get("whatsapp_number", ""))))
     a_body, a_ld = legal.author(SITE, contact)
     page("author.html", f"Dr. Sohaib Khan, founder | {SITE}", "Dr. Sohaib Khan, postdoctoral researcher and founder of ResearchScholarships: research background and why he built the site.", a_body, a_ld)
-    page("advertise.html", f"Advertise with us | {SITE}", "Feature your PhD or postdoc vacancy, sponsor our newsletter or place a banner in front of researchers worldwide.",
+    page("advertise.html", f"Advertise with us | {SITE}", "Feature your PhD or postdoc vacancy or place a banner in front of researchers worldwide.",
          legal.advertise(SITE, contact, CUR, sum(1 for p in pos if p["_status"] != "closed")))
     page("404.html", f"Page not found | {SITE}", "Page not found.",
          '<section class="subhero"><div class="wrap"><h1>This page does not exist</h1><p class="lead">The position may have been removed. <a href="index.html">See all open positions</a>.</p></div></section>')
