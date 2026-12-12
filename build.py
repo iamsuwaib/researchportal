@@ -728,6 +728,28 @@ def clean_urls():
             f.write_text(t, encoding="utf-8")
 
 
+def write_redirects(pos):
+    """Cloudflare's default html handling answers /x.html with a temporary 307. Give every page a permanent
+    301 to its clean address instead, so Google merges the old .html URLs into the clean ones.
+    Static rules only (limit 2,000): main pages and guides first, then the oldest positions, which are
+    the ones that were linked with .html before 10 Dec 2026."""
+    rules = []
+    for f in sorted(OUT.rglob("*.html")):
+        rel = f.relative_to(OUT).as_posix()
+        if rel.startswith("positions/") or rel == "404.html":
+            continue
+        clean = "/" + (rel[:-10] if rel.endswith("index.html") else rel[:-5])
+        rules.append(f"/{rel} {clean} 301")
+        if not rel.endswith("index.html"):
+            rules.append(f"{clean}/ {clean} 301")
+        elif rel != "index.html":
+            rules.append(f"{clean[:-1]} {clean} 301")  # /guides -> /guides/
+    for p in sorted(pos, key=lambda p: (str(p.get("posted", "")), str(p["id"]))):
+        rules.append(f"/positions/{p['id']}.html /positions/{p['id']} 301")
+    (OUT / "_redirects").write_text("\n".join(rules[:1990]) + "\n", encoding="utf-8")
+    return min(len(rules), 1990)
+
+
 def main():
     if OUT.exists():
         shutil.rmtree(OUT)
@@ -742,6 +764,7 @@ def main():
     build_guides()
     build_faq()
     clean_urls()
+    write_redirects(pos)
     print(f"Built {len(pos)} positions ({len(live)} open, {len(pos)-len(live)} closed) into {OUT}")
 
 
