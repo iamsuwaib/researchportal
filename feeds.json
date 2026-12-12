@@ -832,5 +832,32 @@
   "url": "https://www.uph.edu/career-at-uph/position-type/academic/feed/",
   "enabled": true,
   "found_by": "probe"
+ },
+ {
+  "institution": "Malta College of Arts, Science and Technology",
+  "city": "",
+  "country": "Malta",
+  "region": "Other",
+  "url": "https://www.mcast.edu.mt/vacancies/rss",
+  "enabled": true,
+  "found_by": "probe"
+ },
+ {
+  "institution": "Eindhoven University of Technology",
+  "city": "",
+  "country": "Netherlands",
+  "region": "Europe",
+  "url": "https://tue.varbi.com/what:rssfeed/",
+  "enabled": true,
+  "found_by": "probe"
+ },
+ {
+  "institution": "St. Petersburg State University of Economics and Finance",
+  "city": "",
+  "country": "Russian Federation",
+  "region": "Other",
+  "url": "https://uef.varbi.com/what:rssfeed/",
+  "enabled": true,
+  "found_by": "probe"
  }
 ]
