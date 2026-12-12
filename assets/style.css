@@ -192,3 +192,4 @@ input[type=checkbox]{accent-color:var(--teal);width:17px;height:17px}
 .guide .note{background:var(--card);border:1px solid var(--line);border-radius:var(--r-lg);padding:14px 18px}
 .guide .tbl{overflow-x:auto;margin:14px 0}.guide table{border-collapse:collapse;width:100%;font-size:.95rem}.guide th,.guide td{border:1px solid var(--line);padding:8px 10px;text-align:left;vertical-align:top}.guide th{background:var(--card)}
 .guide ul.checklist{list-style:none;padding-left:0}.guide ul.checklist li::before{content:"☐ ";font-size:1.1em}
+.job{content-visibility:auto;contain-intrinsic-size:auto 140px}
