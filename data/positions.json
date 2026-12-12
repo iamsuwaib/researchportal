@@ -58721,5 +58721,73 @@
   },
   "enriched": true,
   "written_by": "groq:openai/gpt-oss-120b"
+ },
+ {
+  "title": "Special Associate Researcher / Postdoctoral Fellow in AI and Computer Science (2 openings)",
+  "type": "Postdoc",
+  "institution": "University of Science and Technology of China, Suzhou Institute of Advanced Research",
+  "department": "Zhang Wuyang Research Group",
+  "city": "Suzhou",
+  "country": "China",
+  "region": "China",
+  "field": "Computer Science & AI",
+  "funding": "≥410,000 CNY/year for associate researcher (incl. 500,000 CNY research fund) or ≥320,000 CNY/year for postdoc, plus performance bonuses",
+  "duration": "Not stated",
+  "deadline": "Rolling",
+  "posted": "2026-12-12",
+  "summary": "The Zhang Wuyang group at USTC Suzhou Institute seeks two early‑career researchers – a special associate researcher who can supervise master students and a postdoctoral fellow – to work on AI and computer science projects. Candidates must hold a PhD (or be about to receive one) and meet the age and expertise criteria.",
+  "requirements": [
+   "PhD in computer science, artificial intelligence or a closely related field (or imminent graduation)",
+   "Age generally ≤35 years",
+   "Demonstrated ability to conduct independent research",
+   "Good communication and teamwork skills"
+  ],
+  "official_url": "https://www.gaoxiaojob.com/job/detail/1672141.html",
+  "source_url": "https://www.gaoxiaojob.com/job/detail/1672141.html",
+  "verified_on": "2026-12-12",
+  "auto": true,
+  "china_portal": "gaoxiaojob.com",
+  "added_on": "2026-12-12",
+  "id": "2-2026-893",
+  "link_ok": true,
+  "full": {
+   "about": "The position is part of the Zhang Wuyang research team at the Suzhou Institute of Advanced Research, a branch of the University of Science and Technology of China. The group focuses on cutting‑edge topics in artificial intelligence and computer science. Two slots are open: one for a special associate researcher who will also act as a master‑student supervisor, and one for a postdoctoral researcher. Both roles involve leading research projects under the guidance of the group leader.\n\nThe institute provides a modern campus in Suzhou, with access to laboratory facilities, housing options, and various talent‑attraction policies of the Suzhou industrial park.",
+   "duties": [
+    "Plan and execute research tasks independently under the group leader’s supervision",
+    "Mentor graduate students, master candidates and undergraduate interns in laboratory work",
+    "Assist in preparing and submitting research grant proposals"
+   ],
+   "team": "The Zhang Wuyang group comprises senior scientists, postdoctoral fellows, and graduate students working on AI algorithms, machine learning applications, and related computer‑science challenges. The environment encourages collaboration across projects and offers regular seminars and workshops.",
+   "offer": [
+    "salary: at least 410,000 CNY/year for the associate researcher (including social security) or at least 320,000 CNY/year for the postdoc, plus research‑performance bonuses",
+    "contract: fixed‑term appointment (associate) or standard postdoctoral contract",
+    "start: mutually agreed, as soon as possible",
+    "benefits: research fund up to 500,000 CNY for associate, housing allowance or on‑site faculty apartments, preferential school admission for children, eligibility for Suzhou talent‑housing purchase program"
+   ],
+   "essential": [
+    "PhD (or near‑completion) in computer science, AI or a related discipline",
+    "Age generally not over 35 years",
+    "Strong record of independent research (publications, projects)",
+    "Ability to supervise and guide junior students"
+   ],
+   "desirable": [
+    "Experience with AI‑related programming and software development",
+    "Previous involvement in grant writing",
+    "Good English communication skills"
+   ],
+   "how_to_apply": [
+    "Prepare a CV and a list of representative academic achievements",
+    "Submit the documents through the online portal on the official job site",
+    "Check the posting for any additional required materials before the deadline"
+   ],
+   "contact": "For questions, contact Mr. Zhu in the Personnel Office (details provided on the official posting).",
+   "notes": [
+    "The position is open to international candidates; the institute will handle work‑permit matters as required by Chinese regulations.",
+    "All documents should be submitted in English unless otherwise specified.",
+    "The official announcement on the university’s website is the definitive source for any updates."
+   ]
+  },
+  "enriched": true,
+  "written_by": "groq:openai/gpt-oss-120b"
  }
 ]
