@@ -38,7 +38,9 @@ Applicants should always consult the original recruitment announcement before ap
 
 ### How can I receive updates about new opportunities?
 
-New positions are added every day. Visit the PhD, postdoc, China and Italy pages regularly, or follow our RSS feed at https://researchscholarships.org/feed.xml with any feed reader.
+You can subscribe to our free newsletter to receive updates about new academic opportunities and approaching application deadlines.
+
+You can unsubscribe at any time.
 
 ## Scholarships and funded PhD positions
 

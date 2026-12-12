@@ -15,6 +15,7 @@ def privacy(site, base, email):
 <h2>Information we collect</h2>
 <ul>
 <li><strong>When you browse:</strong> our hosting provider, Cloudflare, processes technical data such as your IP address, browser type and the pages you request, to deliver the site and protect it from attacks. We see only anonymous, aggregated statistics (for example, the number of visits per page). We do not use this data to identify you.</li>
+<li><strong>When you subscribe to our newsletter:</strong> your email address, used only to send you new positions. Every email has an unsubscribe link.</li>
 <li><strong>When you order a service or contact us:</strong> your name, email address, the documents you choose to share (such as your CV) and your message. We use them only to deliver the service you asked for and to reply to you.</li>
 <li><strong>Payments:</strong> handled by our payment provider (Stripe). We never see or store your card details.</li>
 </ul>
@@ -38,15 +39,15 @@ def privacy(site, base, email):
 <li><strong>Google Fonts</strong> (text fonts loaded from Google's servers)</li>
 <li><strong>Google AdSense</strong> (advertising, once active)</li>
 <li><strong>Stripe</strong> (payments for services)</li>
-<li>A form or email provider, if you use our forms or write to us</li>
+<li>An email newsletter and form provider, if you subscribe or use our forms</li>
 </ul>
 <p>Each provider handles data under its own privacy policy. Some are based outside the European Union and use legally recognised safeguards for international transfers.</p>
 
 <h2>Why we may use your data (legal basis)</h2>
-<p>We process your data to deliver a service you requested (contract), to run and secure the site (legitimate interest), and for personalised ads only with your consent, which you can withdraw at any time.</p>
+<p>We process your data to deliver a service you requested (contract), to run and secure the site (legitimate interest), and for newsletters and personalised ads only with your consent, which you can withdraw at any time.</p>
 
 <h2>How long we keep it</h2>
-<p>Service documents are deleted within 90 days after delivery unless you ask us to keep them. Order and payment records are kept as long as tax law requires.</p>
+<p>Service documents are deleted within 90 days after delivery unless you ask us to keep them. Order and payment records are kept as long as tax law requires. Newsletter addresses are kept until you unsubscribe.</p>
 
 <h2>Your rights</h2>
 <p>You can ask to see, correct, delete or receive a copy of your personal data, object to its use, or withdraw consent. Email <a href="mailto:{email}">{email}</a> and we will reply within 30 days. If you are in the EU, you also have the right to complain to your national data protection authority.</p>
@@ -145,10 +146,15 @@ def advertise(site, email, cur, n_positions):
     <article class="svc">
       <h2>Featured position</h2>
       <p>Your vacancy pinned to the top of the relevant lists, highlighted, and written up in full by us from your announcement.</p>
-      <ul><li>Top of the homepage and PhD, postdoc or China page</li><li>"Featured" highlight</li></ul>
+      <ul><li>Top of the homepage and PhD, postdoc or China page</li><li>"Featured" highlight</li><li>Included in the weekly newsletter</li></ul>
       <a class="btn btn-teal" href="mailto:{email}?subject=Featured%20position">Feature a position</a>
     </article>
-    
+    <article class="svc">
+      <h2>Newsletter sponsorship</h2>
+      <p>A short message and link at the top of our weekly email of new positions, sent to subscribed researchers.</p>
+      <ul><li>One sponsor per issue</li><li>Text and link written with you</li><li>Ideal for programmes, scholarships and summer schools</li></ul>
+      <a class="btn btn-teal" href="mailto:{email}?subject=Newsletter%20sponsorship">Sponsor an issue</a>
+    </article>
     <article class="svc">
       <h2>Banner placement</h2>
       <p>Your banner on every position page, for graduate programmes, research institutes, language schools or academic services.</p>
